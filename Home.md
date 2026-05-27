@@ -6,6 +6,8 @@ Record, organize, and relive every dive — on iPhone and iPad. Your data stays 
 
 These pages are 🚧 *under construction* 🚧, please have patience as they get updated to highlight the features of the app.
 
+Please refer to the table of contents to find a specific topic you are looking to find.
+
 The following is a preliminary list of topics to be included in this Wiki:
 * First Time Opening the app
 * The Main Screen
