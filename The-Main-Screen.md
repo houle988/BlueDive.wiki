@@ -1,5 +1,7 @@
 # Explanation of the Main Screen #
 
+These pages are 🚧 *under construction* 🚧, please have patience as they get updated to highlight the features of the app.
+
 The main screen of BlueDive contains many useful pieces of information as well as numerous buttons and items to interact with to get to other portions of the program.  This section provides an overview of the key components of the Main Screen.
 
 The following two images show the Main Screen of BlueDive; the first image is from the iPhone version of the app (in Dark Mode) before any dives have been added to the app, while the second image is from the iPad version of the app (in Light Mode) with a bunch of dives added, from more than one diver.
