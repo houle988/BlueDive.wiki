@@ -27,6 +27,6 @@ The following images have numbered bubbles added to highlight the key components
 1. **Certifications**: touching this button switches this primary view to a list of entered certifications, grouped by organization.
 1. **+**: this button has different meanings depending on which screen is currently displayed (Dives, Equipment, or Certifications).
 1. **Filters**: this button (only available on the Dives, or Map screen) is for filtering the dives being displayed.
-1. **... (Steve, what do you call this menu?)**:
+1. **More options**:
 1. **Primary Area**: the main portion of the screen which shows the list of dives if the **Dives** button was touched, shows the world map with dive locations marked if the **Maps** button is touched, shows the list of entered equipment if the **Equipment** button is touched, and shows the list of entered certifications if the **Certifications** button is touched.
 
