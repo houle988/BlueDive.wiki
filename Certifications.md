@@ -1,29 +1,64 @@
 # Certifications
 
-The **Certifications** tab tracks your diving certifications — organised by organisation, with renewal reminders where relevant.
+The **Certifications** tab keeps a record of your diving qualifications, organised by training agency, with expiry tracking and renewal reminders where relevant.
 
 ## What's tracked per certification
-- Name and organisation (PADI, SSI, CMAS, etc.)
-- Level (Open Water, Advanced, Rescue, etc. — the list of levels adapts to the organisation selected)
+- Certification name
+- Diver name (optional) — helpful when tracking certifications for more than one person
+- Organisation (PADI, SSI, CMAS, NAUI, SDI, TDI, BSAC, or Other)
+- Level (Open Water, Advanced, Rescue, and so on — the list of available levels adapts to the organisation you choose)
 - Certification number
-- Issue date and (optional) expiration date
-- Instructor name and number
+- Issue date and an optional expiration date
+- Instructor name and instructor number
 - Diving centre
 - Notes
 
-## Status
-Certifications with an expiration date are flagged as:
-- **Active**
-- **Expiring Soon**
-- **Expired**
+## Adding a certification
+1. Open the **Certifications** tab.
+2. Tap the **plus** button in the toolbar (or **Add a certification** on the empty screen).
+3. Choose the organisation, then pick a level from the matching list.
+4. The certification name is filled in automatically from the organisation and level, but you can edit it to whatever you prefer.
+5. Enter the certification number, set the issue date, and turn on **Has an expiration date** if the certification expires.
+6. Optionally add the diver name, instructor name and number, diving centre, and notes.
+7. Tap **Add** to save.
 
-A dedicated "Expiring Soon" section surfaces anything approaching its expiry, showing the number of days remaining.
+A certification can be saved once it has a name, an organisation, a level, and a certification number.
+
+## Viewing and editing
+Certifications are grouped by organisation, and each group can be collapsed or expanded. Tap a certification to open its full details, where you can review every field and tap **Edit** to make changes. You can also swipe a certification to delete it, or use its context menu to view, edit, or delete it.
+
+Each certification card shows the organisation, name, diver name (when set), level, issue date, and expiration date. A small coloured dot indicates its current status at a glance.
+
+## Status
+Certifications that have an expiration date are flagged as:
+- **Active** — more than 30 days remaining
+- **Expiring Soon** — within 30 days of expiring
+- **Expired** — the expiration date has passed
+
+Certifications without an expiration date are shown as **Active**, since they do not expire.
+
+A dedicated **Expiring Soon** section appears at the top of the list whenever any certification is within 30 days of its expiry date, showing how many days remain for each one.
+
+## Exporting certifications
+You can save a copy of your certifications as a file:
+1. Tap the **more** (three dots) button in the toolbar.
+2. Choose **Export**.
+3. Pick where to save the file.
+
+BlueDive creates a file named `BlueDive_Certifications_<date>.xml` containing all of your certifications. This is useful for backups or for moving your certification history between devices. Export is unavailable when you have no certifications to save.
 
 ## Importing certifications
-Certifications can be imported in bulk (BlueDive reports how many were imported successfully), useful if you're bringing over a full certification history at once rather than entering each one by hand.
+You can bring in certifications from a previously exported file:
+1. Tap the **more** (three dots) button in the toolbar.
+2. Choose **Import**.
+3. Select a certification file.
+
+Importing expects a BlueDive certification file (the same format produced by **Export**). BlueDive reports how many certifications were added successfully once the import finishes.
+
+To avoid creating duplicates, any imported certification that matches an existing one by both certification number and organisation is skipped. Skipped certifications are not included in the count reported after importing, so the number added may be lower than the number contained in the file.
 
 ## Renewal reminders
-If enabled in [Notifications & Reminders](Notifications-and-Reminders), BlueDive can notify you as a certification's expiry date approaches, deep-linking to that certification for quick renewal logging.
+If enabled in [Notifications & Reminders](Notifications-and-Reminders), BlueDive can notify you as a certification's expiry date approaches and deep-link you straight to that certification for quick renewal logging. Reminders are set automatically for certifications with an expiration date, whether added by hand or brought in through import.
 
 ## Related pages
 - [Diver Profile](Diver-Profile)

@@ -1,18 +1,85 @@
 # Dive Trips
 
-Opened from the **Tools** menu in the toolbar (**My Trips**). BlueDive automatically groups your dives into **Trips** — no manual trip creation needed. Dives that cluster together (e.g. a week of diving at the same destination) are recognised and organised as a single trip.
+Open this screen from the **Tools** menu in the toolbar (**My Trips**). BlueDive automatically groups your dives into **Trips** — there is no manual trip creation. Whenever you open the screen, your dives are organized on the fly, so a brief **Organizing trips…** indicator may appear before your trips are shown.
 
-## What a trip shows
-- A summary banner across all your trips (total trips, and aggregate stats).
-- Per-trip cards with mini-stats (e.g. dive count, duration).
-- Tapping a trip opens a detail sheet with:
-  - **🏆 Highlights** for that trip
-  - **🤿 All Dives** in the trip, with the total dive count
-  - Hero stats for the trip as a whole
+## How trips are grouped
+
+BlueDive builds trips purely from the timing of your dives:
+
+- Your dives are sorted by date, and any run of dives where each dive is **within 7 days of the previous one** is grouped into a single trip.
+- A gap of **more than 7 days** between two consecutive dives starts a new trip.
+
+Because grouping is based on time gaps alone, dives at different destinations that fall within the same window are still combined into one trip. Location is used only to give each trip a friendly name — it does not affect how dives are grouped.
+
+Each trip is named after the location that appears most often among its dives, followed by the year (for example, **Cozumel 2026**). Trips are listed with the most recent first.
+
+## Filtering by diver
+
+If your logbook contains dives for more than one diver, a **diver filter** is available in the toolbar. Choose a diver to show only that person's trips, or clear the selection to see everyone's.
+
+When a diver is selected but has no dives that form trips, the screen shows **No Trips for Diver**, explaining that no trips were found for the selected diver.
+
+## The trips overview
+
+At the top of the screen, a summary banner shows totals across all the trips currently displayed:
+
+- **Trips** — the number of trips.
+- **Destinations** — the number of distinct locations.
+- **Dives** — the total number of dives.
+
+Below the banner, each trip appears as a card.
+
+### Trip cards
+
+Every trip card has:
+
+- A **header image**. If any dive in the trip has photos, the first photo is used as the cover. Otherwise the card shows a colored gradient chosen consistently for that location.
+- The **trip name** and its **date range** overlaid on the header.
+- A row of four quick stats:
+  - **Dives** — the number of dives in the trip.
+  - **Total** — the combined underwater time.
+  - **Max** — the deepest depth reached, in your preferred depth unit.
+  - **Sites** — the number of distinct dive sites.
+- An **average star rating** row, shown only when at least one dive in the trip is rated. It displays five stars filled to match the trip's average, the numeric average out of 5, and a chevron indicating the card can be tapped.
+
+Tap any card to open the trip's detail view.
+
+## Trip details
+
+The trip detail view opens as a sheet and is organized into three parts.
+
+### Hero stats
+
+A grid of six stats summarizing the whole trip:
+
+- **Dives** — total dives in the trip.
+- **Underwater** — combined dive time.
+- **Trip Duration** — the span of the trip in days.
+- **Avg. Depth** — the average of each dive's maximum depth, in your preferred depth unit.
+- **Sites** — the number of distinct dive sites.
+- **Avg. RMV** — your average respiratory minute volume across the trip when gas-consumption data is available. When it cannot be calculated, this stat shows **Avg. Rating** (the average star rating) instead.
+
+### Highlights
+
+A **🏆 Highlights** section calls out standout dives from the trip:
+
+- **Deepest Dive** — the dive with the greatest maximum depth, with its site and depth.
+- **Longest Dive** — the dive with the greatest duration, with its site and time.
+- **Best Dive** — the highest-rated dive, with its site and star rating (shown only when at least one dive is rated).
+
+### All dives
+
+A **🤿 All Dives** section lists every dive in the trip in chronological order, with the total count shown in the heading. Tap any dive to open its full detail view.
 
 ## Empty state
-Until you have dives that cluster into recognisable trips, this screen explains: "Your dives will automatically organize into trips here."
+
+Until you have logged dives, this screen shows **No Trips**, explaining that your dives will automatically organize into trips here.
+
+## Getting around
+
+The screen is titled **✈️ My Trips**. Use **Close** in the toolbar to dismiss it, and **Close** in the trip detail sheet to return to the trips overview.
 
 ## Related pages
+
 - [Statistics Dashboard](Statistics-Dashboard)
 - [Dive Calendar Heatmap](Dive-Calendar-Heatmap)

@@ -1,28 +1,72 @@
 # Dive Detail — Gas Tab
 
-The **Gas** tab (icon: bubbles) covers breathing gas, tank pressures, consumption rates, and decompression data for a dive.
+The **Gas** tab covers the breathing gas, cylinders, tank pressures, consumption rates, and decompression data for a dive. It is organized into four cards: **Tanks**, **Tank and Gas Blend**, **Pressure & Consumption**, and **Decompression & Algorithm**.
+
+Most of this information is populated from your dive computer during a [Bluetooth sync](Importing-Dives-Bluetooth-Sync). Manually-entered dives will have less of it filled in, but you can add and edit tanks yourself.
 
 ## Tanks
-- **Tank** and **Tank and Gas Blend** — the cylinder(s) used and the gas mix in each. Tank specs can be filled from your saved [Tank Templates](Tank-Templates).
+
+The **Tanks** card is where you choose which cylinder you are viewing and manage how many cylinders the dive used.
+
+- When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total.
+- The **tank picker** menu lets you switch between cylinders. Each entry is labeled with its number and gas mix, for example "Tank 1 — Air" or "Tank 2 — Nitrox 32%".
+- The green **plus** button adds a new tank. A blank tank is created, selected, and its edit sheet opens so you can fill in its details right away.
+- The red **minus** button removes the tank you are currently viewing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder.
+
+All of the cards below update to reflect the tank currently selected here.
+
+## Tank and Gas Blend
+
+This card shows the gas mix and physical specifications of the selected cylinder. Tank specifications can be filled in from your saved [Tank Templates](Tank-Templates).
+
+- **Gas Type** — the breathing gas, shown as **Air**, **Nitrox** (with its oxygen percentage, e.g. "Nitrox 32%"), **Trimix** (with oxygen and helium percentages, e.g. "Trimix 21/35"), or **Hypoxic** when oxygen is below 21%.
+- **Oxygen (O₂)** — the oxygen percentage of the mix.
+- **Helium (He)** — the helium percentage of the mix.
+- **Nitrogen (N₂)** — the remaining balance of the mix, calculated automatically from the oxygen and helium values.
+- **Tank Volume** — the cylinder's water volume, shown in your preferred unit (litres or cubic feet).
+- **Double Tank** — **Yes** when the cylinder is a twin or double configuration, otherwise **No**.
+- **Working Pressure** — the cylinder's rated working pressure, in your preferred pressure unit.
+- **Material** — the cylinder material, such as Steel, Galvanized Steel, Aluminium, or Carbon.
+- **Format** — the cylinder configuration, such as Single tank, Twinset, Sidemount, Pony, Rebreather, or Other.
+
+Fields that have no data appear as a dash ("—"). When no tank details exist, the gas type defaults to Air with a standard 21% oxygen mix.
 
 ## Pressure & Consumption
-- Starting/ending tank pressures.
-- Per-tank **RMV** (Respiratory Minute Volume) and **SAC** (Surface Air Consumption).
-- Two notes appear when these can't be calculated:
-  - "Multi-tank RMV/SAC requires dive computer data"
-  - "Usage time required for per-tank RMV/SAC"
+
+This card shows how much gas was used from the selected cylinder and the resulting consumption rates.
+
+- **Start Pressure** and **End Pressure** — the cylinder's pressure at the beginning and end of its use, in your preferred pressure unit.
+- **Usage Start** and **Usage End** — the point in the dive when this cylinder began and stopped being used, shown as minutes and seconds. These rows appear only when the dive computer recorded usage times for the tank, which is common on multi-gas dives.
+- **RMV** (Respiratory Minute Volume) — your breathing rate expressed as gas volume per minute at the surface. When the selected cylinder is a double or twin, the label reads **RMV (double tank)**.
+- **SAC** (Surface Air Consumption) — your breathing rate expressed as pressure drop per minute. When the selected cylinder is a double or twin, the label reads **SAC (double tank)**.
+
+RMV and SAC cannot always be calculated. When a value is unavailable it shows a dash, along with a short explanation:
+
+- **"Multi-tank RMV/SAC requires dive computer data"** — appears when a dive uses multiple cylinders but has no recorded dive profile to work from.
+- **"Usage time required for per-tank RMV/SAC"** — appears when a dive uses multiple cylinders but at least one is missing the usage times needed to attribute consumption to each tank.
+
+When consumption is calculated from a dive that was not recorded in metric units (bar and litres), an explanatory footnote appears and the value is marked to indicate that working pressure was used to convert the figures.
 
 ## Decompression & Algorithm
-- **GF Low** and **GF High** — the gradient factors used by the dive computer.
-- **CNS O₂ Toxicity** — cumulative central-nervous-system oxygen exposure.
-- **Dive Type** as reported by the computer.
-- **Deco Stops** — a table of required stops with **Depth**, **Duration**, and **Type**.
 
-Most of this section is populated from dive computer data during a [Bluetooth sync](Importing-Dives-Bluetooth-Sync); manually-entered dives will have less of it filled in.
+This card summarizes the decompression model and oxygen exposure for the dive.
+
+- **Algorithm** — the decompression model reported by the dive computer, such as "Bühlmann ZH-L16C" or "VPM-B". Shows a dash when none was recorded.
+- **GF Low** and **GF High** — the gradient factors, shown as percentages. These are read automatically from the algorithm description (for example, "ZHL-16C GF 40/85" yields a GF Low of 40% and a GF High of 85%) and only appear when the description contains gradient factor values.
+- **CNS O₂ Toxicity** — your cumulative central-nervous-system oxygen exposure, shown as a percentage with a progress bar and a status label: **Safe** (under 50%), **Moderate** (50–75%), **High** (75–100%), or **Critical** (over 100%). Shows a dash when not recorded.
+- **Dive Type** — a decompression indicator derived from the dive data. It reads **"With mandatory deco stops"** when the dive required decompression, or **"No-deco (NDL)"** when the dive stayed within no-decompression limits.
+- **Deco Stops** — a list of decompression stops, shown only when the dive required mandatory stops. Each stop shows:
+  - **Depth** — the stop depth in your preferred depth unit.
+  - **Duration** — how long the stop lasted.
+  - **Type** — the kind of stop: **Safety Stop**, **Deco Stop**, **Deep Stop**, or **NDL**.
 
 ## Phantom tanks
-Some dive computer brands report every gas slot configured on the computer, not just the ones actually used on the dive — see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) if unused tanks appear here after a sync.
+
+Some dive computer brands report every gas slot configured on the computer, not just the cylinders actually used on the dive. If unused tanks appear here after a sync, see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints). You can remove any extra cylinders using the red minus button in the Tanks card.
 
 ## Related pages
+
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
 - [Tank Templates](Tank-Templates)
+- [Importing Dives — Bluetooth Sync](Importing-Dives-Bluetooth-Sync)
+- [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)

@@ -1,14 +1,53 @@
 # Dive Calendar Heatmap
 
-Opened from the **Tools** menu in the toolbar (**Calendar**). A GitHub-contributions-style heatmap showing your diving activity over time — darker/more intense cells mean more dives on that day.
+Opened from the **Tools** menu in the toolbar (**Calendar**). It presents one year of your diving activity as a set of month-by-month calendars, with each day shaded to reflect how much diving you did that day. It's a fast way to spot diving patterns — how consistently you dive across a season, busy stretches, and gaps in your logging.
 
 ## What's shown
-- A calendar grid where each cell represents a day, shaded by dive count that day (a "Less" → "More" legend explains the scale, with a "5+" top bucket).
-- **Today** is highlighted for reference.
-- **Current streak**, shown in days — a running count of your active diving streak.
 
-This view is a fast way to spot diving patterns — e.g. how consistently you dive across a season, or gaps in your logging.
+The view focuses on a single year at a time and is organized top to bottom as follows:
+
+- **Year selector** at the top, with left and right arrows to move between years. Only years that contain dives can be selected; an arrow is dimmed when there is no earlier or later year with dives to move to.
+- **Current streak** capsule (a flame icon and a day count), shown beside the year selector when you have an active streak of consecutive diving days ending today. It stays hidden when there is no active streak.
+- **Year summary** row with three totals for the selected year:
+  - **Dive(s)** — the number of dives logged that year.
+  - **Time** — total time underwater for the year, shown as minutes, or as hours and minutes once it passes an hour (for example, "1h 20m").
+  - **Sites** — the number of distinct dive sites visited that year.
+- **Legend** explaining how to read the calendars (see below).
+- **Monthly calendars** for every month of the selected year, from January through December. Each month is shown as its own small calendar grid with weekday headers.
+
+## Reading a day cell
+
+Each day is a cell showing the day number. Days with no dives appear plain. Days with dives are filled with color, and the fill gets more intense as the day gets busier:
+
+- A single shallow dive (under 20 metres) shows a lighter blue.
+- A single deeper dive (20 metres or more) shows a stronger blue.
+- Two dives on the day show a light cyan.
+- Three or more dives on the day show a full cyan.
+
+Inside each dive day, small markers indicate how many dives were logged: one to four dots for one to four dives, and a single solid bar for five or more dives.
+
+**Today** is always outlined with a cyan ring so you can find the current date at a glance.
+
+## The legend
+
+The legend has two parts:
+
+- A **Less → More** color scale showing the shading levels, plus a swatch identifying the **Today** outline.
+- A **dive-count key** showing what the dot and bar markers mean: one to four dots stand for one to four dives on a day, and a bar stands for five or more.
+
+## Opening a day's dives
+
+Every day that has dives is tappable. Tapping it opens a sheet listing all of that day's dives, with the date as the title. From that list you can tap any dive to open its full details. Days without dives are not tappable.
+
+## Month headers
+
+Each month is labelled with its name. When a month contains dives, a small cyan badge next to the name shows how many dives you logged that month.
+
+## Filtering by diver
+
+If your logbook includes dives for more than one diver, a diver filter is available in the toolbar. Choosing a diver limits the calendars, the streak, and all year totals to that diver's dives. If the selected diver has no dives, the view shows a "No Dives for Diver" message instead of the calendars.
 
 ## Related pages
+
 - [Statistics Dashboard](Statistics-Dashboard)
 - [Dive Trips](Dive-Trips)

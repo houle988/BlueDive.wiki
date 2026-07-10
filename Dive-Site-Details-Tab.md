@@ -1,16 +1,39 @@
 # Dive Detail — Site Details Tab
 
-The **Site Details** tab (icon: map pin) on a dive's detail screen holds everything about *where* the dive took place.
+The **Site Details** tab (map pin icon) on a dive's detail screen gathers everything about *where* the dive took place — the site name, its location and country, the type of water, difficulty, GPS coordinates, altitude, and a small map showing the entry and exit points.
 
 ## What's shown
-- **Country** the dive site is located in.
-- **Dive Site** name, plus GPS coordinates and altitude where available.
-- **Entry** and **Exit** points, for sites where they differ (e.g. shore dives with a different exit than entry).
-- **Difficulty** rating for the site.
 
-Site data (name, GPS coordinates) is also what populates the pins on the [Dive Map View](Dive-Map-View).
+The tab presents a single **Site Details** card. Each row has an icon, a label, and a value. Rows always appear even when a value hasn't been recorded — in that case the value shows as an em dash (—).
+
+- **Dive Site** — the name of the site.
+- **Country** — the country the site is in, shown next to a flag emoji and a colored circle for quick recognition.
+- **Location** — a free-form location description (for example a region, town, or nearby landmark). This is separate from the country and the site name.
+- **Difficulty** — the difficulty rating for the site.
+- **Water Type** — Freshwater, Saltwater, or Brackish water (EN13319).
+- **Body of Water** — the kind of water body, such as River, Ocean, or Lake.
+- **Coordinates (entry)** — the GPS latitude and longitude of the entry point, shown to six decimal places.
+- **Coordinates (exit)** — the GPS latitude and longitude of the exit point, shown to six decimal places. This is useful for drift and shore dives where you surface somewhere other than where you entered.
+- **Altitude** — the altitude of the site, shown in feet or meters depending on your unit preference.
+
+## The map
+
+When the dive has entry coordinates, a small map appears at the bottom of the card:
+
+- The **entry point** is marked with a green down-arrow. Its label shows the site name, or simply "Entry" when no site name is set.
+- The **exit point**, when exit coordinates are recorded, is marked with an orange up-arrow labelled "Exit". The map automatically frames both points so you can see the path between them.
+- When only a single set of coordinates is recorded, the site is shown with a single red pin instead, labelled with the site name (or "Dive Site" when no name is set).
+
+The map is for reference only and cannot be panned or zoomed from this tab.
+
+If the dive has no entry coordinates, the map is not shown. The coordinate, altitude, and other detail rows still appear, showing an em dash where a value is missing.
+
+## Where this data comes from and where it's used
+
+The site name and GPS coordinates are what place this dive's pins on the [Dive Map View](Dive-Map-View), so keeping them accurate here keeps the map accurate too.
 
 ## Related pages
+
 - [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Map View](Dive-Map-View)

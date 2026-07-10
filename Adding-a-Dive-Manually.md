@@ -2,28 +2,65 @@
 
 If you don't have a Bluetooth-capable dive computer, or you're logging a dive from paper notes or memory, BlueDive lets you add a dive by hand.
 
-## How to start
+Adding a manual dive is a two-step process: first you create the dive by choosing its date and time, then you fill in the rest of the details from the dive's own screen. There is no single long form to complete up front — instead, BlueDive creates a blank dive and lets you edit each category at your own pace.
+
+## Step 1: Create the dive
+
+Start by opening the new-dive control:
+
 - **iOS**: tap the **+** button in the top toolbar of the Dives tab, then choose **Add a dive (Manual)**.
-- **macOS**: click the **+** (plus-circle) icon in the toolbar — labelled "Add Dive Manually".
+- **macOS**: click the **+** (plus-circle) icon in the toolbar, labelled "Add Dive Manually".
 
-## What you can enter
-The manual entry form covers the same fields BlueDive can import automatically from a dive computer, organised across the same categories shown in the [Dive Detail View](Dive-Detail-Overview-Tab):
-- Dive number, date/time, and diver
-- Depth (max/average), duration, and surface interval
-- Site details (location, name, GPS coordinates, altitude)
-- Conditions (weather, surface conditions, current, visibility, water temperature, water type)
-- Gas/tank information, using your saved [Tank Templates](Tank-Templates) if you have them
-- Notes and rating
+A **New Dive Date** sheet appears so you can set when the dive took place:
 
-All numeric fields use string-backed input that accepts both `.` and `,` as decimal separators, and clear (✕) buttons to quickly reset a field.
+- On **iOS**, a calendar-style date and time picker lets you pick the day and the exact start time together.
+- On **macOS**, a calendar picker sets the date and a separate time control (with hour and minute steppers) sets the start time.
+
+The picker defaults to the current date and time. Adjust it to match your dive, then tap **Add** to create the dive (or **Cancel** to back out without saving). Choosing the correct date and time matters, because BlueDive uses it to place the dive in the right order in your logbook and to calculate the surface interval automatically (see below).
+
+Once you tap **Add**, BlueDive creates the new dive and it appears immediately in your dive list. A few fields are filled in for you:
+
+- **Dive number** is set to one higher than the highest number already in your logbook.
+- **Diver** is pre-filled with your saved diver name, if you have set one in your profile.
+- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you change the date and time later, keep in mind the surface interval reflects the values in your logbook.
+
+All other fields start empty (or at zero) and are ready for you to fill in during Step 2.
+
+## Step 2: Fill in the details
+
+Open the newly created dive from your list to reach the [Dive Detail View](Dive-Detail-Overview-Tab). The details are organised into categories, shown as tabs:
+
+- **Overview** — diver, dive number, dive centre and crew, buddies, weight, dive types, rating, tags, and notes. For manually created dives, this tab also lets you enter the **maximum depth**, **average depth**, **duration**, and **dive computer name and serial number**.
+- **Site Details** — site name, country, location, difficulty, water type, body of water, and GPS coordinates (entry and exit) plus altitude. You can also copy all of a site's information from a previously logged dive.
+- **Conditions** — weather, surface conditions, current, visibility, air/surface temperature, and water temperatures.
+- **Gas** — tank and gas mix information, including oxygen and helium percentages, tank volume, and start/end pressures. You can draw on your saved [Tank Templates](Tank-Templates) if you have them.
+
+To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category. Make your changes and tap **Save** (or **Save Changes** on macOS) to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
+
+The **Samples** tab (the depth-over-time profile) comes from a dive computer and cannot be entered or edited by hand.
+
+## Depth, duration, and computer fields
+
+The depth, duration, and dive computer fields can only be edited on dives you created manually. For dives imported from a computer or a file, these values come straight from the source and are locked to preserve their accuracy. Because you created this dive yourself, the extra **Dive Stats** and **Dive Computer** sections appear on the Overview edit sheet just for you.
+
+## Entering values
+
+- Numeric fields accept both a period (`.`) and a comma (`,`) as the decimal separator, so you can type numbers the way you normally would.
+- Many fields show a clear (✕) button to quickly empty them.
+- Several fields offer autocomplete suggestions drawn from your existing dives — for example diver names, buddies, sites, and dive centres — so repeated entries are faster and stay consistent.
 
 ## Units
-Values are stored using the unit system active at the time of entry (metric or imperial), recorded per-dive — so mixing metric and imperial entries across your logbook is safe; each dive remembers and displays in its own original unit unless you convert it.
+
+Values are stored using the unit system active at the time you create the dive (metric or imperial), and each dive remembers its own original units. Depth, temperature, pressure, volume, and weight fields all display the unit that was in effect when the dive was created, shown in the field label. This unit cannot be changed after the dive exists, so mixing metric and imperial entries across your logbook is safe — each dive keeps and displays its own original unit unless you convert it.
 
 ## After saving
-The new dive appears in your dive list immediately and can be edited, merged with another dive (see [Merging Dives](Merging-Dives)), or exported to XML/UDDF/PDF like any other entry.
+
+The new dive behaves like any other entry in your logbook. It can be edited again at any time, merged with another dive (see [Merging Dives](Merging-Dives)), or exported to XML, UDDF, or PDF.
 
 ## Related pages
+
 - [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync)
 - [Importing Dives From a File](Importing-Dives-From-File)
+- [Tank Templates](Tank-Templates)
+- [Merging Dives](Merging-Dives)
 - [Filtering Dives](Filtering-Dives)

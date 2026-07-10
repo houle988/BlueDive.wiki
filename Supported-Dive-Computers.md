@@ -3,7 +3,7 @@
 BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands.
 
 ## Brands with specific model icons/recognition
-Based on the current device icon catalogue, BlueDive has explicit model-level recognition for:
+BlueDive has explicit model-level recognition for the following computers, showing a dedicated icon and model name for each:
 
 - **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
 - **Suunto**: D5, EON Core, EON Steel, EON Steel Black
@@ -25,10 +25,32 @@ Based on the current device icon catalogue, BlueDive has explicit model-level re
 - **Seac**: Tablet
 - **Oceans**: S1
 
-If a specific model isn't recognised, BlueDive falls back to a brand-level icon (matched by a keyword in the Bluetooth advertisement name, e.g. "shearwater"), and finally to a generic gauge icon if the brand itself isn't recognised — the *sync* still works via libdivecomputer's broader hardware support even when the icon doesn't.
+## How icons are chosen
+BlueDive picks the best available icon for each computer in three tiers:
+
+1. **Model icon** — when the specific model is recognised, its dedicated icon and name are shown.
+2. **Brand icon** — if the exact model isn't recognised, BlueDive falls back to a brand-level icon matched by a keyword in the Bluetooth advertisement name (for example "shearwater", "suunto", or "apeks"). Recognised brand keywords cover Shearwater, Suunto, Scubapro, Mares, Oceanic, Aqualung, Sherwood, Heinrichs Weikamp / OSTC, Cressi, Divesoft, Deep Six, Deepblu, McLean, Oceans, Seac, Halcyon, Ratio, DiveSystem, and Apeks.
+3. **Generic icon** — if neither the model nor the brand is recognised, BlueDive shows a generic gauge icon. Garmin computers are a special case here: they display a watch-face icon instead of the generic gauge.
+
+The icon is purely cosmetic. Even when BlueDive shows a brand or generic icon, syncing still works through libdivecomputer's broader hardware support, so your dives download normally.
 
 ## A known quirk: phantom tanks
-Several brands (Aqualung, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Deepblu, Oceans, McLean) report every configured gas slot on the computer, even if only one was used on a given dive. BlueDive filters these out by default — see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for how to control this.
+Several families of dive computers report every configured gas slot as a separate "tank", even when only one gas was actually breathed on a given dive. This can create extra tanks with no pressure data in your dive log. The computers affected by this behaviour are:
+
+- Aqualung i200C, i300C, i550C, and i770R
+- Aqualung i330R and Apeks DSX
+- Oceanic Geo and Veo models
+- Sherwood Sage and Wisdom
+- Heinrichs Weikamp OSTC 2, 3, 4, and Sport
+- Cressi Goa, Cartesio, Leonardo 2.0, and Donatello
+- DeepSix Excursion
+- Deepblu Cosmiq
+- Oceans S1
+- McLean Extreme
+
+Shearwater, Suunto, Scubapro/Uwatec, Mares, Divesoft, and DiveSystem/Ratio computers are not affected — their dives already report only the tanks that were actually used.
+
+BlueDive can filter these phantom tanks out, but the filter is turned off by default, so all configured gas slots are imported unless you opt in. To turn it on, enable the "Filter unused tanks" option, which appears during sync only when you're connected to (or previously paired with) an affected computer. Leaving it off is useful if you carried a configured-but-unused tank, such as a pony bottle or bailout cylinder, and want every gas slot imported. See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more on controlling this setting.
 
 ## Missing your dive computer?
 BlueDive is source-available and welcomes contributions to add or improve dive computer support — see [CONTRIBUTING.md](https://github.com/houle988/BlueDive/blob/main/CONTRIBUTING.md) in the main repo.

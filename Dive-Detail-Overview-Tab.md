@@ -1,19 +1,108 @@
 # Dive Detail — Overview Tab
 
-Tapping a dive in your logbook opens its Dive Detail view, organised into tabs. The **Overview** tab (icon: chart line) is the default landing tab and summarises the dive at a glance.
+Tapping a dive in your logbook opens its Dive Detail view, organised into tabs. The **Overview** tab (chart-line icon) is the default landing tab and gives you a complete summary of the dive at a glance.
 
-## What's shown
-- **Dive number**, timestamp, and location, plus max depth and dive time as headline stats.
-- **Dive profile chart** — depth over time, with a legend distinguishing normal ascent rate from a **Fast Ascent** (10–18 m/min) and a **Dangerous Ascent** (≥18 m/min), so problem sections of the profile are visually flagged.
-- **Dive Information** section: dive #, diver, buddy/buddies, dive type, dive centre, guide/instructor, captain, boat, and tags.
-- **Photos** attached to the dive (with the ability to remove one).
-- **Equipment used** on the dive — gear items you tagged to this dive, each opening its own gear detail.
-- **Marine life sighted** — species logged for this specific dive.
+## Moving between dives
+
+When you open a dive from your logbook, you can move to the previous or next dive without going back to the list:
+
+- On iPhone and iPad, swipe left or right from the edge of the screen to slide to the next or previous dive.
+- On Mac, use the left and right chevron buttons at the top of the window.
+
+The dive number and site name shown at the top always reflect the dive you are currently viewing.
+
+## Header and dive profile
+
+The top card summarises the dive and shows its depth profile:
+
+- **Dive number and site name**, followed by the date and time and the location (site and country).
+- A **duration badge** (green) showing the total dive time, and, when applicable, a **surface interval badge** (orange) showing the time since your previous dive.
+- A **star rating** (out of five) for the dive, shown in the top-right corner.
+- The **depth profile chart** — depth plotted over time.
+
+When your dive includes recorded profile data from a dive computer, the chart also highlights how quickly you ascended:
+
+- **Fast ascent** — sections where you rose faster than 9 m/min are shaded orange.
+- **Dangerous ascent** — sections where you rose at 18 m/min or faster are shaded red.
+
+If temperature, tank pressure, or no-decompression limit (NDL) data was recorded, small companion charts appear beneath the profile showing the range for each (minimum to maximum) with a quick trend line. When a dive has no recorded profile, a representative sample curve is shown instead.
+
+## Statistics
+
+Below the profile is a grid of quick-reference cards covering the key numbers for the dive:
+
+- **Computer** — the name of the dive computer used.
+- **Serial** — the computer's serial number.
+- **Max** — maximum depth reached.
+- **Average** — average depth.
+- **Duration** — total dive time.
+- **Repetitive** — whether this was a repetitive dive (Yes or No).
+- **RMV** — respiratory minute volume (your gas consumption rate).
+- **SAC** — surface air consumption rate.
+- **Min Temp** — the lowest water temperature recorded.
+- **Gas Mix** — the gas used, listing each tank when there is more than one (for example, "Air / Nitrox 32%").
+- **Start Press.** — starting tank pressure, listed per tank when there is more than one.
+- **End Press.** — ending tank pressure, listed per tank when there is more than one.
+- **Weight** — the amount of weight carried.
+
+Depths, pressures, temperatures, and weights all follow the units you set in your preferences. A card shows a dash when the information isn't available.
+
+RMV and SAC need enough data to calculate. For dives with multiple tanks, a short message appears on these cards when a value can't be computed — either because the dive lacks dive-computer profile data, or because usage times for the tanks are missing.
+
+## Dive Information
+
+This section lists the people and details associated with the dive:
+
+- **Dive #** — the dive's number in your logbook.
+- **Diver** — the diver's name.
+- **Buddy(ies)** — the buddy or buddies you dived with.
+- **Dive Type** — the type or types of dive (reef, wreck, drift, night, and so on).
+- **Dive Center** — the dive centre or operator.
+- **Guide/Instructor** — the guide, divemaster, or instructor.
+- **Captain** — the boat captain or skipper.
+- **Boat** — the boat used.
+- **Tags** — any tags you added to the dive.
+- **Entry Type** — how you entered the water (shore, boat, and so on).
+
+Each entry shows a dash when it hasn't been filled in.
+
+## Photos
+
+Photos attached to the dive appear here in a horizontal strip:
+
+- Tap the plus button to add photos (up to ten at a time).
+- Tap a photo to view it full-screen, where you can save or remove it.
+- Tap the minus button, or press and hold a photo, to enter editing mode and remove individual photos with the red minus badge.
+
+## Equipment Used
+
+The gear you tagged to this dive appears as a row of cards, each showing the item's category and name:
+
+- Tap the plus button to add equipment from your gear list.
+- If you have created gear groups, a tray button lets you quickly apply a whole group to the dive at once. Items already on the dive are skipped, so nothing is duplicated.
+- Tap a gear card to open its detail and service information.
+- Tap the minus button, or press and hold a card, to enter editing mode and remove items.
+
+When no equipment has been recorded, the section shows a placeholder inviting you to add some.
+
+## Marine Life Seen
+
+Species logged for this specific dive appear as chips showing the name and how many you saw:
+
+- Tap the plus button to add a sighting, entering a name and choosing a quantity.
+- Tap a chip to edit that sighting.
+- Tap the minus button, or press and hold a chip, to enter editing mode and remove sightings.
+
+## Notes
+
+The last card shows any free-text notes you recorded for the dive. It displays a dash when no notes have been added.
 
 ## Editing
-Values here are editable in place (through the associated edit sheets) — the same fields available when [adding a dive manually](Adding-a-Dive-Manually).
+
+Use the pencil button at the top of the view to open the edit sheet for the Overview tab, where the fields shown here can be changed. These are the same fields available when [adding a dive manually](Adding-a-Dive-Manually). Photos, equipment, and marine life are managed directly from their sections using the plus and minus controls described above.
 
 ## Related pages
+
 - [Dive Detail — Site Details Tab](Dive-Site-Details-Tab)
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Detail — Gas Tab](Dive-Gas-Tab)
