@@ -52,12 +52,6 @@ Your diver profile and all app settings are reached from the Dives tab.
 - [Dive Map View](Dive-Map-View)
 - [Marine Life Log](Marine-Life-Log)
 
-### Dive Calculators
-- [Minimum Gas Calculator](Minimum-Gas-Calculator)
-- [Gas Density Calculator](Gas-Density-Calculator)
-- [Best Mix Calculator](Best-Mix-Calculator)
-- [Enabling the Calculators Menu](Enabling-the-Calculators-Menu)
-
 ### Equipment
 - [Equipment & Gear List](Equipment-Gear-List)
 - [Gear Groups](Gear-Groups)
