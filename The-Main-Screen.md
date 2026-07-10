@@ -1,7 +1,5 @@
 # Explanation of the Main Screen #
 
-These pages are 🚧 *under construction* 🚧, please have patience as they get updated to highlight the features of the app.
-
 The Main Screen of BlueDive is your home base. It shows your logbook of dives and gives you access to nearly everything else in the app through a set of buttons along the top, a search bar, and the tab bar at the bottom. This section provides an overview of the key components of the Main Screen.
 
 The following two images show the Main Screen of BlueDive; the first image is from the iPhone version of the app (in Dark Mode) before any dives have been added to the app, while the second image is from the iPad version of the app (in Light Mode) with a bunch of dives added, from more than one diver.
@@ -38,7 +36,13 @@ The following images have numbered bubbles added to highlight the key components
 
 At the top of the dive list is a search bar. As you type, the list narrows to only the dives that match your text. The search looks across many parts of each dive at once, so a single term can match a site name, a location, a buddy, a diver name, a country, a dive type, a tag, or a dive number. This makes it easy to find a dive even when you only remember one detail about it, such as a buddy's name or the country you were diving in.
 
-If nothing matches your search or your active filters, the list shows a **No dives found** message with a suggestion to try other keywords or change the filters. When filters are active, a **Clear filters** button appears so you can quickly return to the full list.
+If nothing matches your search or your active filters, the list shows a **No dives found** message with a suggestion to try other keywords or modify the filters. When one or more filters are active, a **Clear filters** button appears beneath the message so you can quickly return to the full list.
+
+### Filters and Sorting ###
+
+The **Filters** button opens a panel where you can narrow the dive list and choose how it is sorted. You can filter by year, gas type, depth range (a minimum, a maximum, or both), minimum star rating, country, dive type, tag, and marine life. When filtering by marine life you can choose to match dives that include **any** of the selected species or **all** of them. Several of the filters can also be reversed, so you can just as easily show every dive *except* a chosen year, gas type, country, or dive type.
+
+You can sort the list by date (newest or oldest first), by depth (deepest first), by duration (longest first), or by dive number (highest or lowest first). Changing the sort order alone does not affect the Filters button — it only turns orange and shows a badge when one or more filters are active, giving you an at-a-glance reminder that you are not looking at your full logbook.
 
 ### Reading the Dive List ###
 
@@ -47,7 +51,7 @@ Each row in the dive list summarizes a single dive at a glance:
 - The **dive number** appears at the top left, along with a flag representing the dive's country.
 - A **fish icon** appears beneath the flag when the dive has marine life sightings recorded.
 - The **site name** is shown as the row's title.
-- Colored badges show the **dive duration** and, when applicable, the **surface interval** since the previous dive.
+- A green badge shows the **dive duration**, and an orange badge shows the **surface interval** since the previous dive whenever there is one to display.
 - The **location and country** are shown, with a small pin icon when GPS coordinates are available.
 - The **date and time** of the dive appear below the location.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.

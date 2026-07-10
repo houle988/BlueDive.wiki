@@ -9,7 +9,7 @@ The very first screen you see is titled **Important Notice**, with the subtitle 
 The notice covers three key points:
 
 - **Dive Log Only** — BlueDive is strictly a dive logging application designed to record and organize your dive history. It is not a dive planning tool and must never be used as such.
-- **Proper Training Required** — All dives should be planned and conducted with proper training and certification from a recognized dive agency (such as PADI, SSI, NAUI, CMAS, BSAC, or equivalent).
+- **Proper Training Required** — All dives should be planned and conducted with proper training and certification from a recognized dive agency (e.g. PADI, SSI, NAUI, CMAS, BSAC, or equivalent).
 - **No Liability** — BlueDive and its developers assume no responsibility or liability for dive planning, dive safety decisions, or any incidents related to diving activities. Always follow safe diving practices and your training.
 
 ### Accepting the notice
@@ -28,7 +28,7 @@ The Important Notice appears the first time you open the app, and it reappears w
 
 ## Welcome Tour
 
-Once you have accepted the notice, a five-page **Welcome Tour** introduces you to what BlueDive can do. Each page shows a themed set of features so you can quickly get a feel for the app.
+Once you have accepted the notice, a five-page **Welcome Tour** introduces you to what BlueDive can do. Each page groups a themed set of features so you can quickly get a feel for the app.
 
 ### The five pages
 
