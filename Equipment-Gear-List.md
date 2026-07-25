@@ -61,9 +61,11 @@ Swipe an item in the list to delete it. Deleting an item also cancels any schedu
 The overflow menu (the "…" button in the toolbar) includes options to export and import your gear.
 
 - **Export** writes a file named `BlueDive_Gear_<date>.xml` containing all of your gear items, gear groups, and tank templates. Export is unavailable when you have no gear. On iPhone and iPad you choose where to save the file; on Mac a save dialog lets you pick the location and name.
-- **Import** lets you pick a previously exported XML file. BlueDive reads the gear items, gear groups, and tank templates from it, skipping anything that already exists so you don't end up with duplicates. When it finishes, an **Import Successful** message tells you how many gear items, groups, and tank templates were added. If a gear group referenced items that could not be matched, those members are skipped and the message notes how many were left out. If the file can't be read or contains no gear data, an error message explains what went wrong.
+- **Import** gives you two options:
+  - **BlueDive XML** — pick a previously exported BlueDive XML file. BlueDive reads the gear items, gear groups, and tank templates from it, skipping anything that already exists so you don't end up with duplicates. When it finishes, an **Import Successful** message tells you how many gear items, groups, and tank templates were added. If a gear group referenced items that could not be matched, those members are skipped and the message notes how many were left out. If the file can't be read or contains no gear data, an error message explains what went wrong.
+  - **MacDive CSV** — import your gear directly from a MacDive CSV export. Tap the import button, choose your MacDive gear CSV file, then select the weight unit used in that export (kilograms or pounds). BlueDive imports all items from the file, including manufacturer, model, category, serial number, purchase information, and service dates.
 
-This makes it easy to move your inventory between devices or keep a backup.
+This makes it easy to move your inventory between devices, migrate from MacDive, or keep a backup.
 
 ## Gear Groups
 Related items can be organised into **Gear Groups** (e.g. "Cold Water Setup" or "Travel Kit"). Open Gear Groups from the overflow menu — see [Gear Groups](Gear-Groups).

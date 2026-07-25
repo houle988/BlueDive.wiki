@@ -62,6 +62,7 @@ See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 - **About BlueDive** — version, contributors, and acknowledgements.
 - **Disclaimer** — review the safety disclaimer shown on first launch.
 - **Welcome Tour** — replay the feature walkthrough shown on first launch (see [First Time Opening the App](First-Time-Opening-the-App)).
+- **Launch Animation** — replay the animation shown the first time you opened BlueDive.
 
 ## Related pages
 - [First Time Opening the App](First-Time-Opening-the-App)

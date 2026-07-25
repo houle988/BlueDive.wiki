@@ -25,6 +25,19 @@ When your dive includes recorded profile data from a dive computer, the chart al
 - **Fast ascent** — sections where you rose faster than 9 m/min are shaded orange.
 - **Dangerous ascent** — sections where you rose at 18 m/min or faster are shaded red.
 
+### PPO₂ overlay
+
+A **PPO₂** button above the chart toggles an optional partial pressure of oxygen overlay on the depth profile. When enabled, the profile is colour-coded by oxygen partial pressure:
+
+| Colour | Range | Zone |
+|--------|-------|------|
+| Blue | < 0.18 bar | Hypoxic |
+| Green | 0.18 – 1.4 bar | Safe |
+| Yellow | 1.4 – 1.6 bar | Caution |
+| Red | > 1.6 bar | High |
+
+Values are taken directly from your dive computer's O₂ sensors when available; otherwise PPO₂ is calculated from the active gas mix and depth. The chart tooltip also shows the PPO₂ value at the point you are hovering over.
+
 If temperature, tank pressure, or no-decompression limit (NDL) data was recorded, small companion charts appear beneath the profile showing the range for each (minimum to maximum) with a quick trend line. When a dive has no recorded profile, a representative sample curve is shown instead.
 
 ## Statistics

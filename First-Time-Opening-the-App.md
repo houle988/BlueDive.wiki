@@ -1,6 +1,10 @@
 # First Time Opening the App
 
-When you launch BlueDive for the first time after installing it, two screens greet you before you reach the main app: an **Important Notice** (the disclaimer) and a short **Welcome Tour**. This page explains what each screen does and what to expect.
+When you launch BlueDive for the first time after installing it, a launch animation plays, followed by two screens before you reach the main app: an **Important Notice** (the disclaimer) and a short **Welcome Tour**. This page explains what each screen does and what to expect.
+
+## Launch Animation
+
+The first time you open BlueDive, a short animated sequence plays before anything else appears. You can replay it anytime from **Settings → About → Launch Animation**.
 
 ## Important Notice (Disclaimer)
 
