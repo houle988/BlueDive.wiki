@@ -49,6 +49,17 @@ If the value can't be read as valid hexadecimal, BlueDive shows an **Invalid hex
 
 Setting the fingerprint to a value that no longer matches any dive on the computer, or clearing it, will cause the next sync to re-download more dives than usual. Only change this if you understand the effect on your next sync.
 
+### Finding a fingerprint from a specific dive
+
+If you want to set the sync bookmark to a particular point in time — so the next sync re-downloads only dives newer than that one — you can copy the fingerprint directly from any dive in your logbook:
+
+1. Open the dive in your logbook.
+2. Tap the **Samples** tab (waveform icon).
+3. The **Fingerprint** section shows the hexadecimal value associated with that dive. Tap the copy button at the top-right of the section to copy it.
+4. Paste that value into the **Override (hex)** field on the Sync Fingerprints screen and tap **Save**.
+
+The next sync with that computer will download only dives recorded after the one whose fingerprint you set.
+
 ## Making a device sync everything again
 
 The Sync Fingerprints screen is view-and-edit only; it does not remove devices. To make a dive computer re-download all of its dives from scratch, remove it from your known devices from the **Sync** screen instead:

@@ -1,42 +1,67 @@
 # Gear Service & Maintenance
 
-BlueDive tracks maintenance for each piece of equipment and can remind you when service is due.
+BlueDive tracks the full maintenance history for each piece of equipment and can remind you when service is due.
 
-## Setting up tracking
-Open a gear item and choose **Mark as Serviced** to record its first service. When you record a service you can also schedule the next service date, which starts the countdown to the next due date. Until a service is recorded, the item shows "No Maintenance Recorded" and the maintenance panel shows "No Maintenance Scheduled."
+## Maintenance history
+
+Each gear item has a **Maintenance History** — a list of individual service records. Each record stores:
+- **Date** — when the service was performed
+- **Description** — what was done (e.g. "Annual overhaul", "O-ring replacement")
+- **Cost** (optional) — the amount paid for the service
+
+Records are displayed in reverse-chronological order. When two or more records have costs, a **Total Cost** line shows the combined amount at the bottom of the list.
+
+## Logging a service
+
+1. Open the gear item from the Equipment tab.
+2. Tap **Mark as Serviced** — from the status banner, from the **Maintenance History** section header, or from the menu in the top-right corner.
+3. Pick the **Service Date** (today or any past date).
+4. Enter a **Description** of the work done.
+5. Optionally enter a **Cost**.
+6. Optionally turn on **Schedule Next Service** and pick the next due date to start a new countdown.
+7. Tap **Confirm**.
+
+The new record appears in Maintenance History, and **Last Maintenance** is updated to reflect the most recent service date across all records.
+
+## Editing or deleting a record
+
+Tap any record in the Maintenance History list to open it in the edit sheet. You can update the date, description, and cost, then tap **Save**. To remove a record, open it and tap **Delete Record** — a confirmation dialog appears before the record is permanently removed.
+
+## Legacy notes
+
+If a gear item was previously tracked with a single free-text maintenance note (before service records were introduced), that note is preserved and shown with a **Legacy Note** badge. Tapping it opens it in the edit sheet, where you can add a confirmed date and convert it to a proper dated record by tapping **Save**. Legacy notes without a confirmed date do not contribute to the **Last Maintenance** date.
 
 ## What's tracked
-- **Last service date** — the most recent date you marked the item as serviced, along with how many days ago that was.
-- **Next service due date** — an optional date you set when recording a service. When set, BlueDive shows a countdown gauge with the days remaining.
-- **Maintenance Log** — a free-text log where you can keep notes about service events. You edit this from the equipment's edit screen, not from the Mark as Serviced flow.
-- **Usage statistics** — the total number of dives logged with the item and the total submerged time on it.
 
-Usage statistics reflect the item's entire history: they count every dive ever logged with the gear and all of that submerged time, not just activity since the last service. Use them alongside the calendar-based due date to get a fuller picture of wear.
+- **Last Maintenance** — the most recent real service date across all records, along with how many days ago that was. Updated automatically whenever you add, edit, or delete a record.
+- **Next Maintenance** — an optional date you can set when logging a service. When set, BlueDive shows a countdown gauge and can send a reminder notification.
+- **Total Cost** — the sum of all record costs, shown when at least two records have a cost entered.
+- **Usage statistics** — total dives and total submerged time logged with the item. These reflect the item's entire history and are not reset when you log a service.
 
 ## Status indicators
-When the next service due date is within 30 days, or on or past that date, the item shows a highlighted status banner at the top of its detail screen. The banner reads one of the following:
+
+When the next service due date is within 30 days, or on or past that date, a highlighted status banner appears at the top of the item's screen:
+
 - **SERVICE OVERDUE** — the due date is today or has already passed. The banner shows the due date and how many days ago it was.
 - **SERVICE DUE IN _N_ DAYS** — the due date is within the next 30 days. The banner shows the due date and how many days remain.
 
-When the due date is more than 30 days away, no status banner appears; the countdown gauge still shows the days remaining. If no next service date has been set at all, there is no due-date status to display.
+When the due date is more than 30 days away, no banner appears, but the countdown gauge still shows the days remaining. If no next service date has been set, there is nothing to display.
 
-These statuses also feed into the counts shown on the [Equipment list](Equipment-Gear-List) (for example, "2 overdue, 1 due soon").
+These statuses also feed into the counts shown on the [Equipment list](Equipment-Gear-List) — for example, "2 overdue, 1 due soon."
 
-## Recording a service
-1. Open the gear item.
-2. Choose **Mark as Serviced** — either from the status banner or from the menu in the top-right corner.
-3. Pick the **Service Date** (today or any past date).
-4. Optionally turn on **Schedule Next Service** and pick the next service date to start a new countdown. Leaving this off records the service without setting a new due date.
-5. Tap **Confirm**.
+## Clearing all records
 
-Recording a service updates the last service date (and the next due date, if you scheduled one). It does not add anything to the Maintenance Log and does not prompt for notes — keep written notes in the Maintenance Log via the edit screen.
-
-## Resetting maintenance
-The menu in the top-right corner includes **Reset Maintenance**. This clears the recorded last service date so the item returns to an unserviced state. It does not change usage statistics — the dive count and submerged time always reflect the item's full history and are not reset here.
+The menu in the top-right corner includes **Clear All Records**. This permanently removes every service record for the item, resets the last service date, and cancels any scheduled maintenance reminder. A confirmation dialog appears before anything is deleted.
 
 ## Notifications
-If enabled in [Notifications & Reminders](Notifications-and-Reminders), BlueDive can send a reminder as a gear item's next service date approaches. Recording a service reschedules the reminder based on the new due date, and tapping the notification opens the item directly.
+
+If enabled in [Notifications & Reminders](Notifications-and-Reminders), BlueDive can send a reminder as a gear item's next service date approaches. Logging a new service reschedules the reminder based on the new due date, and tapping the notification opens the item directly.
+
+## Import & export
+
+Service records are fully preserved when you export and re-import gear using BlueDive XML. Each record is exported with its unique ID, date, description, cost, and legacy flag, so the entire history round-trips without loss. When re-importing a gear item that already exists, BlueDive only updates its service data if the imported file contains a newer service date — it never overwrites a more recent local history with an older one.
 
 ## Related pages
+
 - [Equipment & Gear List](Equipment-Gear-List)
 - [Notifications & Reminders](Notifications-and-Reminders)

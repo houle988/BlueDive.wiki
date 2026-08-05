@@ -48,6 +48,7 @@ See [Backing Up Your Data](Data-Backup-iCloud-Sync) for more.
 Manage syncing your dive data across your devices.
 - **iCloud account** — shows the current status of your iCloud account (for example, signed in, no account, restricted, or temporarily unavailable).
 - **iCloud sync** — turn syncing of your dive data across devices on or off.
+- **Export Sync Log** — appears when iCloud sync is enabled. Exports a plain-text file containing the past 15 minutes of sync activity, along with a snapshot of network status, RAM, and CPU at the time of export. Useful when troubleshooting sync issues. Functional on iPhone and iPad only; on Mac the button is visible but does nothing — use the Export Sync Log button in the [iCloud Sync Status](iCloud-Sync-Status) sheet instead.
 
 Changes to the iCloud sync setting take effect after you restart the app. If sync is enabled but no iCloud account is available, BlueDive stores your data locally until you sign in and shows a warning to that effect. See [iCloud Sync](Data-Backup-iCloud-Sync) for more.
 

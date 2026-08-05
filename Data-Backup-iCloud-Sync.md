@@ -36,9 +36,31 @@ BlueDive can keep your dive data in sync across all of your Apple devices signed
 - Changes to the iCloud sync toggle take effect after you restart the app; they are not applied instantly.
 - If sync is turned on but no iCloud account is available, BlueDive warns you that your data will be stored locally on the device until you sign in, rather than failing silently. Once you sign in, syncing resumes.
 
+## Export Sync Log
+
+The **Export Sync Log** feature produces a plain-text file that captures a snapshot of recent iCloud sync activity. It is available from two places:
+
+- **Settings → iCloud → Export Sync Log** — functional on iPhone and iPad. On Mac the button is visible but does nothing; use the sheet instead.
+- The **Export Sync Log** button in the [iCloud Sync Status](iCloud-Sync-Status) sheet, which is opened by tapping the cloud icon in the toolbar (available on all platforms when iCloud sync is enabled)
+
+The log covers the **past 15 minutes** of sync events recorded since the app was last launched and includes:
+
+- App version and build number
+- Device model and operating system version (iOS/iPadOS)
+- Network connection type at the time of export (Wi-Fi, Cellular, Wi-Fi + Cellular, or None)
+- System RAM usage: active + wired + compressed memory in use, free memory, and total physical memory
+- System-wide CPU usage percentage and core count (two 100 ms-apart samples)
+- CloudKit container identifier
+- iCloud account status and an anonymised account identifier
+- Low Power Mode status
+- A timestamped list of upload, download, and setup events, each showing success or failure, duration, and any error details
+
+Events are only recorded while the app is running; the log is not persisted between launches. If no events occurred in the past 15 minutes, the log says so.
+
 ## Show database in Finder (macOS)
 On macOS, the **Show database in Finder** button opens the folder that holds your raw database files. This is useful for advanced troubleshooting or for making a manual copy of the files outside the built-in backup.
 
 ## Related pages
+- [iCloud Sync Status](iCloud-Sync-Status)
 - [Resetting Preferences & Erasing Data](Reset-and-Erase-Data)
 - [Exporting a Dive](Exporting-a-Dive)

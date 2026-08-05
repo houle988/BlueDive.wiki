@@ -7,7 +7,7 @@ Gear is organised by category. The available categories are:
 
 Wetsuit, Tank, First Stage, Second Stage, BCD/Backplate, Weights, Computer, Fins, Mask, Snorkel, Undersuit, Drysuit, Reel, Gloves, Backplate, Hood, Boots, Knife, Light, Compass, SMB, Wing, Transmitter, Analyzer, SPG, Whistle, Tool, and Other.
 
-Each category has its own icon and colour so you can spot items at a glance in the list.
+Each category has its own icon and colour so you can spot items at a glance in the list. When a gear item has a manufacturer set, BlueDive displays the brand logo if it is recognised — otherwise it falls back to the category icon.
 
 ## What's tracked per item
 - Name, category, manufacturer, and model
@@ -16,7 +16,7 @@ Each category has its own icon and colour so you can spot items at a glance in t
 - Weight contribution (used in dive weighting calculations), in kilograms or pounds
 - Next service due date
 - Last service date, which is recorded when you mark the item as serviced
-- A free-text service history log and general notes
+- A structured maintenance history (individual service records with date, description, and optional cost) and general notes
 - Which diver the item belongs to
 - Which dives it's been used on — BlueDive automatically tracks total dive count, total bottom time, and average time per dive for each item
 
@@ -65,7 +65,7 @@ The overflow menu (the "…" button in the toolbar) includes options to export a
   - **BlueDive XML** — pick a previously exported BlueDive XML file. BlueDive reads the gear items, gear groups, and tank templates from it, skipping anything that already exists so you don't end up with duplicates. When it finishes, an **Import Successful** message tells you how many gear items, groups, and tank templates were added. If a gear group referenced items that could not be matched, those members are skipped and the message notes how many were left out. If the file can't be read or contains no gear data, an error message explains what went wrong.
   - **MacDive CSV** — import your gear directly from a MacDive CSV export. Tap the import button, choose your MacDive gear CSV file, then select the weight unit used in that export (kilograms or pounds). BlueDive imports all items from the file, including manufacturer, model, category, serial number, purchase information, and service dates.
 
-This makes it easy to move your inventory between devices, migrate from MacDive, or keep a backup.
+This makes it easy to move your inventory between devices, migrate from MacDive, or keep a backup. In all cases BlueDive avoids creating duplicates — see [Gear Deduplication](Gear-Deduplication) for details on how items are matched.
 
 ## Gear Groups
 Related items can be organised into **Gear Groups** (e.g. "Cold Water Setup" or "Travel Kit"). Open Gear Groups from the overflow menu — see [Gear Groups](Gear-Groups).
@@ -77,3 +77,4 @@ Reusable tank definitions are managed under **Tank Templates**, also available f
 - [Gear Service & Maintenance](Gear-Service-and-Maintenance)
 - [Gear Groups](Gear-Groups)
 - [Tank Templates](Tank-Templates)
+- [Gear Deduplication](Gear-Deduplication)

@@ -65,6 +65,7 @@ Your diver profile and all app settings are reached from the Dives tab.
 - [Appearance & Language](Appearance-and-Language)
 - [Notifications & Reminders](Notifications-and-Reminders)
 - [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [iCloud Sync Status](iCloud-Sync-Status)
 - [Resetting Preferences & Erasing Data](Reset-and-Erase-Data)
 
 ### Widget
@@ -86,10 +87,11 @@ The Dives tab is the home base for your logbook. From here you can:
 - **Add a dive** — tap the plus button to add a dive manually, sync from a Bluetooth dive computer, or import from a file.
 - **Search** — use the search field to find dives by site, location, buddy, diver name, country, dive type, tag, or dive number.
 - **Filter and sort** — tap the filter button to narrow your dives by year, gas type, depth range, rating, country, dive type, tag, or marine life, and to choose how the list is sorted. A badge shows how many filters are active.
-- **Open the tools menu** — reach the Statistics dashboard, My Trips, the Calendar heatmap, and the Marine Life log.
+- **Open the more options menu** — tap the three-dot button to reach the Statistics dashboard, My Trips, the Calendar heatmap, the Marine Life log, export options, and merge.
+- **Check iCloud sync** — when iCloud sync is enabled, a cloud icon appears next to the Settings button showing the current sync state at a glance. Tap it to open the iCloud Sync Status sheet.
 - **Open Settings** — tap the gear icon to reach all app preferences.
-- **Open your Diver Profile** — reach your personal diver details.
-- **Export, merge, and delete** — export all dives to XML or UDDF, merge two dives, or delete dives you no longer want.
+- **Open your Diver Profile** — tap the three-dot menu and choose Profile.
+- **Export and merge** — export all dives to XML or UDDF, or merge two dives from the three-dot menu.
 
 When your logbook is empty, the screen displays a **Ready?** heading with the message **Waiting for importing data…** — add a dive manually, sync from a dive computer, or import a file to get started. Pull down on the dive list to refresh and trigger an iCloud sync.
 

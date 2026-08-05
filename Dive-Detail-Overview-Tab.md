@@ -83,7 +83,7 @@ Each entry shows a dash when it hasn't been filled in.
 
 Photos attached to the dive appear here in a horizontal strip:
 
-- Tap the plus button to add photos (up to ten at a time).
+- Tap the plus button to open the import menu, then choose **Apple Photos** to pick from your photo library or **Import from Files** to select image files directly. Up to ten photos can be added per batch.
 - Tap a photo to view it full-screen, where you can save or remove it.
 - Tap the minus button, or press and hold a photo, to enter editing mode and remove individual photos with the red minus badge.
 
@@ -113,6 +113,17 @@ The last card shows any free-text notes you recorded for the dive. It displays a
 ## Editing
 
 Use the pencil button at the top of the view to open the edit sheet for the Overview tab, where the fields shown here can be changed. These are the same fields available when [adding a dive manually](Adding-a-Dive-Manually). Photos, equipment, and marine life are managed directly from their sections using the plus and minus controls described above.
+
+### Editing the date and time
+
+The dive's date and start time can be changed directly from the Overview edit sheet:
+
+- On **iPhone and iPad**, the picker shows hours and minutes. Any seconds recorded by your dive computer are kept exactly as they were — they are never discarded when you save.
+- On **Mac**, the picker includes a seconds field, so you can set the time precisely to the second.
+
+Changing the date or time updates the dive's position in your logbook order. The Statistics dashboard, Calendar heatmap, and Dive Trips view all refresh to reflect the new date as soon as you save.
+
+When you save a date or time change, BlueDive automatically recalculates surface intervals for all dives by the same diver so they stay accurate. You can also trigger a full recalculation across all divers at any time from Settings.
 
 ## Related pages
 

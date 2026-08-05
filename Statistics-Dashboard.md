@@ -1,6 +1,6 @@
 # Statistics Dashboard
 
-Opened from the **Tools** menu in the toolbar (**Stats**), this screen aggregates numbers across your whole logbook — or across a filtered subset, so you can focus on a single trip, gas type, country, and more. The number of active filters is shown right on the filter button in the toolbar.
+Opened from the **more options menu** (three-dot button) in the toolbar (**Stats**), this screen aggregates numbers across your whole logbook — or across a filtered subset, so you can focus on a single trip, gas type, country, and more. The number of active filters is shown right on the filter button in the toolbar.
 
 ## Filtering what you see
 

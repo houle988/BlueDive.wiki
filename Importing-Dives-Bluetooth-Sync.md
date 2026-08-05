@@ -75,6 +75,8 @@ The top of the screen shows the current stage with an icon and status text:
 - **Downloading**, with a progress bar and a running count of dives downloaded.
 - **Importing** while saving dives to your logbook.
 
+A **Close** button is available during the Downloading stage if you need to abort a stalled transfer — tapping it cancels the connection and returns you to the scanner. The button is not available during Connecting or Importing.
+
 To keep the transfer from being interrupted, your screen stays awake while a sync is active.
 
 Once the dives have been downloaded, BlueDive asks whether you want to import them, showing how many dives it found. Choose **Import** to add them, or **Cancel** to discard the download.

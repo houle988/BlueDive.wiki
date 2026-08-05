@@ -26,15 +26,9 @@ A grid of six cards summarizes your diving activity, drawn automatically from yo
 
 ## Next Goals
 
-The **Next Goals** section shows progress bars toward diving milestones, calculated automatically from your logged dives. Each goal displays your current count against its target, with a progress bar that fills as you get closer.
+The **Next Goals** section shows progress bars toward diving milestones, calculated automatically from your logged dives. Each goal displays how many dives, countries, or species remain until the next target, with a progress bar that shifts from red to green as you get closer.
 
-The app tracks these milestones:
-
-- **Dives**: 100, 250, 500, 750, 1,000, 1,500, 2,000, and 2,500 dives.
-- **Countries visited**: 5 and 10 countries.
-- **Species**: 25 and 50 species.
-
-Only goals you haven't yet reached are shown, and the section displays up to four at a time — your closest upcoming milestones. Once every goal has been completed, the section no longer appears.
+Goals are dynamic — dive targets are calculated relative to your current total using tier-based increments (25 dives at a time when you have fewer than 100, then 100, 250, or 500 as your total grows), so there is always a reachable next milestone. Fixed milestones are also tracked for countries visited (5, 10, and 30) and species recorded (25, 50, and 100). Up to ten goals are shown at a time. Once every goal has been completed, the section no longer appears.
 
 ## Most Observed Creatures
 

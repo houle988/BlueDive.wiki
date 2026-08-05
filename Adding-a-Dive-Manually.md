@@ -22,7 +22,7 @@ Once you tap **Add**, BlueDive creates the new dive and it appears immediately i
 
 - **Dive number** is set to one higher than the highest number already in your logbook.
 - **Diver** is pre-filled with your saved diver name, if you have set one in your profile.
-- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you change the date and time later, keep in mind the surface interval reflects the values in your logbook.
+- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you change the date and time later via the Overview edit sheet, BlueDive automatically recalculates surface intervals for all dives by the same diver so they stay accurate.
 
 All other fields start empty (or at zero) and are ready for you to fill in during Step 2.
 
