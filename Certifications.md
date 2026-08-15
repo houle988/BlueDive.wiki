@@ -1,6 +1,6 @@
 # Certifications
 
-The **Certifications** tab keeps a record of your diving qualifications, organised by training agency, with expiry tracking and renewal reminders where relevant.
+Certifications are managed from the **Documents** tab, which combines your diving qualifications and insurance records in one place. Certifications are organised by training agency, with expiry tracking and renewal reminders where relevant.
 
 ## What's tracked per certification
 - Certification name
@@ -14,7 +14,7 @@ The **Certifications** tab keeps a record of your diving qualifications, organis
 - Notes
 
 ## Adding a certification
-1. Open the **Certifications** tab.
+1. Open the **Documents** tab.
 2. Tap the **plus** button in the toolbar (or **Add a certification** on the empty screen).
 3. Choose the organisation, then pick a level from the matching list.
 4. The certification name is filled in automatically from the organisation and level, but you can edit it to whatever you prefer.
@@ -37,7 +37,11 @@ Certifications that have an expiration date are flagged as:
 
 Certifications without an expiration date are shown as **Active**, since they do not expire.
 
-A dedicated **Expiring Soon** section appears at the top of the list whenever any certification is within 30 days of its expiry date, showing how many days remain for each one.
+Two banners can appear at the top of the Documents screen:
+- A red **Expired** banner listing certifications whose expiry date has already passed.
+- An orange **Expiring Soon** banner listing certifications within 30 days of their expiry date, showing how many days remain for each.
+
+These banners cover both certifications and insurance policies together, so everything overdue or coming up for renewal is visible in one place.
 
 ## Exporting certifications
 You can save a copy of your certifications as a file:

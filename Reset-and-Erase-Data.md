@@ -44,14 +44,14 @@ Erasing also clears all scheduled and delivered notifications, removes the app i
 BlueDive is explicit about the consequences before you confirm:
 
 > **Erase all local and remote data?**
-> This will permanently delete all your data from this device and iCloud. This action cannot be undone. The app will close after 30 seconds.
+> This will permanently delete all your data from this device and iCloud. This action cannot be undone.
 
 ### What happens during the erase
 
 1. After you confirm, BlueDive shows "Erasing all data…" while it removes your records.
-2. Once the data is deleted, a completion message appears with a 30-second countdown ("App will close in Ns"). If any part of the erase did not fully succeed, the message includes how many errors occurred.
-3. The 30-second wait gives iCloud time to finish removing the deletions from your account across your devices.
-4. When the countdown reaches zero, the app closes automatically.
+2. Once the data is deleted, a completion message appears. If any part of the erase did not fully succeed, the message includes how many errors occurred.
+3. A message guides you to watch the cloud icon on the main screen and wait for iCloud to finish uploading your deletions across your devices.
+4. Once the cloud icon confirms sync is complete, close the app yourself. The app no longer closes automatically.
 
 **There is no undo for this action.** If you want a safety net beforehand, take a [database backup](Data-Backup-iCloud-Sync) first.
 

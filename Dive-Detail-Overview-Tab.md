@@ -35,6 +35,8 @@ A **PPO₂** button above the chart toggles an optional partial pressure of oxyg
 
 Values are taken directly from your dive computer's O₂ sensors when available; otherwise PPO₂ is calculated from the active gas mix and depth. The chart tooltip also shows the PPO₂ value at the point you are hovering over.
 
+For CCR dives with per-sensor O₂ data, the chart shows one coloured line per sensor cell (S1, S2, S3) instead of a single PPO₂ line — useful for spotting a cell that is drifting or reading low. The tooltip shows the voted PPO₂ alongside each individual sensor's value at the selected point. OC dives are unaffected.
+
 If temperature, tank pressure, or no-decompression limit (NDL) data was recorded, small companion charts appear beneath the profile showing the range for each (minimum to maximum) with a quick trend line. When a dive has no recorded profile, a representative sample curve is shown instead.
 
 ## Statistics

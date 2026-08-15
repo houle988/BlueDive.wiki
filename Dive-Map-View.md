@@ -36,6 +36,7 @@ Tapping a single pin, or a dive within a cluster list, brings up a summary card 
 - The **site name**.
 - The **location and country**, shown with a location marker icon when the dive has GPS coordinates. If no name or country is recorded, it reads "Unknown location."
 - A **fish icon** when marine life was logged on the dive.
+- A **camera icon** when photos are attached to the dive.
 - **Max Depth**, **Duration**, and **Date**.
 - A **View Details** button that opens the dive's full [detail view](Dive-Detail-Overview-Tab).
 

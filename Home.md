@@ -13,7 +13,7 @@ BlueDive is organized into four main tabs along the bottom of the screen:
 - **Dives** — your logbook. This is where you add, import, browse, search, and filter your dives, and where you reach stats, trips, the calendar, marine life, and the dive calculators.
 - **Map** — see all of your dive sites plotted on a map.
 - **Equipment** — manage your gear, gear groups, service history, and tank templates.
-- **Certifications** — track your diving certifications and diving insurance.
+- **Documents** — track your diving certifications and diving insurance.
 
 Your diver profile and all app settings are reached from the Dives tab.
 
