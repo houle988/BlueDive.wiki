@@ -19,9 +19,7 @@ Because it captures the entire database, a backup is the best way to preserve yo
 1. Open **Settings** and go to the **Data** section.
 2. Tap **Backup database**.
 3. BlueDive prepares a compressed archive named **BlueDive-Backup-YYYY-MM-DD.zip**, using the date the backup was made.
-4. Choose where to save it:
-   - On macOS, a **Save Backup** window appears so you can pick a folder and confirm the file name.
-   - On iOS and iPadOS, a save sheet appears so you can store the file in Files, iCloud Drive, or another location.
+4. A save sheet appears so you can store the file in Files, iCloud Drive, or another location.
 
 Keep your backup somewhere safe, such as an external drive or a cloud folder. To restore later, you will need access to the archive file you saved.
 
@@ -40,7 +38,7 @@ BlueDive can keep your dive data in sync across all of your Apple devices signed
 
 The **Export Sync Log** feature produces a plain-text file that captures a snapshot of recent iCloud sync activity. It is available from two places:
 
-- **Settings → iCloud → Export Sync Log** — functional on iPhone and iPad. On Mac the button is visible but does nothing; use the sheet instead.
+- **Settings → iCloud → Export Sync Log**
 - The **Export Sync Log** button in the [iCloud Sync Status](iCloud-Sync-Status) sheet, which is opened by tapping the cloud icon in the toolbar (available on all platforms when iCloud sync is enabled)
 
 The log covers the **past 15 minutes** of sync events recorded since the app was last launched and includes:
@@ -56,9 +54,6 @@ The log covers the **past 15 minutes** of sync events recorded since the app was
 - A timestamped list of upload, download, and setup events, each showing success or failure, duration, and any error details
 
 Events are only recorded while the app is running; the log is not persisted between launches. If no events occurred in the past 15 minutes, the log says so.
-
-## Show database in Finder (macOS)
-On macOS, the **Show database in Finder** button opens the folder that holds your raw database files. This is useful for advanced troubleshooting or for making a manual copy of the files outside the built-in backup.
 
 ## Related pages
 - [iCloud Sync Status](iCloud-Sync-Status)

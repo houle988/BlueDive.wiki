@@ -4,10 +4,7 @@ Tapping a dive in your logbook opens its Dive Detail view, organised into tabs. 
 
 ## Moving between dives
 
-When you open a dive from your logbook, you can move to the previous or next dive without going back to the list:
-
-- On iPhone and iPad, swipe left or right from the edge of the screen to slide to the next or previous dive.
-- On Mac, use the left and right chevron buttons at the top of the window.
+When you open a dive from your logbook, you can move to the previous or next dive without going back to the list: swipe left or right from the edge of the screen to slide to the next or previous dive.
 
 The dive number and site name shown at the top always reflect the dive you are currently viewing.
 
@@ -118,8 +115,7 @@ Use the pencil button at the top of the view to open the edit sheet for the Over
 
 The dive's date and start time can be changed directly from the Overview edit sheet:
 
-- On **iPhone and iPad**, the picker shows hours and minutes. Any seconds recorded by your dive computer are kept exactly as they were — they are never discarded when you save.
-- On **Mac**, the picker includes a seconds field, so you can set the time precisely to the second.
+The picker shows hours and minutes. Any seconds recorded by your dive computer are kept exactly as they were — they are never discarded when you save.
 
 Changing the date or time updates the dive's position in your logbook order. The Statistics dashboard, Calendar heatmap, and Dive Trips view all refresh to reflect the new date as soon as you save.
 

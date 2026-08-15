@@ -3,8 +3,7 @@
 BlueDive can connect directly to a supported dive computer over Bluetooth (BLE) and download dives without a cable or a computer.
 
 ## Starting a sync
-- **iOS**: tap **+** → **Add a dive (Bluetooth)**.
-- **macOS**: click the antenna icon in the toolbar — labelled "Sync Bluetooth Dive Computer".
+Tap **+** → **Add a dive (Bluetooth)**.
 
 Make sure your dive computer is turned on and in Bluetooth transfer mode before scanning.
 

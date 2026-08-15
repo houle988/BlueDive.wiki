@@ -3,8 +3,7 @@
 Besides live Bluetooth sync, BlueDive can import a dive log file exported from another app.
 
 ## Starting an import
-- **iOS**: tap **+** → **Import**.
-- **macOS**: click the "Import Dives" button in the toolbar.
+Tap **+** → **Import**.
 
 This opens a file picker. Choose a single file to import — each import handles one file at a time, so repeat the steps if you have more than one file to bring in.
 

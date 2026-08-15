@@ -7,7 +7,7 @@ The **Settings** screen ("Customize your experience") is where BlueDive's app-wi
 ### Appearance
 Control how BlueDive looks and which language it uses.
 - **Theme** — choose **System** to follow your device's appearance, or override with **Light** or **Dark**.
-- **Language** — choose **System** to follow your device's language, or override with **English** or **Français**.
+- **Language** — choose **System** to follow your device's language, or override with **English**, **Français**, or **Deutsch**.
 
 Switching either setting to or from **System** closes the Settings screen so the new choice can be applied. See [Appearance & Language](Appearance-and-Language) for details.
 
@@ -38,9 +38,8 @@ Reminders are updated automatically whenever your data changes. If notifications
 
 ### Data
 Tools for backing up and maintaining your dive database.
-- **Backup database** — export a compressed backup of your database, including attached photos and profile data. On iPhone and iPad you choose where to save the file; on Mac a save panel lets you pick a location.
-- **Recalculate surface intervals** — recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
-- **Show database in Finder** (Mac only) — open the folder that contains your database files in Finder.
+- **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet appears so you can choose where to store the file.
+- **Recalculate surface intervals** - recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
 
 See [Backing Up Your Data](Data-Backup-iCloud-Sync) for more.
 
@@ -48,7 +47,7 @@ See [Backing Up Your Data](Data-Backup-iCloud-Sync) for more.
 Manage syncing your dive data across your devices.
 - **iCloud account** — shows the current status of your iCloud account (for example, signed in, no account, restricted, or temporarily unavailable).
 - **iCloud sync** — turn syncing of your dive data across devices on or off.
-- **Export Sync Log** — appears when iCloud sync is enabled. Exports a plain-text file containing the past 15 minutes of sync activity, along with a snapshot of network status, RAM, and CPU at the time of export. Useful when troubleshooting sync issues. Functional on iPhone and iPad only; on Mac the button is visible but does nothing — use the Export Sync Log button in the [iCloud Sync Status](iCloud-Sync-Status) sheet instead.
+- **Export Sync Log** — appears when iCloud sync is enabled. Exports a plain-text file containing the past 15 minutes of sync activity, along with a snapshot of network status, RAM, and CPU at the time of export. Useful when troubleshooting sync issues.
 
 Changes to the iCloud sync setting take effect after you restart the app. If sync is enabled but no iCloud account is available, BlueDive stores your data locally until you sign in and shows a warning to that effect. See [iCloud Sync](Data-Backup-iCloud-Sync) for more.
 

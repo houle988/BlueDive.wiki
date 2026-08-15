@@ -6,15 +6,9 @@ Adding a manual dive is a two-step process: first you create the dive by choosin
 
 ## Step 1: Create the dive
 
-Start by opening the new-dive control:
+Start by opening the new-dive control: tap the **+** button in the top toolbar of the Dives tab, then choose **Add a dive (Manual)**.
 
-- **iOS**: tap the **+** button in the top toolbar of the Dives tab, then choose **Add a dive (Manual)**.
-- **macOS**: click the **+** (plus-circle) icon in the toolbar, labelled "Add Dive Manually".
-
-A **New Dive Date** sheet appears so you can set when the dive took place:
-
-- On **iOS**, a calendar-style date and time picker lets you pick the day and the exact start time together.
-- On **macOS**, a calendar picker sets the date and a separate time control (with hour and minute steppers) sets the start time.
+A **New Dive Date** sheet appears so you can set when the dive took place. A calendar-style date and time picker lets you pick the day and the exact start time together.
 
 The picker defaults to the current date and time. Adjust it to match your dive, then tap **Add** to create the dive (or **Cancel** to back out without saving). Choosing the correct date and time matters, because BlueDive uses it to place the dive in the right order in your logbook and to calculate the surface interval automatically (see below).
 
@@ -35,7 +29,7 @@ Open the newly created dive from your list to reach the [Dive Detail View](Dive-
 - **Conditions** — weather, surface conditions, current, visibility, air/surface temperature, and water temperatures.
 - **Gas** — tank and gas mix information, including oxygen and helium percentages, tank volume, and start/end pressures. You can draw on your saved [Tank Templates](Tank-Templates) if you have them.
 
-To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category. Make your changes and tap **Save** (or **Save Changes** on macOS) to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
+To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category. Make your changes and tap **Save** to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
 
 The **Samples** tab (the depth-over-time profile) comes from a dive computer and cannot be entered or edited by hand.
 

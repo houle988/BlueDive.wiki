@@ -3,8 +3,7 @@
 Sometimes the same dive ends up logged twice — for example, a manual entry made before you had a chance to sync your dive computer. BlueDive lets you combine two entries into one.
 
 ## How to merge
-- **iOS**: from the overflow (**•••**) menu on the Dives tab, choose **Merge Dives** (only shown once you have 2 or more dives).
-- **macOS**: click the merge icon in the toolbar — disabled until you have at least two dives.
+From the overflow (**•••**) menu on the Dives tab, choose **Merge Dives** (only shown once you have 2 or more dives).
 
 ## How it works
 1. In the merge sheet, select **exactly two dives** to combine by tapping them in the dive list.

@@ -11,7 +11,7 @@ From a dive's detail screen, three export options are available:
 
 Exported files are named automatically as `BlueDive_YYYY-MM-DD_SiteName.ext`, using the dive's date and site name (or location if no site name is set). Characters that aren't allowed in filenames are replaced with a hyphen (-).
 
-On macOS, exporting opens a native Save panel; on iOS, it opens the system file exporter/share sheet.
+Exporting opens the system share sheet.
 
 ## Previewing the XML and UDDF content
 Two extra tabs on the dive detail screen — **XML Export** and **UDDF Export** — let you inspect the exact content that would be generated for the dive before saving it. Each preview tab offers:

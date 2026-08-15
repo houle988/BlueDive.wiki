@@ -18,8 +18,6 @@ The icon changes appearance to reflect what iCloud is doing:
 
 Tapping the cloud icon opens the **iCloud Sync Status** sheet. It contains three main sections.
 
-> **Note for Mac users:** the **Export Sync Log** button in **Settings → iCloud** is visible on Mac but does not export anything there. Use the **Export Sync Log** button inside this sheet instead — it works on all platforms.
-
 ### Sync State Cards
 
 Three cards show the state of each sync operation type:
@@ -54,7 +52,7 @@ When Low Power Mode is active on the device, a yellow warning card appears in th
 
 ### Export Sync Log
 
-The **Export Sync Log** button at the bottom of the sheet produces a plain-text diagnostic file. Tap it, wait briefly for the app to gather network and system data, then save the file using the standard file-export dialog (Save panel on Mac, Files picker on iPhone/iPad).
+The **Export Sync Log** button at the bottom of the sheet produces a plain-text diagnostic file. Tap it, wait briefly for the app to gather network and system data, then save the file using the standard share sheet.
 
 The log includes:
 

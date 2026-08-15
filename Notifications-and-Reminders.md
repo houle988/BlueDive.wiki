@@ -67,8 +67,7 @@ BlueDive keeps the number on its app icon in sync with your delivered notificati
 
 BlueDive detects when notifications have been turned off at the system level and shows a warning in the Notifications section:
 
-- **iOS**: "Notifications are disabled in iOS. Enable them in Settings → BlueDive → Notifications."
-- **macOS**: "Notifications are disabled. Enable them in System Preferences → Notifications → BlueDive." A button is provided to open System Preferences directly.
+A message appears with instructions to enable them in Settings → BlueDive → Notifications.
 
 ## Related pages
 
