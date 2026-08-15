@@ -84,7 +84,7 @@ Each entry shows a dash when it hasn't been filled in.
 Photos attached to the dive appear here in a horizontal strip:
 
 - Tap the plus button to open the import menu, then choose **Apple Photos** to pick from your photo library or **Import from Files** to select image files directly. Up to ten photos can be added per batch.
-- Tap a photo to view it full-screen, where you can save or remove it.
+- Tap a photo to open it in a full-screen viewer. Swipe left or right to browse all the dive's photos. Use the share button to save or send the current photo, and the trash button to delete it.
 - Tap the minus button, or press and hold a photo, to enter editing mode and remove individual photos with the red minus badge.
 
 ## Equipment Used

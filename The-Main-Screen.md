@@ -26,11 +26,11 @@ The following images have numbered bubbles added to highlight the key components
 1. **Dives**: touching this tab returns the view to the default view showing the list of dives included in the app.
 1. **Map**: touching this tab switches the primary view to a map of the world showing where dives have taken place.
 1. **Equipment**: touching this tab switches the primary view to a list of entered equipment, grouped by equipment type.
-1. **Certifications**: touching this tab switches the primary view to a list of entered certifications, grouped by organization.
+1. **Documents**: touching this tab switches the primary view to your **Documents** screen, which contains your certifications (grouped by organisation) and your diving insurance records.
 1. **Add (+) menu**: touching this button opens a short menu for adding new dives. It offers **Add a dive (Manual)** to create a dive by hand, **Add a dive (Bluetooth)** to download dives from a connected dive computer, and **Import** to load dives from an XML or UDDF file.
 1. **Filters**: touching this button opens the filter and sort options for the list of dives. When one or more filters are active, the button turns orange and shows a small badge with the number of active filters.
 1. **More options menu**: touching this button (shown as three dots) opens a menu of additional actions. It always includes **Profile** to view and edit your diver profile, and four overview and reporting features: **Stats** for statistics and summary reports, **My Trips** for grouping your dives into trips, **Calendar** for a heat-map view of when you have dived, and **Marine Life** for a summary of the species you have logged. Once you have at least one dive, it also offers **Export All Dives to XML** and **Export All Dives to UDDF**. Once you have two or more dives, it also offers **Merge Dives** to combine two dives into one.
-1. **Primary Area**: the main portion of the screen. It shows the list of dives when the **Dives** tab is selected, the world map with dive locations marked when **Map** is selected, the list of entered equipment when **Equipment** is selected, and the list of entered certifications when **Certifications** is selected.
+1. **Primary Area**: the main portion of the screen. It shows the list of dives when the **Dives** tab is selected, the world map with dive locations marked when **Map** is selected, the list of entered equipment when **Equipment** is selected, and your certifications and insurance records when **Documents** is selected.
 
 ### The Search Bar ###
 
@@ -50,6 +50,7 @@ Each row in the dive list summarizes a single dive at a glance:
 
 - The **dive number** appears at the top left, along with a flag representing the dive's country.
 - A **fish icon** appears beneath the flag when the dive has marine life sightings recorded.
+- A **camera icon** appears beneath the flag when the dive has photos attached.
 - The **site name** is shown as the row's title.
 - A green badge shows the **dive duration**, and an orange badge shows the **surface interval** since the previous dive whenever there is one to display.
 - The **location and country** are shown, with a small pin icon when GPS coordinates are available.

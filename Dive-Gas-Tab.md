@@ -19,7 +19,7 @@ All of the cards below update to reflect the tank currently selected here.
 
 This card shows the gas mix and physical specifications of the selected cylinder. Tank specifications can be filled in from your saved [Tank Templates](Tank-Templates).
 
-- **Gas Type** — the breathing gas, shown as **Air**, **Nitrox** (with its oxygen percentage, e.g. "Nitrox 32%"), **Trimix** (with oxygen and helium percentages, e.g. "Trimix 21/35"), or **Hypoxic** when oxygen is below 21%.
+- **Gas Type** — the breathing gas, shown as **Air**, **Nitrox** (with its oxygen percentage, e.g. "Nitrox 32%"), **Trimix** (with oxygen and helium percentages, e.g. "Trimix 21/35"), **Heliox** (when the mix contains only oxygen and helium with no nitrogen, e.g. "Heliox 21/79"), or **Hypoxic** when oxygen is below 21% and no helium is present.
 - **Oxygen (O₂)** — the oxygen percentage of the mix.
 - **Helium (He)** — the helium percentage of the mix.
 - **Nitrogen (N₂)** — the remaining balance of the mix, calculated automatically from the oxygen and helium values.

@@ -65,7 +65,7 @@ You can also manage fingerprints directly from **Settings → Sync Fingerprints*
 ## Clock sync
 **Sync device clock** is turned on by default. When enabled, BlueDive sets the computer's internal clock to your device's current time and time zone immediately after a successful sync — useful for keeping dive timestamps accurate without manually adjusting the computer. This only applies to computers that support remote clock setting; on others, the option has no effect and the sync proceeds normally.
 
-You can read more about both sync options by tapping the **info** button in the toolbar, which opens a **Sync Options** help sheet describing clock sync and Download All Dives in detail.
+You can read more about all sync options by tapping the **info** button in the toolbar, which opens a **Sync Options** help sheet describing clock sync, Download All Dives, and how to re-download only dives newer than a specific point by overriding the sync fingerprint in **Settings → Bluetooth Import → Sync Fingerprints** (see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)).
 
 ## The sync in progress
 

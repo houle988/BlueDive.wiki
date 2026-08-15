@@ -5,7 +5,7 @@ The **Equipment** tab tracks every piece of gear you own — tanks, suits, regul
 ## Categories
 Gear is organised by category. The available categories are:
 
-Wetsuit, Tank, First Stage, Second Stage, BCD/Backplate, Weights, Computer, Fins, Mask, Snorkel, Undersuit, Drysuit, Reel, Gloves, Backplate, Hood, Boots, Knife, Light, Compass, SMB, Wing, Transmitter, Analyzer, SPG, Whistle, Tool, and Other.
+Wetsuit, Tank, First Stage, Second Stage, BCD/Backplate, Weights, Computer, Fins, Mask, Snorkel, Undersuit, Drysuit, Reel, Gloves, Backplate, Hood, Boots, Knife, Light, Compass, SMB, Wing, Transmitter, Analyzer, SPG, Whistle, Camera, Rebreather, Tool, and Other.
 
 Each category has its own icon and colour so you can spot items at a glance in the list. When a gear item has a manufacturer set, BlueDive displays the brand logo if it is recognised — otherwise it falls back to the category icon.
 

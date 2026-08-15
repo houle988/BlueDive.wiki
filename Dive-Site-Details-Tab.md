@@ -32,6 +32,20 @@ If the dive has no entry coordinates, the map is not shown. The coordinate, alti
 
 The site name and GPS coordinates are what place this dive's pins on the [Dive Map View](Dive-Map-View), so keeping them accurate here keeps the map accurate too.
 
+## Editing
+
+Use the pencil button at the top to open the edit sheet for the Site Details tab. You can fill in or update any of the fields listed above.
+
+### Copy from Existing Site
+
+At the top of the edit sheet is a **Copy from Existing Site** section. It lets you search for any other dive in your logbook by site name and copy its location details into the current dive in a single tap — useful when you revisit a site you've already logged.
+
+1. Use the search field to find the site. Results narrow as you type.
+2. Toggle **Include GPS Coordinates (Entry & Exit)** to control whether entry and exit coordinates are also copied.
+3. Tap **Copy Site Information** to apply the selected site's details to the current dive.
+
+Fields copied include: site name, country, location, difficulty, water type, and body of water. When the GPS toggle is on, entry and exit coordinates and altitude are also copied.
+
 ## Related pages
 
 - [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)

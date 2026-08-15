@@ -28,7 +28,7 @@ Labeled **Certification expiration** ("Renewal reminders"). This reminds you bef
 ### Milestones reached
 Labeled **Milestones reached** ("Celebrate your achievements"). This congratulates you when your total dive count reaches a milestone.
 
-- Milestones are celebrated at **100, 250, 500, 1,000, 1,500, 2,000, 2,500, 3,000, 4,000, and 5,000 dives**.
+- Milestones follow a tier-based schedule: every **25 dives** up to 100 (at 25, 50, 75, and 100), then every **100 dives** from 100 to 500 (at 200, 300, 400, and 500), then every **250 dives** from 500 to 1,000 (at 750 and 1,000), then every **500 dives** from 1,000 onward (at 1,500, 2,000, 2,500, 3,000, and so on).
 - Each milestone is celebrated only once. If you import a batch of dives that skips past several milestones at once, only the highest one you reached is celebrated.
 - Milestones are based on dive count only. Reaching a new number of countries visited or any other profile statistic does not trigger a milestone notification.
 - The individual **Milestones reached** switch controls whether the milestone type is shown in Settings; milestone celebrations are tied to your dive count reaching a new threshold rather than to a per-reminder reschedule like the maintenance and certification reminders.

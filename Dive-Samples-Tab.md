@@ -27,7 +27,7 @@ A horizontally scrollable table of every sample recorded during the dive. The se
 - **Depth** — the depth at that moment.
 - **Temp.** — the water temperature, or a dash when none was recorded.
 - **Pressure** — tank pressure. With a single tank the column is labelled **Press.**; when multiple tanks are present, each gets its own column (**T1**, **T2**, and so on), with a dash where a given tank has no reading.
-- **PPO₂** — the oxygen partial pressure, or a dash when none was recorded.
+- **PPO₂** — the oxygen partial pressure, or a dash when none was recorded. For dives with per-sensor PPO₂ data from a CCR rebreather, individual O₂ cell columns appear alongside the composite value — labelled **S1**, **S2**, **S3**, and so on — each colour-coded by its oxygen partial pressure level.
 - **NDL** — the remaining no-decompression limit in minutes, or a dash when none was recorded.
 - **Gas** — the active tank at that moment, shown as a tank label such as **T1** or **T2**, or a dash when unknown.
 - **Events** — any events the dive computer flagged at that point, listed together and separated by commas.

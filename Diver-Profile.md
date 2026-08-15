@@ -1,17 +1,15 @@
 # Diver Profile
 
-Accessible from the person icon in the toolbar, the Diver Profile screen is a personal dashboard for a single diver — including divers other than yourself if you log dives for a buddy, family member, or student.
+Accessible from the person icon in the toolbar, the Diver Profile screen is a personal dashboard summarising your diving history — including other divers' data when you log dives for a buddy, family member, or student.
 
 ## Header
 
-At the top of the screen you'll find:
+The top of the screen shows a decorative ocean-gradient banner displaying:
 
-- Your profile photo (or a placeholder icon if none has been set).
-- Your name, or simply "Diver" until you add one.
-- An optional short "about yourself" bio.
-- How long you've been diving (for example, "Diver for 6 years"), calculated from your earliest logged dive. This appears once you have at least a year of dives logged.
+- The **diver's name** - the name of the currently selected diver, or **All Divers** when no diver filter is active.
+- **"Diver for N year(s)"** — calculated from your earliest logged dive. Appears once you have at least one full year of dives in your logbook.
 
-Use the **Edit** button in the top corner to change your photo, name, and bio at any time.
+Use the **diver filter** button in the toolbar to switch between individual divers or view all divers combined. All sections below — stats, goals, creatures, certifications, and insurance — update to reflect the selected diver.
 
 ## Stats at a glance
 
