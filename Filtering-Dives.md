@@ -68,7 +68,7 @@ When any filter is active or the sort order has been changed from the default, a
 
 ## Diver filter
 
-Separate from the Filters & Sort sheet, once you've logged records for more than one diver, a **Diver filter button** appears on several screens (Dives, Equipment, Certifications). Tap it to switch between viewing **All Divers** or a single specific diver. The button's icon changes to reflect the current selection, and the choice is remembered across the app.
+Separate from the Filters & Sort sheet, a **Diver filter button** appears on several screens (Dives, Equipment, Certifications) once your logbook contains at least one named diver alongside dives with no diver assigned, or two or more named divers. Tap it to switch between viewing **All Divers** or a single specific diver. When a named diver is selected, the button shows their initials in a colour badge so you can see at a glance whose log you're viewing. The choice is remembered across the app.
 
 ## Related pages
 

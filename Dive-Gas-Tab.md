@@ -15,6 +15,10 @@ The **Tanks** card is where you choose which cylinder you are viewing and manage
 
 All of the cards below update to reflect the tank currently selected here.
 
+### Changing a tank's slot number
+
+If a tank was assigned to the wrong position after import, you can reassign it. Tap a tank to open its edit sheet, then use the **Tank Number** picker at the top to move it to a different slot. The **Update Samples** toggle (on by default) automatically remaps tank pressures and the active-gas assignments in the dive profile to match the new order — leave it on unless you want to move the tank label without touching the profile data.
+
 ## Tank and Gas Blend
 
 This card shows the gas mix and physical specifications of the selected cylinder. Tank specifications can be filled in from your saved [Tank Templates](Tank-Templates).

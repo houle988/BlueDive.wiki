@@ -5,11 +5,11 @@ Every dive can be exported individually, or your whole logbook can be exported a
 ## Per-dive export
 From a dive's detail screen, three export options are available:
 
-- **XML** — BlueDive's own XML format (the same format read back in by [Importing Dives From a File](Importing-Dives-From-File), so it round-trips cleanly between BlueDive installs, or serves as a backup of that single dive).
+- **BlueDive** — BlueDive's own format, saved as a `.bluedive` file. Tapping a `.bluedive` file anywhere on your device (Files app, Mail, AirDrop) opens it directly in BlueDive without an "Open With" prompt. This format round-trips cleanly between BlueDive installs and is the recommended way to back up or transfer individual dives.
 - **UDDF** — the open, cross-application Universal Dive Data Format (version 3.2.3), for interoperability with other dive-logging software. UDDF stores all measurements in SI units (metres, Kelvin, Pascal, cubic metres).
 - **PDF logbook page** — a printable, formatted page for the dive (see below).
 
-Exported files are named automatically as `BlueDive_YYYY-MM-DD_SiteName.ext`, using the dive's date and site name (or location if no site name is set). Characters that aren't allowed in filenames are replaced with a hyphen (-).
+Exported files are named automatically as `BlueDive_YYYY-MM-DD_SiteName.bluedive` (or `.uddf` / `.pdf`), using the dive's date and site name (or location if no site name is set). Characters that aren't allowed in filenames are replaced with a hyphen (-).
 
 Exporting opens the system share sheet.
 
@@ -40,10 +40,10 @@ The page includes:
 ## Exporting your whole logbook
 From the Dives tab toolbar/overflow menu:
 
-- **Export All Dives to XML**
+- **Export All Dives to XML** — saves a `.bluedive` file containing your entire logbook.
 - **Export All Dives to UDDF**
 
-Both only appear once you have at least one dive logged.
+Both only appear once you have at least one dive logged. A progress overlay appears during the export — first a spinner while BlueDive prepares the file, then a progress bar ("X of N dives exported") as each dive is processed.
 
 ## Related pages
 - [Importing Dives From a File](Importing-Dives-From-File)

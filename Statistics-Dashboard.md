@@ -50,7 +50,7 @@ The average surface interval between your dives, plus your longest and shortest 
 
 ### Depth
 
-Your average depth, along with your maximum (deepest) and minimum (shallowest) depths. Tap the max or min value to jump to that dive.
+Your average depth, along with your maximum (deepest) and minimum (shallowest) depths. Tap the max or min value to jump to that dive. Dives without a recorded average depth are excluded from the average calculation, so the figure always reflects only dives where average depth was actually measured.
 
 ### Temperature
 

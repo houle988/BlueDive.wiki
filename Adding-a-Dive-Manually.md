@@ -8,14 +8,14 @@ Adding a manual dive is a two-step process: first you create the dive by choosin
 
 Start by opening the new-dive control: tap the **+** button in the top toolbar of the Dives tab, then choose **Add a dive (Manual)**.
 
-A **New Dive Date** sheet appears so you can set when the dive took place. A calendar-style date and time picker lets you pick the day and the exact start time together.
+A **New Dive** sheet appears so you can set when the dive took place and, optionally, who dived it. A calendar-style date and time picker lets you pick the day and the exact start time together. An optional **Diver** name field below the picker lets you enter the diver's name up front — start typing and BlueDive shows autocomplete suggestions drawn from divers already in your logbook. You can leave this field blank and set the diver later from the dive's detail screen.
 
 The picker defaults to the current date and time. Adjust it to match your dive, then tap **Add** to create the dive (or **Cancel** to back out without saving). Choosing the correct date and time matters, because BlueDive uses it to place the dive in the right order in your logbook and to calculate the surface interval automatically (see below).
 
 Once you tap **Add**, BlueDive creates the new dive and it appears immediately in your dive list. A few fields are filled in for you:
 
-- **Dive number** is set to one higher than the highest number already in your logbook.
-- **Diver** is pre-filled with your saved diver name, if you have set one in your profile.
+- **Dive number** is set to one higher than the highest number already in that diver's own logbook. Each diver in your logbook maintains their own independent dive number sequence.
+- **Diver** is taken from the name you entered in the New Dive sheet, or — if you left it blank — pre-filled with your saved diver name from your profile.
 - **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you change the date and time later via the Overview edit sheet, BlueDive automatically recalculates surface intervals for all dives by the same diver so they stay accurate.
 
 All other fields start empty (or at zero) and are ready for you to fill in during Step 2.

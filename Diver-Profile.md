@@ -52,7 +52,7 @@ Tapping a policy opens the full [Diving Insurance](Diving-Insurance) list, where
 
 ## Multiple divers
 
-Once more than one diver exists in your data (added via a dive, gear item, or certification), a **Diver filter button** appears throughout the app so you can switch between viewing a specific diver's data or all divers combined — see [Filtering Dives](Filtering-Dives).
+Once your logbook contains at least one named diver alongside dives with no diver assigned — or two or more named divers — a **Diver filter button** appears throughout the app so you can switch between viewing a specific diver's data or all divers combined — see [Filtering Dives](Filtering-Dives).
 
 ## Related pages
 

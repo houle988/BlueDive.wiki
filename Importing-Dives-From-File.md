@@ -2,29 +2,51 @@
 
 Besides live Bluetooth sync, BlueDive can import a dive log file exported from another app.
 
-## Starting an import
+## Opening a file directly
+You can open a supported dive file without using the in-app import button. Tap the file anywhere on your device — in the Files app, as a Mail or Messages attachment, or received over AirDrop — and it opens in BlueDive immediately.
+
+Supported for direct open:
+- **BlueDive dive logs** (`.bluedive`) — tap to import, same preview sheet as the in-app picker
+- **Garmin FIT** (`.fit`) — activity files from Garmin dive computers and wearables
+- **UDDF** (`.uddf`) — Universal Dive Data Format
+
+Gear, certification, and insurance files exported by BlueDive (`.bluedive`) can also be opened this way — tapping them takes you straight to the Equipment or Documents tab and starts the correct import flow.
+
+## Starting an import from within the app
 Tap **+** → **Import**.
 
 This opens a file picker. Choose a single file to import — each import handles one file at a time, so repeat the steps if you have more than one file to bring in.
 
 ## Supported formats
 BlueDive auto-detects the file format for you — you do not need to tell it which format you are importing:
-1. **BlueDive XML** — files previously exported by BlueDive itself (see [Exporting a Dive](Exporting-a-Dive)).
-2. **UDDF** (Universal Dive Data Format) — an open, cross-application dive log standard.
-3. **MacDive XML** — exported logs from the MacDive app. Since MacDive is no longer actively maintained, BlueDive is built partly as a modern alternative that can inherit an existing MacDive logbook.
+1. **BlueDive** (`.bluedive`) — files previously exported by BlueDive itself (see [Exporting a Dive](Exporting-a-Dive)).
+2. **Garmin FIT** (`.fit`) — activity files recorded directly by a Garmin dive computer or wearable. The importer captures the full dive profile: depth, temperature, NDL, decompression stops, tank pressures, gas mixes, gas switches, CNS load, GPS entry/exit coordinates, water type, and decompression model with gradient factors. Multi-dive files are supported — each session in the file is imported as a separate dive. If the Garmin device is registered in your Gear list with a diver name, that diver is automatically assigned to the imported dives even when the file itself contains no profile name.
+3. **UDDF** (Universal Dive Data Format) — an open, cross-application dive log standard.
+4. **MacDive XML** — exported logs from the MacDive app. Since MacDive is no longer actively maintained, BlueDive is built partly as a modern alternative that can inherit an existing MacDive logbook.
 
-If a file doesn't match any of these, you'll see an "Unrecognised file format" message explaining that MacDive XML, BlueDive XML, and UDDF are the supported formats.
+If a file doesn't match any of these, you'll see an "Unrecognised file format" message.
+
+## Exporting a FIT file from the Garmin Dive app
+
+To send a dive from your Garmin device to BlueDive, use the **Garmin Dive** app (not Garmin Connect):
+
+1. Open **Garmin Dive** and tap the dive you want to export to open its detail screen.
+2. Tap the **three-dot menu** (⋯) near the top of the screen.
+3. Choose **Export Dive as FIT File**.
+4. A share sheet appears with a list of apps. Scroll through the list and tap **BlueDive**. If BlueDive isn't immediately visible, scroll to the end of the list and tap **More** — you'll find it there.
+5. BlueDive opens and the import flow begins automatically.
 
 ## The import options screen
 After you pick a file, BlueDive shows an import screen before the dives are added. What it contains depends on the file format:
 
 - **MacDive XML** files are ambiguous about units, so the screen is titled **Import Units** and includes unit pickers (described below) along with an **Import Gear** toggle.
-- **BlueDive XML** and **UDDF** files already carry their own units, so the screen is titled **Import Options** and shows only the **Import Gear** toggle. No unit pickers appear because the units are read directly from the file.
+- **BlueDive** and **UDDF** files already carry their own units, so the screen is titled **Import Options** and shows only the **Import Gear** toggle. No unit pickers appear because the units are read directly from the file.
+- **Garmin FIT** files show a confirmation screen with **Import** and **Cancel** only — no unit pickers and no gear toggle, since FIT files don't include equipment data.
 
 In every case you can confirm with **Import** or back out with **Cancel**.
 
 ### Import Gear toggle
-The **Import Gear** toggle decides whether equipment items listed in the file are brought in alongside the dives. It is on by default and works for all three formats. When it's on, gear from the file is added and linked to the imported dives; when it's off, only the dives are imported. MacDive gear types are mapped to BlueDive's own equipment categories — see [Equipment & Gear List](Equipment-Gear-List).
+The **Import Gear** toggle decides whether equipment items listed in the file are brought in alongside the dives. It is on by default and appears for BlueDive, UDDF, and MacDive imports. When it's on, gear from the file is added and linked to the imported dives; when it's off, only the dives are imported. MacDive gear types are mapped to BlueDive's own equipment categories — see [Equipment & Gear List](Equipment-Gear-List).
 
 ## Choosing units for MacDive imports
 Because MacDive XML files don't reliably record which unit system they use, the **Import Units** screen lets you set units before importing:
@@ -43,7 +65,10 @@ You can set the following units, either individually or all at once:
 | Volume / Tank Size | Liters (L), Cubic Feet (ft³) |
 | Weight | Kilograms (kg), Pounds (lb) |
 
-BlueDive XML and UDDF files don't show these pickers — their units are already known and applied automatically.
+BlueDive and UDDF files don't show these pickers — their units are already known and applied automatically.
+
+## Import progress
+For large files, a progress bar ("X of N dives imported") appears during the import so you can track how far along the process is. Smaller imports show a brief spinner instead.
 
 ## Matching existing dives
 When importing, BlueDive tries to match incoming dives against ones you already have (by identifier where available, or by other matching data for older exports and manual logs that have no identifier) so the same dive isn't duplicated on repeated imports — see [Duplicate Detection](Duplicate-Detection).

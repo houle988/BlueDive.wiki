@@ -4,7 +4,7 @@ Tapping a dive in your logbook opens its Dive Detail view, organised into tabs. 
 
 ## Moving between dives
 
-When you open a dive from your logbook, you can move to the previous or next dive without going back to the list: swipe left or right from the edge of the screen to slide to the next or previous dive.
+When you open a dive from your logbook, you can move to the previous or next dive without going back to the list: swipe left or right from the edge of the screen to slide to the next or previous dive. Swipe navigation stays within the diver currently selected by the diver filter and respects any active filters, so you move only through the dives visible in your list — not through every dive in the logbook.
 
 The dive number and site name shown at the top always reflect the dive you are currently viewing.
 
@@ -37,7 +37,7 @@ Values are taken directly from your dive computer's O₂ sensors when available;
 
 For CCR dives with per-sensor O₂ data, the chart shows one coloured line per sensor cell (S1, S2, S3) instead of a single PPO₂ line — useful for spotting a cell that is drifting or reading low. The tooltip shows the voted PPO₂ alongside each individual sensor's value at the selected point. OC dives are unaffected.
 
-If temperature, tank pressure, or no-decompression limit (NDL) data was recorded, small companion charts appear beneath the profile showing the range for each (minimum to maximum) with a quick trend line. When a dive has no recorded profile, a representative sample curve is shown instead.
+If temperature, tank pressure, or no-decompression limit (NDL) data was recorded, small companion charts appear beneath the profile showing the range for each (minimum to maximum) with a quick trend line. Toggle buttons above each companion chart let you show or hide it; on smaller screens or at larger text sizes, long labels abbreviate automatically — "Temperature" becomes "Temp." and "Pressure" becomes "Press." — while still showing the full label when space allows. When a dive has no recorded profile, a representative sample curve is shown instead.
 
 ## Statistics
 

@@ -4,7 +4,7 @@ Insurance records are managed from the **Documents** tab, alongside your certifi
 
 ## What's tracked per policy
 
-- **Insurer name** — the company or organisation providing your cover (for example, DAN or a general insurance provider)
+- **Insurer name** — the company or organisation providing your cover. Official logos for DAN, DiveAssure, and Nautilus are shown on insurance cards and update live as you type an insurer name when adding or editing a record.
 - **Policy number** — your unique policy identifier
 - **Coverage type** — what the policy covers (for example, Accident, Evacuation, or Equipment)
 - **Diver name** - the diver this policy covers, useful when tracking insurance for more than one person
@@ -35,7 +35,7 @@ You can save a copy of your insurance records as a file:
 3. Choose **Export**.
 4. Pick where to save the file.
 
-BlueDive creates a file named `BlueDive_Insurance_<date>.xml` containing all of your insurance policies. Useful for backups or for moving records between devices.
+BlueDive creates a file named `BlueDive_Insurance_<date>.bluedive` containing all of your insurance policies. Useful for backups or for moving records between devices.
 
 ## Importing insurance records
 You can bring in insurance records from a previously exported file:
@@ -44,7 +44,9 @@ You can bring in insurance records from a previously exported file:
 3. Choose **Import**.
 4. Select an insurance file.
 
-BlueDive reports how many policies were added once the import finishes. Duplicate policies (matched by policy number and insurer) are skipped.
+You can also tap the exported insurance file directly in the Files app, Mail, or AirDrop — BlueDive navigates to the Documents tab and starts the import automatically.
+
+Before anything is saved, a review screen shows exactly what will be added and what is already in your logbook. Duplicate policies (matched by policy number and insurer) are shown as already present, so you can confirm before the import proceeds.
 
 ## Related pages
 
