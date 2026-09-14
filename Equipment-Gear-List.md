@@ -7,7 +7,7 @@ Gear is organised by category. The available categories are:
 
 Wetsuit, Tank, First Stage, Second Stage, BCD/Backplate, Weights, Computer, Fins, Mask, Snorkel, Undersuit, Drysuit, Reel, Gloves, Backplate, Hood, Boots, Knife, Light, Compass, SMB, Wing, Transmitter, Analyzer, SPG, Whistle, Camera, Rebreather, Tool, and Other.
 
-Each category has its own icon and colour so you can spot items at a glance in the list. When a gear item has a manufacturer set, BlueDive displays the brand logo if it is recognised — otherwise it falls back to the category icon.
+Each category has its own icon and colour so you can spot items at a glance in the list. When a gear item has a manufacturer set, BlueDive displays the brand logo if it is recognised — otherwise it falls back to the category icon. Recognised manufacturers include GoPro, Crest, Genesis, Scorpena, HOG, and DIRZONE, among many others.
 
 ## What's tracked per item
 - Name, category, manufacturer, and model
@@ -28,7 +28,7 @@ Each category has its own icon and colour so you can spot items at a glance in t
 5. To be reminded about servicing, turn on **Set a maintenance reminder** and pick a planned service date. When set, BlueDive schedules a reminder notification for that date.
 6. Tap **Add** to save the item.
 
-As you type into the diver name, manufacturer, model, and store fields, BlueDive suggests values you have entered on previous items so you can reuse them with a single tap.
+As you type into the diver name, manufacturer, model, and store fields, BlueDive suggests values you have entered on previous items so you can reuse them with a single tap. The manufacturer field also suggests a built-in list of known dive brands — including HOG and DIRZONE — alongside the values you've entered before.
 
 ## Editing equipment
 Tap any item in the list to open it, then choose to edit its details. The edit screen mirrors the add screen and also lets you mark the item **inactive**. When you turn a maintenance reminder off, its scheduled notification is cancelled; when you set or change the date, a new reminder is scheduled.

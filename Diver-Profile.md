@@ -7,7 +7,7 @@ Accessible from the person icon in the toolbar, the Diver Profile screen is a pe
 The top of the screen shows a decorative ocean-gradient banner displaying:
 
 - The **diver's name** - the name of the currently selected diver, or **All Divers** when no diver filter is active.
-- **"Diver for N year(s)"** — calculated from your earliest logged dive. Appears once you have at least one full year of dives in your logbook.
+- **"Diver for N year(s)"** — the number of years since your earliest logged dive. Appears once your oldest dive is at least a year old.
 
 Use the **diver filter** button in the toolbar to switch between individual divers or view all divers combined. All sections below — stats, goals, creatures, certifications, and insurance — update to reflect the selected diver.
 
@@ -30,7 +30,7 @@ Goals are dynamic — dive targets are calculated relative to your current total
 
 ## Most Observed Creatures
 
-If you've recorded marine life on your dives, the **Most Observed Creatures** section lists your top five species, ranked by how many dives you've spotted each on. Every entry shows its rank, the creature's name, and a sighting count. This section is hidden until you've logged at least one creature.
+If you've recorded marine life on your dives, the **Most Observed Creatures** section lists your top five species, ranked by the total number of times you've recorded each. Every entry shows its rank, the creature's name, and a sighting count. This section is hidden until you've logged at least one creature.
 
 ## Certifications
 
@@ -45,7 +45,7 @@ Tapping any certification opens the full [Certifications](Certifications) list. 
 
 The **Insurance** section previews your recorded diving insurance policies. Each row shows:
 
-- The insurer's name and the coverage type.
+- The insurer's name and, when recorded, the coverage type.
 - A status indicator — an **Expired** badge for lapsed policies, a "days remaining" badge for policies expiring soon, or the policy's end year otherwise.
 
 Tapping a policy opens the full [Diving Insurance](Diving-Insurance) list, where you can view details, edit, or delete each policy. An **Add** button lets you record a new policy, and a **View All** link opens the complete list. If no insurance has been recorded, the section shows a short empty message with the **Add** button.

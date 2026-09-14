@@ -86,7 +86,11 @@ BlueDive shows a summary of the sync:
 - how many existing dives were **updated** (merged, in Download All Dives mode),
 - how many were **already in your logbook** and skipped unchanged.
 
-If there were no new dives, you'll see **No New Dives** and a note that your logbook is up to date. If something goes wrong, a **Sync Error** screen explains the problem and lets you **Retry** or **Close**.
+If there were no new dives, you'll see **No New Dives** and a note that your logbook is up to date.
+
+If something goes wrong while *connecting to* or *downloading from* your dive computer, a **Sync Error** screen explains the problem and lets you **Retry** or **Close**. Retrying here restarts the sync from scanning, so it reconnects and downloads again. When a diagnostic log was recorded for that sync — that is, when [BLE Diagnostic Logging](Settings-Overview) was turned on *before* you connected — this screen also offers **Save Diagnostic Log**, so you can share everything the app exchanged with your dive computer for troubleshooting.
+
+If the download succeeded but *saving* the dives to your logbook failed, the **Import Dives** confirmation reappears with a note that the previous save failed. Because the downloaded dives are still held for the session, tapping **Import** again retries the save immediately — there's no need to reconnect or download again. **Cancel** discards the downloaded dives.
 
 ## Related pages
 - [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)

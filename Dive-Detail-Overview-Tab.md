@@ -17,27 +17,35 @@ The top card summarises the dive and shows its depth profile:
 - A **star rating** (out of five) for the dive, shown in the top-right corner.
 - The **depth profile chart** — depth plotted over time.
 
-When your dive includes recorded profile data from a dive computer, the chart also highlights how quickly you ascended:
+When your dive includes recorded profile data from a dive computer, the depth line is colour-coded by how quickly you ascended:
 
-- **Fast ascent** — sections where you rose faster than 9 m/min are shaded orange.
-- **Dangerous ascent** — sections where you rose at 18 m/min or faster are shaded red.
+- **Fast ascent** — sections where you rose between 10 and 18 m/min (33–59 ft/min) are drawn in orange.
+- **Dangerous ascent** — sections where you rose at 18 m/min (59 ft/min) or faster are drawn in red.
+
+Points where you switched gas are marked along the depth line (labelled **G1**, **G2**, and so on).
+
+### Extra metric overlays
+
+Depth is always shown. Buttons above the chart let you add **one** extra metric at a time as a second line sharing the same plot — **Temperature**, **Pressure**, **NDL**, or **PPO₂** — each drawn as its actual recorded curve, read against its own scale on the right-hand axis. Turning one on turns the others off. The legend beneath the chart names the active metric and its recorded range (lowest to highest). On smaller screens or at larger text sizes, long button labels shorten automatically — **Temperature** becomes **Temp.** and **Pressure** becomes **Press.**
 
 ### PPO₂ overlay
 
-A **PPO₂** button above the chart toggles an optional partial pressure of oxygen overlay on the depth profile. When enabled, the profile is colour-coded by oxygen partial pressure:
+Selecting **PPO₂** overlays your oxygen partial pressure on the chart as a second line, on a 0–2 bar scale. Values are taken directly from your dive computer's O₂ sensors when available; otherwise PPO₂ is calculated from the active gas mix and depth. When you touch and drag across the chart, the tooltip shows the PPO₂ at that point, colour-coded by zone:
 
 | Colour | Range | Zone |
 |--------|-------|------|
-| Blue | < 0.18 bar | Hypoxic |
+| Cyan | < 0.18 bar | Hypoxic |
 | Green | 0.18 – 1.4 bar | Safe |
-| Yellow | 1.4 – 1.6 bar | Caution |
+| Orange | 1.4 – 1.6 bar | Caution |
 | Red | > 1.6 bar | High |
-
-Values are taken directly from your dive computer's O₂ sensors when available; otherwise PPO₂ is calculated from the active gas mix and depth. The chart tooltip also shows the PPO₂ value at the point you are hovering over.
 
 For CCR dives with per-sensor O₂ data, the chart shows one coloured line per sensor cell (S1, S2, S3) instead of a single PPO₂ line — useful for spotting a cell that is drifting or reading low. The tooltip shows the voted PPO₂ alongside each individual sensor's value at the selected point. OC dives are unaffected.
 
-If temperature, tank pressure, or no-decompression limit (NDL) data was recorded, small companion charts appear beneath the profile showing the range for each (minimum to maximum) with a quick trend line. Toggle buttons above each companion chart let you show or hide it; on smaller screens or at larger text sizes, long labels abbreviate automatically — "Temperature" becomes "Temp." and "Pressure" becomes "Press." — while still showing the full label when space allows. When a dive has no recorded profile, a representative sample curve is shown instead.
+### Deco overlay
+
+A separate **Deco** button — available when the dive recorded decompression data — shades any decompression-obligation periods with a translucent orange band and marks each mandatory stop with an orange diamond. Because it is background shading rather than a line, Deco can be shown alongside whichever metric you have selected.
+
+Manually entered dives have no recorded profile, so the chart doesn't appear for them.
 
 ## Statistics
 
@@ -121,7 +129,7 @@ The picker shows hours and minutes. Any seconds recorded by your dive computer a
 
 Changing the date or time updates the dive's position in your logbook order. The Statistics dashboard, Calendar heatmap, and Dive Trips view all refresh to reflect the new date as soon as you save.
 
-When you save a date or time change, BlueDive automatically recalculates surface intervals for all dives by the same diver so they stay accurate. You can also trigger a full recalculation across all divers at any time from Settings.
+When you save a date, time, or diver-name change, BlueDive recalculates surface intervals (and dive numbers) for all dives by the affected diver(s) so they stay accurate — provided **Auto-update dive numbers** is turned on in Settings → Dive Sequence. (Changing the diver name re-sequences both the diver the dive left and the one it joined.) With that setting off, trigger a recalculation yourself from that page whenever you're ready — see [Settings Overview](Settings-Overview).
 
 ## Related pages
 

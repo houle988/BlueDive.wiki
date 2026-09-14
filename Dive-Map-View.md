@@ -15,8 +15,8 @@ Switch between the two using the **Entry / Exit** selector at the top of the scr
 
 ## Pins and clusters
 
-- A single dive appears as a flag pin labelled with its site name.
-- When two or more pins would overlap on screen, they are combined into a numbered cluster pin (for example, a pin showing "5").
+- A single dive appears as a flag pin labelled with its site name. The pin carries the **diver's initials** (up to two letters) in a cyan badge when the dive has a named diver, so you can see who logged the site at a glance; dives with no diver name show an orange pin with a flag icon instead.
+- When two or more pins would overlap on screen, they are combined into a numbered cluster pin (for example, a pin showing "5"). When every dive in a cluster belongs to the same named diver, the cluster shows that diver's initials in cyan instead of the count.
 
 Clusters are based on how close pins sit together at your current zoom level, not on whether a site has been dived more than once. Because of this, zooming out can merge nearby dives into one cluster, and zooming in can split a cluster back into separate pins. Two dives logged at exactly the same site will stay grouped until you zoom in far enough to separate them, and dives at different sites that happen to look close together when zoomed far out can share a cluster.
 

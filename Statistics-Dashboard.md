@@ -38,7 +38,7 @@ If you have no dives yet, a friendly empty state appears in place of the dashboa
 
 ### Recent Activity
 
-A bar chart showing how many dives you logged in each of the last six months, with the count displayed above each bar. This gives you a quick sense of how active you've been recently. When there's nothing to plot, the section shows **"No dive data to display."**
+A bar chart showing how many dives you logged in each of your six most recent months that contain dives (months with no dives are skipped rather than shown as empty bars), with the count displayed above each bar. This gives you a quick sense of how active you've been recently. When there's nothing to plot, the section shows **"No dive data to display."**
 
 ### Bottom Time
 
@@ -63,6 +63,8 @@ A measure of how much gas you breathe, useful for gauging your air consumption e
 - **Best** is your most efficient dive — the lowest RMV value.
 - **Worst** is your least efficient — the highest RMV value.
 
+If some of your dives recorded gas in a different unit system, the average RMV is marked with an asterisk (*) to flag the mixed-unit data.
+
 Tap the best or worst value to open that dive.
 
 ### SAC (Surface Air Consumption)
@@ -71,7 +73,7 @@ The standard metric for comparing gas consumption across dives with different de
 
 ### Favourite Sites
 
-Your most-dived sites, ranked from most to least, each with its location, country, and a dive count. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded."**
+Your five most-dived sites, ranked from most to least, each with its location, country, and a dive count. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded."**
 
 ### At a Glance
 

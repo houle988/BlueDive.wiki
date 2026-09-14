@@ -57,7 +57,9 @@ Each row in the dive list summarizes a single dive at a glance:
 - The **date and time** of the dive appear below the location.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.
 
-Touching a row opens the full details for that dive. Pressing and holding a row (or swiping it) lets you delete the dive after confirming.
+Touching a row opens the full details for that dive. Pressing and holding a row, or swiping it to the left, lets you delete the dive after confirming.
+
+Swiping a row to the **right** reveals a blue **Move** action. Tapping it opens a **Move dive** sheet where you can reassign the dive to a different diver — pick an existing diver, type a new name, or choose **No diver** to leave it unassigned (the **Move** button stays disabled until you pick a different diver). If **Auto-update dive numbers** is turned on in Settings → Dive Sequence, BlueDive then recalculates surface intervals and dive numbers for both the diver the dive left and the diver it joined, so both logbooks stay accurate; with that setting off, the dive is simply reassigned.
 
 ### Dives Grouped by Diver ###
 

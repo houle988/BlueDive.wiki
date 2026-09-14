@@ -45,7 +45,7 @@ Separate from Dive type, the **Tags** section lets you filter by any tags you've
 
 ### Marine life
 
-The **Marine life** section filters by species logged on your dives. Start typing in the search field and matching species appear as suggestions (with an "and N more…" hint when there are more than eight matches). Tap a suggestion to add it; added species appear as removable chips.
+The **Marine life** section filters by species logged on your dives. Start typing in the search field and matching species appear as suggestions (with an "and N more…" hint when there are more than eight matches). Tap a suggestion to add it; added species appear as removable chips. Only species already logged in your dives can be added — typing a name that matches nothing and pressing return simply clears the field.
 
 When you've added more than one species, an **OR / AND** switch appears:
 

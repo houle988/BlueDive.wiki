@@ -7,23 +7,26 @@ BlueDive has explicit model-level recognition for the following computers, showi
 
 - **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
 - **Suunto**: D5, EON Core, EON Steel, EON Steel Black
-- **Scubapro**: G2, G2 Console, G2 HUD, G2 TEK, G3, Aladin A1, Aladin A2, Aladin Sport Matrix, Luna 2.0, Luna 2.0 AI
-- **Mares**: Genius, Icon HD, Puck 4, Puck Air 2, Puck Pro, Quad, Quad 2, Quad Air, Quad Ci, Sirius, Sirius L, Smart, Smart Air, Smart Apnea
-- **Aqualung**: i200C, i300C, i330R, i330R Console, i550C, i770R
-- **Oceanic**: Atom 3.1, Geo 4.0, Geo Air, Pro Plus 4, Veo 4.0
+- **Scubapro**: G2, G2 Console, G2 HUD, G2 TEK, G3, Aladin A1, Aladin A2, Aladin H Matrix, Aladin Sport Matrix, Luna 2.0, Luna 2.0 AI
+- **Mares**: Genius, Icon HD, Puck 4, Puck Air 2, Puck Lite, Puck Pro, Puck Pro EZ, Puck Pro Ultra, Quad, Quad 2, Quad Air, Quad Ci, Sirius, Sirius L, Smart, Smart Air, Smart Apnea
+- **Aqualung**: i200C (incl. 2nd generation), i300C, i330R, i330R Console, i470TC, i550C, i750TC, i770R
+- **Oceanic**: Atom 3.1, Geo 4.0, Geo Air, Pro Plus 4, Pro Plus X, Veo 4.0
 - **Heinrichs Weikamp (HW)**: OSTC 2, OSTC 2 TR, OSTC 3, OSTC 4, OSTC 5, OSTC Nano, OSTC Plus, OSTC Sport, OSTC cR
 - **Cressi**: Cartesio, Donatello, Goa, Leonardo 2.0, Michelangelo, Neon, Nepto
 - **Divesoft**: Freedom, Liberty
 - **Halcyon**: Symbios HUD, Symbios Handset
-- **Ratio**: iDive 2 Deep/Easy/Free, iDive Color Deep/Easy/Free, iX3M 2021 GPS Easy
+- **Ratio**: iDive 2 Deep/Easy/Free (incl. GPS), iDive Color Deep/Easy/Free, iX3M 2, iX3M 2021 GPS Easy
 - **DiveSystem**: iDive Deep, iDive Easy, iDive Free
-- **Sherwood**: Sage, Wisdom 3
+- **Sherwood**: Beacon, Sage, Wisdom 3, Wisdom 4
 - **Apeks**: DSX
 - **DeepSix / Deep Six**: Excursion
 - **Deepblu**: Cosmiq
 - **McLean**: Extreme
 - **Seac**: Tablet
 - **Oceans**: S1
+- **Crest**: CR-4
+- **Genesis**: Centauri
+- **Scorpena**: Alpha
 
 ## How icons are chosen
 BlueDive picks the best available icon for each computer in three tiers:

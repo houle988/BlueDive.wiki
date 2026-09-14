@@ -2,12 +2,14 @@
 
 The **Settings** screen ("Customize your experience") is where BlueDive's app-wide preferences live, separate from per-dive or per-gear data. Open it from the app to change how information is displayed, manage reminders, back up your data, and control iCloud sync. Close the screen at any time using the **Close** button.
 
+Settings is organised into dedicated pages — **Appearance**, **Units of Measure**, **Bluetooth Import**, **Notifications**, **Dive Sequence**, **iCloud**, and **Data Management** — each with a card-based layout. Tap a page to open it, and use the back button to return.
+
 ## Sections
 
 ### Appearance
 Control how BlueDive looks and which language it uses.
 - **Theme** — choose **System** to follow your device's appearance, or override with **Light** or **Dark**.
-- **Language** — choose **System** to follow your device's language, or override with **English**, **Français**, or **Deutsch**.
+- **Language** — choose **System** to follow your device's language, or override with **English**, **Français**, **Deutsch**, or **Nederlands**.
 
 Switching either setting to or from **System** closes the Settings screen so the new choice can be applied. See [Appearance & Language](Appearance-and-Language) for details.
 
@@ -25,6 +27,7 @@ See [Units & Preferences](Units-and-Preferences) for more.
 Fine-tune how dives imported from a dive computer are handled.
 - **Filter unused tanks** — some dive computers report every configured gas slot even when only one was used during the dive. When enabled, these phantom tanks are filtered out. Turn it off if you carry configured-but-unused tanks such as a pony bottle or bailout.
 - **Sync Fingerprints** — view and edit the sync fingerprints your dive computers use to track which dives have already been imported.
+- **BLE Diagnostic Logging** — off by default. Turn it on before connecting to a dive computer and BlueDive records everything it exchanges with the device, so a failed or misbehaving sync can be troubleshooted. Afterwards, **Save Diagnostic Log** (also offered on the sync error screen) shares the file the same way you save an XML export, and **Clear Diagnostic Logs** removes saved logs; only the five most recent are kept automatically. It turns itself off 24 hours after you enable it and has no effect while off — leave it off for normal use. See [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync).
 
 See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more.
 
@@ -32,16 +35,17 @@ See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for mor
 Turn reminders on or off. When **Notifications** is enabled, additional options appear:
 - **Equipment maintenance** — reminders when gear is due for servicing.
 - **Certification expiration** — reminders when a certification is approaching its renewal date.
+- **Insurance expiration** — reminders before a dive insurance policy expires (on by default). Tap the reminder to jump straight to renewing the policy.
 - **Milestones reached** — celebratory notifications when you hit a diving achievement.
 
 Reminders are updated automatically whenever your data changes. If notifications are blocked at the system level, BlueDive shows a message with instructions for re-enabling them in your device's system settings. See [Notifications & Reminders](Notifications-and-Reminders) for more.
 
-### Data
-Tools for backing up and maintaining your dive database.
-- **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet appears so you can choose where to store the file.
-- **Recalculate surface intervals** - recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
-
-See [Backing Up Your Data](Data-Backup-iCloud-Sync) for more.
+### Dive Sequence
+Keep each diver's dive numbers and surface intervals accurate.
+- **Recalculate surface intervals** — recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
+- **Renumber dives** — reassign each diver's dive numbers sequentially in date order, starting at 1. Useful after importing logs from several sources where numbers ended up out of sequence. Dives without a diver name are not affected, and you are asked to confirm first.
+- **Auto-update dive numbers** — off by default. When on, dive numbers and surface intervals are recalculated automatically whenever you add, delete, move, or change the date of a dive. Importing dives never triggers it, so run the two actions above after an import; when the toggle is off, use them whenever you're ready.
+- **Show database in Finder** — on Mac, opens the folder containing your database files. (Not shown on iPhone or iPad.)
 
 ### iCloud
 Manage syncing your dive data across your devices.
@@ -52,7 +56,8 @@ Manage syncing your dive data across your devices.
 Changes to the iCloud sync setting take effect after you restart the app. If sync is enabled but no iCloud account is available, BlueDive stores your data locally until you sign in and shows a warning to that effect. See [iCloud Sync](Data-Backup-iCloud-Sync) for more.
 
 ### Data Management
-Reset or erase your app data.
+Back up, reset, or erase your app data.
+- **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet appears so you can choose where to store the file. See [Backing Up Your Data](Data-Backup-iCloud-Sync).
 - **Reset preferences** — return all preferences to their default values. Your dives, gear, and other data are not affected. You are asked to confirm first.
 - **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, the app finishes erasing and then closes automatically after a 30-second countdown, giving iCloud time to remove the data as well.
 

@@ -8,7 +8,7 @@ BlueDive can send local notifications so you never miss an important date. Every
 2. Turn on the **Notifications** toggle ("Enable reminders and notifications").
 3. The first time you enable it, your device asks for permission to send notifications. Allow it to continue.
 
-Once the master toggle is on, three additional reminder types appear, each with its own switch.
+Once the master toggle is on, four additional reminder types appear, each with its own switch.
 
 ## Reminder types
 
@@ -24,6 +24,12 @@ Labeled **Certification expiration** ("Renewal reminders"). This reminds you bef
 
 - A reminder fires 30 days before a certification's expiration date, at 9:00 AM.
 - Certifications without an expiration date do not generate a reminder.
+
+### Insurance expiration
+Labeled **Insurance expiration**. On by default, this reminds you before a dive insurance policy lapses, based on the end dates you track in [Diving Insurance](Diving-Insurance). It works just like the certification reminder.
+
+- A reminder fires 30 days before a policy's end date, at 9:00 AM.
+- Every policy has an end date (it defaults to one year after the start date), so every policy that hasn't already expired gets a reminder.
 
 ### Milestones reached
 Labeled **Milestones reached** ("Celebrate your achievements"). This congratulates you when your total dive count reaches a milestone.
@@ -47,11 +53,25 @@ Maintenance and certification reminders include action buttons you can use direc
 - **Remind in 1 Day**, **Remind in 1 Week**, or **Remind in 1 Month** — reschedules the reminder for later, with the message updated to show the days remaining before expiration.
 - **Dismiss** — clears the reminder.
 
-Tapping the body of a maintenance or certification reminder does the same thing as its main button, opening BlueDive directly to the relevant gear or certification.
+**Insurance expiration reminders offer:**
+- **Renew** — jumps straight to that insurance policy so you can record the renewal.
+- **Remind in 1 Day**, **Remind in 1 Week**, or **Remind in 1 Month** — reschedules the reminder for later, with the message updated to show the days remaining before expiration.
+- **Dismiss** — clears the reminder.
+
+Tapping the body of a maintenance, certification, or insurance reminder does the same thing as its main button, opening BlueDive directly to the relevant gear, certification, or policy.
 
 ## Automatic updates
 
 Once notifications are enabled, reminders are recalculated automatically whenever your data changes. After editing a service date or a certification's expiry, there is nothing to reschedule by hand. Settings itself displays a confirmation of this: "Reminders are automatically updated when your data changes."
+
+## Late additions and overdue items
+
+The normal reminder fires 30 days before a due date, which can't happen if the date is already close. So if you add a certification or insurance policy that is already due within 30 days — or you have equipment that is already overdue for service — BlueDive schedules a catch-up reminder for the next 9:00 AM instead (later the same day if it's still before 9:00 AM, otherwise the following morning), so the item isn't missed entirely.
+
+## Snoozing, and one reminder per item
+
+- Snoozing a reminder never pushes it past the item's actual due date. If a snooze would land after the due date, you still get one final reminder on the day itself.
+- You only ever get one reminder per item. When you delete a certification, insurance policy, or piece of gear — or erase all your data — its reminders are cleaned up automatically, and that cleanup carries across to your other devices.
 
 ## App icon badge
 
@@ -61,6 +81,7 @@ BlueDive keeps the number on its app icon in sync with your delivered notificati
 
 - Turning off **Equipment maintenance** removes all pending maintenance reminders.
 - Turning off **Certification expiration** removes all pending certification reminders.
+- Turning off **Insurance expiration** removes all pending insurance reminders.
 - Turning off the master **Notifications** switch cancels every pending reminder at once.
 
 ## If notifications are blocked by your device
@@ -73,4 +94,5 @@ A message appears with instructions to enable them in Settings → BlueDive → 
 
 - [Gear Service & Maintenance](Gear-Service-and-Maintenance)
 - [Certifications](Certifications)
+- [Diving Insurance](Diving-Insurance)
 - [Diver Profile](Diver-Profile)

@@ -9,6 +9,7 @@ Supported for direct open:
 - **BlueDive dive logs** (`.bluedive`) — tap to import, same preview sheet as the in-app picker
 - **Garmin FIT** (`.fit`) — activity files from Garmin dive computers and wearables
 - **UDDF** (`.uddf`) — Universal Dive Data Format
+- **Subsurface** (`.ssrf`) — Subsurface dive log files
 
 Gear, certification, and insurance files exported by BlueDive (`.bluedive`) can also be opened this way — tapping them takes you straight to the Equipment or Documents tab and starts the correct import flow.
 
@@ -23,6 +24,7 @@ BlueDive auto-detects the file format for you — you do not need to tell it whi
 2. **Garmin FIT** (`.fit`) — activity files recorded directly by a Garmin dive computer or wearable. The importer captures the full dive profile: depth, temperature, NDL, decompression stops, tank pressures, gas mixes, gas switches, CNS load, GPS entry/exit coordinates, water type, and decompression model with gradient factors. Multi-dive files are supported — each session in the file is imported as a separate dive. If the Garmin device is registered in your Gear list with a diver name, that diver is automatically assigned to the imported dives even when the file itself contains no profile name.
 3. **UDDF** (Universal Dive Data Format) — an open, cross-application dive log standard.
 4. **MacDive XML** — exported logs from the MacDive app. Since MacDive is no longer actively maintained, BlueDive is built partly as a modern alternative that can inherit an existing MacDive logbook.
+5. **Subsurface** (`.ssrf`, or a Subsurface `.xml` export) — dive logs from the Subsurface app, imported directly with no conversion needed. Like UDDF, Subsurface files are always metric. Decompression information is read too: the dive is flagged as a decompression dive, its mandatory stops are listed in the Gas tab's **Decompression & Algorithm** card and in the exported PDF's **DECO INFO** section, and the profile chart's **Deco** overlay shades the deco phases. Values are read exactly as stored in the file — BlueDive doesn't recalculate them. Subsurface's older version-2 format isn't supported; if you see a message about it, re-export from Subsurface 4.6 or later.
 
 If a file doesn't match any of these, you'll see an "Unrecognised file format" message.
 
@@ -40,13 +42,13 @@ To send a dive from your Garmin device to BlueDive, use the **Garmin Dive** app 
 After you pick a file, BlueDive shows an import screen before the dives are added. What it contains depends on the file format:
 
 - **MacDive XML** files are ambiguous about units, so the screen is titled **Import Units** and includes unit pickers (described below) along with an **Import Gear** toggle.
-- **BlueDive** and **UDDF** files already carry their own units, so the screen is titled **Import Options** and shows only the **Import Gear** toggle. No unit pickers appear because the units are read directly from the file.
+- **BlueDive**, **UDDF**, and **Subsurface** files already carry their own units (Subsurface, like UDDF, is always metric), so the screen is titled **Import Options** and shows only the **Import Gear** toggle. No unit pickers appear because the units are read directly from the file.
 - **Garmin FIT** files show a confirmation screen with **Import** and **Cancel** only — no unit pickers and no gear toggle, since FIT files don't include equipment data.
 
 In every case you can confirm with **Import** or back out with **Cancel**.
 
 ### Import Gear toggle
-The **Import Gear** toggle decides whether equipment items listed in the file are brought in alongside the dives. It is on by default and appears for BlueDive, UDDF, and MacDive imports. When it's on, gear from the file is added and linked to the imported dives; when it's off, only the dives are imported. MacDive gear types are mapped to BlueDive's own equipment categories — see [Equipment & Gear List](Equipment-Gear-List).
+The **Import Gear** toggle decides whether equipment items listed in the file are brought in alongside the dives. It is on by default and appears for BlueDive, UDDF, Subsurface, and MacDive imports. When it's on, gear from the file is added and linked to the imported dives; when it's off, only the dives are imported. MacDive gear types are mapped to BlueDive's own equipment categories — see [Equipment & Gear List](Equipment-Gear-List).
 
 ## Choosing units for MacDive imports
 Because MacDive XML files don't reliably record which unit system they use, the **Import Units** screen lets you set units before importing:

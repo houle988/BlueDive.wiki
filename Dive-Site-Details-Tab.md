@@ -22,9 +22,14 @@ When the dive has entry coordinates, a small map appears at the bottom of the ca
 
 - The **entry point** is marked with a green down-arrow. Its label shows the site name, or simply "Entry" when no site name is set.
 - The **exit point**, when exit coordinates are recorded, is marked with an orange up-arrow labelled "Exit". The map automatically frames both points so you can see the path between them.
-- When only a single set of coordinates is recorded, the site is shown with a single red pin instead, labelled with the site name (or "Dive Site" when no name is set).
+- When a dive's entry and exit are recorded at the **exact same spot**, a single purple up/down marker is shown instead of two pins stacked on top of each other, so it's always clear what you're looking at.
+- When only a single set of coordinates is recorded, the site is shown with a single red pin, labelled with the site name (or "Dive Site" when no name is set).
 
-The map is for reference only and cannot be panned or zoomed from this tab.
+The **Coordinates (entry)** and **Coordinates (exit)** rows above the map use the same icons and colours as the map markers — a green down-arrow for entry, an orange up-arrow for exit, and the combined purple up/down icon on both rows when entry and exit share the exact same coordinate.
+
+### Opening the map full screen
+
+The small map on the tab is a preview and can't be zoomed on its own. Tap it — or the expand button in its top-right corner — to open the site map full screen (titled **Site Map**). There you can pinch to zoom, drag to pan, use the location, compass, and scale controls, and switch between **Standard**, **Hybrid**, and **Satellite** views from the map-style menu — so it's easy to see exactly where a dive site sits, even relative to nearby islands and coastline, without jumping to another app. Tap **Close** to return to the tab.
 
 If the dive has no entry coordinates, the map is not shown. The coordinate, altitude, and other detail rows still appear, showing an em dash where a value is missing.
 

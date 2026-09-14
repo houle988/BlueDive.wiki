@@ -15,8 +15,8 @@ The picker defaults to the current date and time. Adjust it to match your dive, 
 Once you tap **Add**, BlueDive creates the new dive and it appears immediately in your dive list. A few fields are filled in for you:
 
 - **Dive number** is set to one higher than the highest number already in that diver's own logbook. Each diver in your logbook maintains their own independent dive number sequence.
-- **Diver** is taken from the name you entered in the New Dive sheet, or — if you left it blank — pre-filled with your saved diver name from your profile.
-- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you change the date and time later via the Overview edit sheet, BlueDive automatically recalculates surface intervals for all dives by the same diver so they stay accurate.
+- **Diver** is taken from the name you entered in the New Dive sheet. If you leave it blank, the dive is created with no diver name — you can assign one later from the dive's detail screen.
+- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you later change the date and time (or diver name) via the Overview edit sheet, BlueDive recalculates surface intervals for the affected diver(s), provided **Auto-update dive numbers** is turned on in Settings → Dive Sequence.
 
 All other fields start empty (or at zero) and are ready for you to fill in during Step 2.
 

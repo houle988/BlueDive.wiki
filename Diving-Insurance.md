@@ -28,6 +28,8 @@ For policies that are still current, the number of days remaining until the end 
 
 The Diver Profile screen also gives you an at-a-glance summary, separately tallying your **Active Insurance** and **Expired Insurance**.
 
+When notifications are enabled, adding or editing a policy also schedules an **Insurance expiration** reminder ahead of its end date, and deleting a policy cancels that reminder automatically — see [Notifications & Reminders](Notifications-and-Reminders).
+
 ## Exporting insurance records
 You can save a copy of your insurance records as a file:
 1. Open the **Documents** tab.

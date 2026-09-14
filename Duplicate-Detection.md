@@ -12,7 +12,7 @@ During a Bluetooth sync, BlueDive builds a fingerprint index from dives already 
 
 ### File import
 
-When importing from a file (BlueDive XML, MacDive XML, UDDF, or Garmin FIT), BlueDive runs each incoming dive through up to six matching paths in order:
+When importing from a file (BlueDive XML, MacDive XML, UDDF, Subsurface XML, or Garmin FIT), BlueDive runs each incoming dive through up to six matching paths in order:
 
 | Path | Reason shown | Confidence | Signal used |
 |---|---|---|---|
@@ -43,7 +43,7 @@ At the top, a summary card gives you the counts at a glance:
 - **Duplicates** — how many of those dives already exist in your logbook.
 - **New** — how many dives are not yet in your logbook.
 
-Tapping the **Duplicates** or **New** tile filters the list below to show only that category, making it easier to track progress and review what's new before importing. Tap the tile again to clear the filter.
+Tapping the **Duplicates** or **New** tile filters the list below to show only that category, making it easier to track progress and review what's new before importing. The list always shows one category at a time — it opens on **Duplicates**; tap **New** to switch.
 
 If the file has a name, it is shown beneath the counts so you can confirm you're reviewing the right import.
 
@@ -69,14 +69,14 @@ Because "Import All Anyway" creates additional copies rather than combining dive
 
 ## Technical reference — import type path map
 
-This table shows which paths are reachable for each import type, in the order they are attempted. BLE sync uses a separate code path and is not included in the six-path chain.
+This table shows which paths are reachable for each import type, in the order they are attempted. BLE sync uses a separate code path (shown as `fp`) and is not included in the six-path chain: it is a direct serial-scoped fingerprint lookup with no profile sanity check, so it is not the file-import Path B.
 
 ```
 ┌──────────────────────────────────┬───────────┬────────────────┬────────┬──────┬──────┬──────────────────────────────┬────────┐
 │ Import type                      │ recordID  │ identifier     │ serial │ fp   │ Path │ Outcome                      │ Conf.  │
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
-│ BLE sync · matched               │ —         │ —              │ ✓      │ ✓    │ B    │ Silently skipped             │ —      │
-│ BLE re-download · matched        │ —         │ —              │ ✓      │ ✓    │ B    │ Merged (computer data)       │ —      │
+│ BLE sync · matched               │ —         │ —              │ ✓      │ ✓    │ fp   │ Silently skipped             │ —      │
+│ BLE re-download · matched        │ —         │ —              │ ✓      │ ✓    │ fp   │ Merged (computer data)       │ —      │
 │ BLE sync/re-download · no match  │ —         │ —              │ ✓      │ ✓    │ —    │ Inserted as new              │ —      │
 │ BLE sync/re-download · no serial │ —         │ —              │ ✗      │ ✓ *  │ —    │ Always inserted (no dedup)   │ —      │
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
@@ -107,6 +107,14 @@ This table shows which paths are reachable for each import type, in the order th
 │                                  │ nil       │ "42"           │ ✓      │ nil  │ D    │ Same dive ID & profile       │ Med    │
 │   └ fallback (no serial)         │ nil       │ "42"           │ nil    │ nil  │ E    │ Same date, depth and duration│ Low    │
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
+│ Subsurface XML · with serial     │ nil       │ hash           │ ✓      │ nil  │ C    │ Same dive ID & serial        │ Med    │
+│                                  │ nil       │ hash           │ ✓      │ nil  │ D    │ Same dive ID & profile       │ Med    │
+│   └ fallback                     │ nil       │ hash           │ ✓      │ nil  │ E    │ Same date, depth and duration│ Low    │
+├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
+│ Subsurface XML · no serial       │ nil       │ hash           │ nil    │ nil  │ E    │ Same date, depth and duration│ Low    │
+├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
+│ Subsurface XML · no diveid       │ nil       │ nil            │ n/a    │ nil  │ E    │ Same date, depth and duration│ Low    │
+├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
 │ UDDF                             │ nil       │ nil            │ ✓/✗    │ nil  │ E    │ Same date, depth and duration│ Low    │
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
 │ Garmin FIT · with serial         │ nil       │ "serial-ts" †  │ ✓      │ nil  │ C    │ Same dive ID & serial        │ High ‡ │
@@ -129,6 +137,8 @@ This table shows which paths are reachable for each import type, in the order th
 ```
 
 **"new" vs "old" format:** BlueDive XML files exported by the current app always include a `<id>` tag carrying a stable UUID (`recordID`). Files exported by an older version used `<identifier>` for the computer ID only; BLE-synced dives in those files had no stable UUID and must rely on Path B or E.
+
+**Subsurface XML:** Each Subsurface dive carries libdivecomputer's stable dive hash (from the `diveid` attribute) as its identifier, so it routes through Paths C → D → E — plus the dive-computer serial when the file records one. It has no BlueDive `recordID` and no fingerprint, so Paths A, A-L, and B never apply. This is the same matching class as a direct MacDive XML import. Dives with no `diveid` (such as manually entered Subsurface dives) have no identifier and match through Path E only. A serial-less dive can also still reach Path D if the existing dive it matches happens to carry a serial.
 
 **Sentinel serials:** The following serial values are treated as non-unique and excluded from fingerprint matching: `0`, `00000000`, `unknown`, `n/a`. Matching is case- and whitespace-insensitive — the serial is trimmed and lowercased before comparison, so `" UNKNOWN "` and `"N/A"` are also excluded. Empty strings (after trimming) are excluded by the same guard.
 
