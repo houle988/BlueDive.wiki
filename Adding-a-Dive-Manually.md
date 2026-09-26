@@ -8,15 +8,15 @@ Adding a manual dive is a two-step process: first you create the dive by choosin
 
 Start by opening the new-dive control: tap the **+** button in the top toolbar of the Dives tab, then choose **Add a dive (Manual)**.
 
-A **New Dive** sheet appears so you can set when the dive took place and, optionally, who dived it. A calendar-style date and time picker lets you pick the day and the exact start time together. An optional **Diver** name field below the picker lets you enter the diver's name up front — start typing and BlueDive shows autocomplete suggestions drawn from divers already in your logbook. You can leave this field blank and set the diver later from the dive's detail screen.
+A **New Dive Date** sheet appears so you can set when the dive took place and, optionally, who dived it. A calendar-style date and time picker lets you pick the day and the exact start time together. An optional **Diver (optional)** name field below the picker lets you enter the diver's name up front — start typing and BlueDive shows autocomplete suggestions drawn from divers already in your logbook. You can leave this field blank and set the diver later from the dive's detail screen.
 
 The picker defaults to the current date and time. Adjust it to match your dive, then tap **Add** to create the dive (or **Cancel** to back out without saving). Choosing the correct date and time matters, because BlueDive uses it to place the dive in the right order in your logbook and to calculate the surface interval automatically (see below).
 
 Once you tap **Add**, BlueDive creates the new dive and it appears immediately in your dive list. A few fields are filled in for you:
 
-- **Dive number** is set to one higher than the highest number already in that diver's own logbook. Each diver in your logbook maintains their own independent dive number sequence.
-- **Diver** is taken from the name you entered in the New Dive sheet. If you leave it blank, the dive is created with no diver name — you can assign one later from the dive's detail screen.
-- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of your most recent earlier dive. It is not something you enter by hand — if you later change the date and time (or diver name) via the Overview edit sheet, BlueDive recalculates surface intervals for the affected diver(s), provided **Auto-update dive numbers** is turned on in Settings → Dive Sequence.
+- **Dive number** is set to one higher than the highest number already in that diver's own logbook. Each diver in your logbook maintains their own independent dive number sequence. If **Auto-update dive numbers** is turned on in Settings → Dive Sequence, creating the dive also immediately re-sequences that diver's dive numbers in date order in the background, in case the new dive's date doesn't simply slot in at the end.
+- **Diver** is taken from the name you entered in the New Dive Date sheet. If you leave it blank, the dive is created with no diver name — you can assign one later from the dive's detail screen.
+- **Surface interval** is calculated automatically from the gap between this dive's start time and the end of that same diver's most recent earlier dive — dives by other divers are never used for this calculation. It is not something you enter by hand — if you later change the date and time (or diver name) via the Overview edit sheet, BlueDive recalculates surface intervals for the affected diver(s), provided **Auto-update dive numbers** is turned on in Settings → Dive Sequence.
 
 All other fields start empty (or at zero) and are ready for you to fill in during Step 2.
 
@@ -31,7 +31,7 @@ Open the newly created dive from your list to reach the [Dive Detail View](Dive-
 
 To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category. Make your changes and tap **Save** to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
 
-The **Samples** tab (the depth-over-time profile) comes from a dive computer and cannot be entered or edited by hand.
+The depth-over-time profile chart (on the Overview tab) and the raw sample data table (on the **Samples** tab) both come from a dive computer and cannot be entered or edited by hand.
 
 ## Depth, duration, and computer fields
 
@@ -45,7 +45,7 @@ The depth, duration, and dive computer fields can only be edited on dives you cr
 
 ## Units
 
-Values are stored using the unit system active at the time you create the dive (metric or imperial), and each dive remembers its own original units. Depth, temperature, pressure, volume, and weight fields all display the unit that was in effect when the dive was created, shown in the field label. This unit cannot be changed after the dive exists, so mixing metric and imperial entries across your logbook is safe — each dive keeps and displays its own original unit unless you convert it.
+Values are stored using the unit system active at the time you create the dive (metric or imperial), and each dive independently remembers its own stored unit for each of depth, temperature, pressure, volume, and weight. This stored unit cannot be changed after the dive exists, so mixing metric and imperial entries across your logbook is safe. Elsewhere in the app (the Overview and Site Details tabs, Statistics, and so on), values are always converted and shown in your current display-unit preferences; only the **edit sheet fields themselves** show and accept the dive's original stored unit, shown in the field label.
 
 ## After saving
 

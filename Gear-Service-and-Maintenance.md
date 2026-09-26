@@ -9,12 +9,12 @@ Each gear item has a **Maintenance History** — a list of individual service re
 - **Description** — what was done (e.g. "Annual overhaul", "O-ring replacement")
 - **Cost** (optional) — the amount paid for the service
 
-Records are displayed in reverse-chronological order. When two or more records have costs, a **Total Cost** line shows the combined amount at the bottom of the list.
+Records are displayed in reverse-chronological order. Once at least one record has a cost entered, a **Total Cost** line shows the combined amount at the bottom of the list.
 
 ## Logging a service
 
 1. Open the gear item from the Equipment tab.
-2. Tap **Mark as Serviced** — from the status banner, from the **Maintenance History** section header, or from the menu in the top-right corner.
+2. Tap **Mark as Serviced** from the status banner or the menu in the top-right corner — or tap the **+** button in the **Maintenance History** section header, which opens the same form (its accessibility label reads "Add Service Record").
 3. Pick the **Service Date** (today or any past date).
 4. Enter a **Description** of the work done.
 5. Optionally enter a **Cost**.
@@ -34,8 +34,8 @@ If a gear item was previously tracked with a single free-text maintenance note (
 ## What's tracked
 
 - **Last Maintenance** — the most recent real service date across all records, along with how many days ago that was. Updated automatically whenever you add, edit, or delete a record.
-- **Next Maintenance** — an optional date you can set when logging a service. When set, BlueDive shows a countdown gauge and can send a reminder notification.
-- **Total Cost** — the sum of all record costs, shown when at least two records have a cost entered.
+- **Next Maintenance** — an optional date you can set either when logging a service (via **Schedule Next Service**) or directly from the item's Add/Edit Equipment screen (via **Set a maintenance reminder**). When set, BlueDive shows a countdown gauge and can send a reminder notification.
+- **Total Cost** — the sum of all record costs, shown once at least one record has a cost entered.
 - **Usage statistics** — total dives and total submerged time logged with the item. These reflect the item's entire history and are not reset when you log a service.
 
 ## Status indicators
@@ -45,13 +45,13 @@ When the next service due date is within 30 days, or on or past that date, a hig
 - **SERVICE OVERDUE** — the due date is today or has already passed. The banner shows the due date and how many days ago it was.
 - **SERVICE DUE IN _N_ DAYS** — the due date is within the next 30 days. The banner shows the due date and how many days remain.
 
-When the due date is more than 30 days away, no banner appears, but the countdown gauge still shows the days remaining. If no next service date has been set, there is nothing to display.
+When the due date is more than 30 days away, no banner appears, but the countdown gauge still shows the days remaining. If no next service date has been set, a **No Maintenance Scheduled** card appears instead.
 
 These statuses also feed into the counts shown on the [Equipment list](Equipment-Gear-List) — for example, "2 overdue, 1 due soon."
 
 ## Clearing all records
 
-The menu in the top-right corner includes **Clear All Records**. This permanently removes every service record for the item, resets the last service date, and cancels any scheduled maintenance reminder. A confirmation dialog appears before anything is deleted.
+The menu in the top-right corner includes **Clear All Records**. This permanently removes every service record for the item, and resets both the last service date and the next service (maintenance reminder) date, cancelling any scheduled reminder along with it. A confirmation dialog appears before anything is deleted.
 
 ## Notifications
 
@@ -59,7 +59,7 @@ If enabled in [Notifications & Reminders](Notifications-and-Reminders), BlueDive
 
 ## Import & export
 
-Service records are fully preserved when you export and re-import gear using BlueDive XML. Each record is exported with its unique ID, date, description, cost, and legacy flag, so the entire history round-trips without loss. When re-importing a gear item that already exists, BlueDive only updates its service data if the imported file contains a newer service date — it never overwrites a more recent local history with an older one.
+Service records are fully preserved when you export and re-import gear using BlueDive XML. Each record is exported with its unique ID, date, description, cost, and legacy flag, so the entire history round-trips without loss. When re-importing a gear item that already exists, BlueDive only replaces its service history if the imported file's service date is newer than what's already recorded locally — it never overwrites a more recent local history with an older one. If the imported file has no service date at all, its history is used only when the local item currently has no service history of its own; otherwise the import is skipped and your local history is left untouched.
 
 ## Related pages
 

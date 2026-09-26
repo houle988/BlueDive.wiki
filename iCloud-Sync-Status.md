@@ -16,7 +16,7 @@ The icon changes appearance to reflect what iCloud is doing:
 
 ## The iCloud Sync Status Sheet
 
-Tapping the cloud icon opens the **iCloud Sync Status** sheet. It contains three main sections.
+Tapping the cloud icon opens the **iCloud Sync Status** sheet. Below its header, it's organised into four sections in this order: Sync State Cards, Low Power Mode (shown only when relevant), iCloud Account, and Export Sync Log.
 
 ### Sync State Cards
 
@@ -33,6 +33,10 @@ Each card displays an icon and a subtitle:
 - An orange icon and an error message when the operation failed
 - A grey icon and **Not yet synced** when no sync has occurred since the app was launched
 
+### Low Power Mode
+
+When Low Power Mode is active on the device, a yellow warning card appears in the sheet below the sync state cards. It disappears automatically as soon as Low Power Mode is turned off — no need to close and reopen the sheet.
+
 ### iCloud Account
 
 The account row shows the status of the iCloud account on this device. While the status is being fetched, a spinner is shown in place of the status icon.
@@ -43,22 +47,19 @@ The account row shows the status of the iCloud account on this device. While the
 | No account | No iCloud account is signed in on this device |
 | Restricted | An administrator or parental control policy is preventing iCloud use |
 | Temporarily unavailable | iCloud is momentarily unreachable |
+| Could not determine | BlueDive wasn't able to determine the account status |
 
 If no iCloud account is available, a message suggests signing in through the device's system settings.
 
-### Low Power Mode
-
-When Low Power Mode is active on the device, a yellow warning card appears in the sheet below the sync state cards. It disappears automatically as soon as Low Power Mode is turned off — no need to close and reopen the sheet.
-
 ### Export Sync Log
 
-The **Export Sync Log** button at the bottom of the sheet produces a plain-text diagnostic file. Tap it, wait briefly for the app to gather network and system data, then save the file using the standard share sheet.
+The **Export Sync Log** button at the bottom of the sheet produces a plain-text diagnostic file. Tap it, wait briefly for the app to gather network and system data, then save the file using a save dialog. The default filename is `bluedive-sync-log-YYYY-MM-DD.txt`.
 
 The log includes:
 
 - App version and build number
-- Device model and iOS version (on iPhone and iPad)
-- Network type at the moment of export (Wi-Fi, Cellular, Wi-Fi + Cellular, None, or Unknown)
+- Device type (iPhone or iPad, not the specific model) and iOS version
+- Network type at the moment of export (Wi-Fi, Cellular, Wi-Fi + Cellular, None, Other, or Unknown if detection times out)
 - RAM: active + wired + compressed memory in use; free memory; total physical memory
 - CPU: system-wide usage percentage (sampled over 100 ms) and core count
 - CloudKit container identifier

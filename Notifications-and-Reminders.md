@@ -5,7 +5,7 @@ BlueDive can send local notifications so you never miss an important date. Every
 ## Turning notifications on
 
 1. Open **Settings** and find the **Notifications** section.
-2. Turn on the **Notifications** toggle ("Enable reminders and notifications").
+2. Turn on the **Notifications** toggle. It's off by default.
 3. The first time you enable it, your device asks for permission to send notifications. Allow it to continue.
 
 Once the master toggle is on, four additional reminder types appear, each with its own switch.
@@ -13,35 +13,35 @@ Once the master toggle is on, four additional reminder types appear, each with i
 ## Reminder types
 
 ### Equipment maintenance
-Labeled **Equipment maintenance** ("Maintenance reminders"). This reminds you when a piece of gear is due for servicing, based on the service due dates you track in [Gear Service & Maintenance](Gear-Service-and-Maintenance).
+Labeled **Equipment maintenance**, on by default once notifications are enabled. This reminds you when a piece of gear is due for servicing, based on the service due dates you track in [Gear Service & Maintenance](Gear-Service-and-Maintenance).
 
 - A reminder is scheduled only for gear that has a next-service date set.
 - The reminder fires 30 days before the service date, at 9:00 AM.
-- If a service date is already less than 30 days away or has passed, no reminder is scheduled for that item.
+- If a service date is already less than 30 days away or has passed, a catch-up reminder is scheduled for the next 9:00 AM instead of the usual 30-day-out one (see [Late additions and overdue items](#late-additions-and-overdue-items) below).
 
 ### Certification expiration
-Labeled **Certification expiration** ("Renewal reminders"). This reminds you before a certification lapses, based on the expiration dates you track in [Certifications](Certifications).
+Labeled **Certification expiration**, on by default once notifications are enabled. This reminds you before a certification lapses, based on the expiration dates you track in [Certifications](Certifications).
 
 - A reminder fires 30 days before a certification's expiration date, at 9:00 AM.
 - Certifications without an expiration date do not generate a reminder.
 
 ### Insurance expiration
-Labeled **Insurance expiration**. On by default, this reminds you before a dive insurance policy lapses, based on the end dates you track in [Diving Insurance](Diving-Insurance). It works just like the certification reminder.
+Labeled **Insurance expiration**, on by default once notifications are enabled. This reminds you before a dive insurance policy lapses, based on the end dates you track in [Diving Insurance](Diving-Insurance). It works just like the certification reminder.
 
 - A reminder fires 30 days before a policy's end date, at 9:00 AM.
-- Every policy has an end date (it defaults to one year after the start date), so every policy that hasn't already expired gets a reminder.
+- Every policy has an end date (it defaults to one year from today when you first add it), so every policy that hasn't already expired gets a reminder.
 
 ### Milestones reached
-Labeled **Milestones reached** ("Celebrate your achievements"). This congratulates you when your total dive count reaches a milestone.
+Labeled **Milestones reached**, off by default (unlike the other three reminder types). This congratulates you when your total dive count reaches a milestone. A note beneath the switch calls out that milestones count dives for all divers combined, so it isn't recommended when several divers share the app.
 
 - Milestones follow a tier-based schedule: every **25 dives** up to 100 (at 25, 50, 75, and 100), then every **100 dives** from 100 to 500 (at 200, 300, 400, and 500), then every **250 dives** from 500 to 1,000 (at 750 and 1,000), then every **500 dives** from 1,000 onward (at 1,500, 2,000, 2,500, 3,000, and so on).
 - Each milestone is celebrated only once. If you import a batch of dives that skips past several milestones at once, only the highest one you reached is celebrated.
 - Milestones are based on dive count only. Reaching a new number of countries visited or any other profile statistic does not trigger a milestone notification.
-- The individual **Milestones reached** switch controls whether the milestone type is shown in Settings; milestone celebrations are tied to your dive count reaching a new threshold rather than to a per-reminder reschedule like the maintenance and certification reminders.
+- Milestone notifications fire after importing dives (from a file or via Bluetooth sync). Adding a dive manually does not check for a newly-reached milestone.
 
 ## Interacting with a notification
 
-Maintenance and certification reminders include action buttons you can use directly from the notification, without fully opening the app.
+Maintenance, certification, and insurance reminders all include action buttons you can use directly from the notification, without fully opening the app.
 
 **Equipment maintenance reminders offer:**
 - **Open** — jumps straight to that piece of gear so you can log the service.
@@ -70,12 +70,12 @@ The normal reminder fires 30 days before a due date, which can't happen if the d
 
 ## Snoozing, and one reminder per item
 
-- Snoozing a reminder never pushes it past the item's actual due date. If a snooze would land after the due date, you still get one final reminder on the day itself.
+- Snoozing a reminder never pushes it past the item's actual due date. If a snooze would land after the due date, you instead get one final reminder at 9:00 AM on the day itself — unless you snooze after 9:00 AM has already passed on that same due date, in which case there's no later moment left to reschedule it into, and no further reminder fires.
 - You only ever get one reminder per item. When you delete a certification, insurance policy, or piece of gear — or erase all your data — its reminders are cleaned up automatically, and that cleanup carries across to your other devices.
 
 ## App icon badge
 
-BlueDive keeps the number on its app icon in sync with your delivered notifications. As reminders arrive the badge count goes up, and as you handle or clear them it comes back down. Erasing all data clears the badge along with every pending and delivered notification.
+BlueDive keeps the number on its app icon in sync with your delivered notifications whenever it can — the count is refreshed each time you open the app, and again after you interact with a notification (tap it, act on one of its buttons, or dismiss it). Erasing all data clears the badge and cancels every pending reminder, but doesn't remove notifications already delivered to your lock screen or Notification Center — those clear the normal iOS way (open the app, or dismiss them there directly).
 
 ## Turning individual reminders off
 
@@ -86,9 +86,9 @@ BlueDive keeps the number on its app icon in sync with your delivered notificati
 
 ## If notifications are blocked by your device
 
-BlueDive detects when notifications have been turned off at the system level and shows a warning in the Notifications section:
+BlueDive detects when notifications have been turned off at the system level and shows a warning in the Notifications section, with instructions to re-enable them in Settings → BlueDive → Notifications (macOS: System Settings → Notifications → BlueDive).
 
-A message appears with instructions to enable them in Settings → BlueDive → Notifications.
+This warning is what you'll see if you had the master **Notifications** toggle on and then blocked notifications at the system level afterward. If you instead try to turn the toggle on for the first time while system permission is already denied, there's no warning at all — the toggle just silently switches back off.
 
 ## Related pages
 

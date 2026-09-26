@@ -1,6 +1,6 @@
 # Marine Life Log
 
-Opened from the **Tools** menu in the toolbar (**Marine Life**). This is your personal catalogue of everything you've seen underwater, aggregated automatically from the marine life you tag on individual [dive entries](Dive-Detail-Overview-Tab).
+Opened from the **more options menu** (three-dot button) in the Dives tab toolbar (**Marine Life**). This is your personal catalogue of everything you've seen underwater, aggregated automatically from the marine life you tag on individual [dive entries](Dive-Detail-Overview-Tab).
 
 ## Overview statistics
 
@@ -38,7 +38,7 @@ The abundance summary on each species row tallies how many times you recorded ea
 
 ## Searching
 
-Use the search field to quickly find a species you've logged before. Matching happens as you type, and a clear button lets you reset the field. If nothing matches, the list shows "No matches". This same species autocomplete also appears when tagging marine life on a dive and when using species as a [filter](Filtering-Dives).
+Use the search field to quickly narrow the species list. It's a plain live filter — as you type, only matching species stay visible — and a clear button lets you reset the field. If nothing matches, the list shows "No matches". This is different from the autocomplete suggestions you get when tagging marine life on a dive or when using species as a [filter](Filtering-Dives), which suggest species as you type rather than just filtering a visible list.
 
 ## Viewing the dives for a species
 
@@ -53,7 +53,7 @@ Tapping a dive in this list takes you straight to its full [dive detail](Dive-De
 
 ## Filtering by diver
 
-If your logbook contains dives for more than one diver, a diver filter is available in the toolbar. Selecting a diver limits every part of this screen — the summary statistics, the species list, and the per-species dive lists — to that diver's dives. If the selected diver has no dives, the screen shows a "No Dives for Diver" message.
+A diver filter is available in the toolbar. Selecting a diver limits every part of this screen — the summary statistics, the species list, and the per-species dive lists — to that diver's dives. If the selected diver has no dives, the screen names them directly (for example "No Dives for Anna").
 
 ## Empty state
 
@@ -61,7 +61,7 @@ Until you start tagging sightings, the species list shows "No marine life record
 
 ## Related information
 
-The data collected here also feeds the "most-sighted species" ranking shown on the [Diver Profile](Diver-Profile).
+The data collected here also feeds the **Most Observed Creatures** ranking shown on the [Diver Profile](Diver-Profile) — note that ranking counts total sighting records, which is a different metric from this page's own species list, which ranks by number of distinct dives.
 
 ## Related pages
 - [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)

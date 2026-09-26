@@ -1,12 +1,12 @@
 # Statistics Dashboard
 
-Opened from the **more options menu** (three-dot button) in the toolbar (**Stats**), this screen aggregates numbers across your whole logbook — or across a filtered subset, so you can focus on a single trip, gas type, country, and more. The number of active filters is shown right on the filter button in the toolbar.
+Opened from the **more options menu** (three-dot button) in the toolbar (**Stats**), this screen aggregates numbers across your whole logbook — or across a filtered subset, so you can focus on a specific year, gas type, country, and more (there's no trip-based filter here specifically — see [Dive Trips](Dive-Trips) for trip grouping). The number of active filters is shown right on the filter button in the toolbar.
 
 ## Filtering what you see
 
 The dashboard has its own filtering controls at the top of the screen, and every statistic updates to match.
 
-- **Diver picker**: When your logbook contains dives for more than one diver, use the diver selector in the toolbar to switch between them. All numbers below reflect only the selected diver's dives.
+- **Diver filter**: A diver filter button is always shown in the toolbar, at any diver count. Choose a diver to limit every statistic to their dives, or **All Divers** to combine everyone. All numbers below reflect only the selected diver's dives. If the selected diver has no dives, the dashboard names them directly (for example "No Dives for Anna") instead of the statistics.
 - **Filter button**: Tap the filter icon (top right) to open the filter panel. From there you can narrow the dashboard by:
   - Year
   - Gas type
@@ -17,7 +17,7 @@ The dashboard has its own filtering controls at the top of the screen, and every
   - Tag
   - Marine life (match any or all of the species you choose)
 
-  Several of these support an "exclude" option so you can, for example, show every dive *except* a given country or gas type. A small badge on the filter button shows how many filters are currently active, and turns orange whenever at least one filter is in effect.
+  Several of these support an "exclude" option so you can, for example, show every dive *except* a given country or gas type. The filter icon itself turns orange whenever at least one filter is in effect (cyan otherwise), with a small orange badge showing how many filters are currently active.
 
 If no dives match the filters you've set, the dashboard shows a **"No Dives Match Filters"** message instead of the statistics. Clear or adjust your filters to bring the numbers back.
 
@@ -38,7 +38,7 @@ If you have no dives yet, a friendly empty state appears in place of the dashboa
 
 ### Recent Activity
 
-A bar chart showing how many dives you logged in each of your six most recent months that contain dives (months with no dives are skipped rather than shown as empty bars), with the count displayed above each bar. This gives you a quick sense of how active you've been recently. When there's nothing to plot, the section shows **"No dive data to display."**
+A bar chart showing how many dives you logged in each of your six most recent months that contain dives (months with no dives are skipped rather than shown as empty bars), with the count displayed above each bar. This gives you a quick sense of how active you've been recently. When there's nothing to plot, the section shows **"No dive data to display"**
 
 ### Bottom Time
 
@@ -63,7 +63,7 @@ A measure of how much gas you breathe, useful for gauging your air consumption e
 - **Best** is your most efficient dive — the lowest RMV value.
 - **Worst** is your least efficient — the highest RMV value.
 
-If some of your dives recorded gas in a different unit system, the average RMV is marked with an asterisk (*) to flag the mixed-unit data.
+If any dive included in the average wasn't recorded natively in bar and litres, the average RMV is marked with an asterisk (*) — this isn't limited to a logbook that mixes metric and imperial dives; a logbook that's entirely imperial shows the same asterisk, since none of those dives are natively bar and litres either.
 
 Tap the best or worst value to open that dive.
 
@@ -73,7 +73,7 @@ The standard metric for comparing gas consumption across dives with different de
 
 ### Favourite Sites
 
-Your five most-dived sites, ranked from most to least, each with its location, country, and a dive count. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded."**
+Your five most-dived sites, ranked from most to least, each with its location, country, and a dive count. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded"**
 
 ### At a Glance
 

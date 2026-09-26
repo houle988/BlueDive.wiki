@@ -6,7 +6,7 @@ Besides live Bluetooth sync, BlueDive can import a dive log file exported from a
 You can open a supported dive file without using the in-app import button. Tap the file anywhere on your device — in the Files app, as a Mail or Messages attachment, or received over AirDrop — and it opens in BlueDive immediately.
 
 Supported for direct open:
-- **BlueDive dive logs** (`.bluedive`) — tap to import, same preview sheet as the in-app picker
+- **BlueDive dive logs** (`.bluedive`) — tap to import, same **Import Options** sheet as the in-app picker
 - **Garmin FIT** (`.fit`) — activity files from Garmin dive computers and wearables
 - **UDDF** (`.uddf`) — Universal Dive Data Format
 - **Subsurface** (`.ssrf`) — Subsurface dive log files
@@ -53,8 +53,8 @@ The **Import Gear** toggle decides whether equipment items listed in the file ar
 ## Choosing units for MacDive imports
 Because MacDive XML files don't reliably record which unit system they use, the **Import Units** screen lets you set units before importing:
 
-- BlueDive scans the start of the file for a unit tag and, when it finds one, detects **Metric**, **Imperial**, or **Canadian** automatically. A banner shows the detected system.
-- Use **Apply All** to switch every unit to the detected system at once, or use the **Auto** control on any individual unit to match just that one to what was detected.
+- BlueDive scans the start of the file for a unit tag and, when it finds one, detects **Metric**, **Imperial**, or **Canadian** automatically. A banner shows the detected system, and every unit picker is already pre-set to match it — each shows a green **Auto** checkmark to confirm.
+- If you change a unit by hand, its **Auto** control turns into a yellow "restore" button for just that field; **Apply All** resets every unit back to the detected system in one tap.
 - If no unit tag is found, the banner tells you so, and you'll need to set each unit manually.
 
 You can set the following units, either individually or all at once:
@@ -70,7 +70,7 @@ You can set the following units, either individually or all at once:
 BlueDive and UDDF files don't show these pickers — their units are already known and applied automatically.
 
 ## Import progress
-For large files, a progress bar ("X of N dives imported") appears during the import so you can track how far along the process is. Smaller imports show a brief spinner instead.
+A progress bar ("X of N dives imported") appears during the import so you can track how far along the process is; a spinner covers the initial file-parsing step before the bar starts moving.
 
 ## Matching existing dives
 When importing, BlueDive tries to match incoming dives against ones you already have (by identifier where available, or by other matching data for older exports and manual logs that have no identifier) so the same dive isn't duplicated on repeated imports — see [Duplicate Detection](Duplicate-Detection).

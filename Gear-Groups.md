@@ -30,7 +30,7 @@ If you have not created any groups yet, the screen invites you to create one for
 4. Tap an item to select it; a checkmark appears. Tap again to deselect. You must select at least one item.
 5. Tap **Save**.
 
-The Save button stays disabled until the group has a valid name and at least one selected item. If either requirement is missing, an on-screen message explains what still needs attention.
+The Save button stays disabled until the group has a valid name and at least one selected item. Once you've started filling in either the name or the item selection, an on-screen message explains what still needs attention; a completely untouched, empty form shows no such message.
 
 The create form lists only your active equipment, so newly built groups are made up of gear you currently use.
 

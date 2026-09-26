@@ -1,16 +1,16 @@
 # Dive Calendar Heatmap
 
-Opened from the **Tools** menu in the toolbar (**Calendar**). It presents one year of your diving activity as a set of month-by-month calendars, with each day shaded to reflect how much diving you did that day. It's a fast way to spot diving patterns — how consistently you dive across a season, busy stretches, and gaps in your logging.
+Opened from the **more options menu** (three-dot button) in the Dives tab toolbar (**Calendar**). It presents one year of your diving activity as a set of month-by-month calendars, with each day shaded to reflect how much diving you did that day. It's a fast way to spot diving patterns — how consistently you dive across a season, busy stretches, and gaps in your logging.
 
 ## What's shown
 
 The view focuses on a single year at a time and is organized top to bottom as follows:
 
-- **Year selector** at the top, with left and right arrows to move between years. Only years that contain dives can be selected; an arrow is dimmed when there is no earlier or later year with dives to move to.
+- **Year selector** at the top, with left and right arrows to move between years. The view opens on the current calendar year, even if it has no dives yet — use the arrows to jump to a year that does. The arrows themselves only ever jump to years that contain dives; an arrow is dimmed when there is no earlier or later year with dives to move to.
 - **Current streak** capsule (a flame icon and a day count), shown beside the year selector when you have an active streak of consecutive diving days ending today. It stays hidden when there is no active streak.
 - **Year summary** row with three totals for the selected year:
-  - **Dive(s)** — the number of dives logged that year.
-  - **Time** — total time underwater for the year, shown as minutes, or as hours and minutes once it passes an hour (for example, "1h 20m").
+  - **Dives** — the number of dives logged that year.
+  - **Time** — total time underwater for the year, shown as minutes, or as hours and minutes once it reaches a full hour (for example, "1h 20m").
   - **Sites** — the number of distinct dive sites visited that year.
 - **Legend** explaining how to read the calendars (see below).
 - **Monthly calendars** for every month of the selected year, from January through December. Each month is shown as its own small calendar grid with weekday headers.
@@ -19,8 +19,8 @@ The view focuses on a single year at a time and is organized top to bottom as fo
 
 Each day is a cell showing the day number. Days with no dives appear plain. Days with dives are filled with color, and the fill gets more intense as the day gets busier:
 
-- A single shallow dive (under 20 metres) shows a lighter blue.
-- A single deeper dive (20 metres or more) shows a stronger blue.
+- A single shallow dive (under 20 metres, or under 20 feet for a dive imported in feet — the threshold currently compares the dive's raw stored depth without converting to metres) shows a lighter blue.
+- A single deeper dive (at or above that threshold) shows a stronger blue.
 - Two dives on the day show a light cyan.
 - Three or more dives on the day show a full cyan.
 
@@ -45,7 +45,7 @@ Each month is labelled with its name. When a month contains dives, a small cyan 
 
 ## Filtering by diver
 
-If your logbook includes dives for more than one diver, a diver filter is available in the toolbar. Choosing a diver limits the calendars, the streak, and all year totals to that diver's dives. If the selected diver has no dives, the view shows a "No Dives for Diver" message instead of the calendars.
+A diver filter is available in the toolbar. Choosing a diver limits the calendars, the streak, and all year totals to that diver's dives. If the selected diver has no dives, the view names them directly (for example "No Dives for Anna") instead of the calendars.
 
 ## Related pages
 

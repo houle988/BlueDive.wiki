@@ -1,6 +1,6 @@
 # Resetting Preferences & Erasing Data
 
-Two distinct, separately-confirmed actions live at the bottom of Settings. One only affects your app settings and is easy to redo, the other permanently removes your data and cannot be undone.
+Two distinct, separately-confirmed actions live under **Settings → Data Management**. One only affects your app settings and is easy to redo, the other permanently removes your data and cannot be undone.
 
 ## Reset preferences
 
@@ -13,16 +13,19 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 
 ### What gets reset
 
-- Units of measure (depth, tank pressure, temperature, tank volume, and weight) return to their defaults: meters, bar, Celsius, liters, and kilograms.
+- Units of measure (depth, tank pressure, temperature, tank volume, and weight) return to their defaults: metres, bar, Celsius, litres, and kilograms.
 - Appearance returns to **System**.
 - Language returns to **System**.
 - The "Filter unused tanks" Bluetooth import option is turned off.
 - Chart line visibility returns to its default set of lines.
+- "Hide early-cleared decompression stops" (Settings → Dive Profile) is turned off.
+- "Auto-update dive numbers" (Settings → Dive Sequence) is turned off.
+- The dive list's sort order returns to Date, newest first (see [Filtering Dives](Filtering-Dives)).
 - Any active diver filter is cleared, so all divers are shown again.
 
 ### What is not affected
 
-Resetting preferences does **not** change your notification settings. The main Notifications toggle and the individual reminders for equipment maintenance, certification expiration, and milestones keep their current values. If you want to change those, adjust them directly in the Notifications section of Settings.
+Resetting preferences does **not** change your notification settings. The main Notifications toggle and the individual reminders for equipment maintenance, certification expiration, insurance expiration, and milestones keep their current values. If you want to change those, adjust them directly in the Notifications section of Settings.
 
 Your data and your iCloud sync preference are also left exactly as they were.
 
@@ -39,12 +42,12 @@ Your data and your iCloud sync preference are also left exactly as they were.
 - Gear groups
 - Dive computer sync fingerprints
 
-Erasing also clears all scheduled and delivered notifications, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets.
+Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Notifications already delivered to your lock screen or Notification Center are not removed by this — clear those the normal iOS way.
 
 BlueDive is explicit about the consequences before you confirm:
 
 > **Erase all local and remote data?**
-> This will permanently delete all your data from this device and iCloud. This action cannot be undone.
+> This will permanently delete all your data from this device and iCloud. This action cannot be undone. Wait for the iCloud sync to finish uploading before closing the app.
 
 ### What happens during the erase
 

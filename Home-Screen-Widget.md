@@ -41,7 +41,7 @@ The widgets follow your app settings automatically:
 
 ## Keeping in sync
 
-The widgets read from a shared store rather than the app's private database, so their numbers stay in sync with the app even when the app itself isn't running. Statistics refresh in the background and update at least once a day, so a newly added dive appears on your widgets shortly after you log it.
+The widgets read from a shared store rather than the app's private database directly, so they can display data without launching the app. That shared store is only written while BlueDive itself is running (each time it opens, and whenever your dive data changes) — so a newly added dive appears on your widgets the next time you open the app, not purely in the background. The **Dive Count** and **Diver Stats** widgets re-render themselves at local midnight so their day-based numbers (like "Days Since" your last dive) stay current even if you don't open the app that day — but that re-render still only reflects whatever was last written to the shared store, it doesn't fetch anything new on its own. The **Manual Dive** and **Bluetooth Dive** widgets are static launchers with no data to refresh, so they never update on a schedule at all.
 
 ## Related pages
 

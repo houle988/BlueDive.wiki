@@ -1,13 +1,13 @@
 # Dive Trips
 
-Open this screen from the **Tools** menu in the toolbar (**My Trips**). BlueDive automatically groups your dives into **Trips** — there is no manual trip creation. Whenever you open the screen, your dives are organized on the fly, so a brief **Organizing trips…** indicator may appear before your trips are shown.
+Open this screen from the **more options menu** (three-dot button) in the Dives tab toolbar (**My Trips**). BlueDive automatically groups your dives into **Trips** — there is no manual trip creation. Whenever you open the screen, your dives are organized on the fly, so a brief **Organizing trips…** indicator may appear before your trips are shown.
 
 ## How trips are grouped
 
 BlueDive builds trips purely from the timing of your dives:
 
-- Your dives are sorted by date, and any run of dives where each dive is **within 7 days of the previous one** is grouped into a single trip.
-- A gap of **more than 7 days** between two consecutive dives starts a new trip.
+- Your dives are sorted by date, and any run of dives where each dive is **within 7 full days of the previous one** is grouped into a single trip — a gap of 7 days and several hours still counts as within the window, since only whole elapsed days are compared.
+- A gap of **8 or more full days** between two consecutive dives starts a new trip.
 
 Because grouping is based on time gaps alone, dives at different destinations that fall within the same window are still combined into one trip. Location is used only to give each trip a friendly name — it does not affect how dives are grouped.
 
@@ -15,9 +15,9 @@ Each trip is named after the location that appears most often among its dives, f
 
 ## Filtering by diver
 
-If your logbook contains dives for more than one diver, a **diver filter** is available in the toolbar. Choose a diver to show only that person's trips, or clear the selection to see everyone's.
+A **diver filter** is available in the toolbar. Choose a diver to show only that person's trips, or clear the selection to see everyone's.
 
-When a diver is selected but has no dives that form trips, the screen shows **No Trips for Diver**, explaining that no trips were found for the selected diver.
+When the selected diver has no dives at all, the screen names them directly (for example "No Trips for Anna"), explaining that no trips were found for the selected diver.
 
 ## The trips overview
 
@@ -33,7 +33,7 @@ Below the banner, each trip appears as a card.
 
 Every trip card has:
 
-- A **header image**. If any dive in the trip has photos, the first photo is used as the cover. Otherwise the card shows a colored gradient chosen consistently for that location.
+- A **header image**. If any dive in the trip has photos, the first photo is used as the cover. Otherwise the card shows a colored gradient chosen consistently for the trip's most-common dive site (not the trip's title location).
 - The **trip name** and its **date range** overlaid on the header.
 - A row of four quick stats:
   - **Dives** — the number of dives in the trip.

@@ -14,16 +14,16 @@ The tab presents a single **Site Details** card. Each row has an icon, a label, 
 - **Body of Water** — the kind of water body, such as River, Ocean, or Lake.
 - **Coordinates (entry)** — the GPS latitude and longitude of the entry point, shown to six decimal places.
 - **Coordinates (exit)** — the GPS latitude and longitude of the exit point, shown to six decimal places. This is useful for drift and shore dives where you surface somewhere other than where you entered.
-- **Altitude** — the altitude of the site, shown in feet or meters depending on your unit preference.
+- **Altitude** — the altitude of the site, shown in feet or metres depending on your unit preference.
 
 ## The map
 
-When the dive has entry coordinates, a small map appears at the bottom of the card:
+When the dive has entry and/or exit coordinates, a small map appears at the bottom of the card. Every pin on this map — and on the full-screen map, and in the GPS coordinate picker described below — uses the same style: a tinted circle with a white outline over a precisely-pointed triangle marker.
 
-- The **entry point** is marked with a green down-arrow. Its label shows the site name, or simply "Entry" when no site name is set.
-- The **exit point**, when exit coordinates are recorded, is marked with an orange up-arrow labelled "Exit". The map automatically frames both points so you can see the path between them.
-- When a dive's entry and exit are recorded at the **exact same spot**, a single purple up/down marker is shown instead of two pins stacked on top of each other, so it's always clear what you're looking at.
-- When only a single set of coordinates is recorded, the site is shown with a single red pin, labelled with the site name (or "Dive Site" when no name is set).
+- When **both entry and exit** coordinates are recorded, the map shows a green pin for entry and an orange pin for exit and frames both so you can see the path between them. The pins are labelled "Entry" and "Exit" rather than the site name.
+  - When the two points are recorded at the **exact same spot**, a single combined purple pin labelled "Entry & exit" is shown instead of two pins stacked on top of each other.
+  - When the two points are close together but not identical, both pins are drawn at their true positions under a single "Entry & exit" label (since they're too close together to read as separate markers), with the entry pin always rendered in front of the exit pin so it's never hidden.
+- When only **one** set of coordinates is recorded — either entry or exit — the site is shown with a single pin: green for an entry-only coordinate, orange for an exit-only coordinate, labelled with the site name (or "Entry"/"Exit" when no site name is set). This includes dives that only recorded a GPS point for where you surfaced, not where you started — previously such dives showed no map at all.
 
 The **Coordinates (entry)** and **Coordinates (exit)** rows above the map use the same icons and colours as the map markers — a green down-arrow for entry, an orange up-arrow for exit, and the combined purple up/down icon on both rows when entry and exit share the exact same coordinate.
 
@@ -31,7 +31,7 @@ The **Coordinates (entry)** and **Coordinates (exit)** rows above the map use th
 
 The small map on the tab is a preview and can't be zoomed on its own. Tap it — or the expand button in its top-right corner — to open the site map full screen (titled **Site Map**). There you can pinch to zoom, drag to pan, use the location, compass, and scale controls, and switch between **Standard**, **Hybrid**, and **Satellite** views from the map-style menu — so it's easy to see exactly where a dive site sits, even relative to nearby islands and coastline, without jumping to another app. Tap **Close** to return to the tab.
 
-If the dive has no entry coordinates, the map is not shown. The coordinate, altitude, and other detail rows still appear, showing an em dash where a value is missing.
+If the dive has neither entry nor exit coordinates, the map is not shown. The coordinate, altitude, and other detail rows still appear, showing an em dash where a value is missing.
 
 ## Where this data comes from and where it's used
 
@@ -41,11 +41,21 @@ The site name and GPS coordinates are what place this dive's pins on the [Dive M
 
 Use the pencil button at the top to open the edit sheet for the Site Details tab. You can fill in or update any of the fields listed above.
 
+### Setting GPS coordinates by dropping a pin
+
+Next to the entry and exit coordinate fields, a **Pick on Map** button opens a full-screen map (titled **Set Entry Coordinates** or **Set Exit Coordinates**) with a fixed pin at its centre. Drag the map underneath until the pin sits where you want it — the coordinates readout at the bottom updates live — then tap **Save**. Saving in the picker only fills in the Latitude/Longitude fields in the edit sheet; the change is only applied to the dive once you save the edit sheet itself. The dive's other coordinate (entry when you're setting exit, or vice versa), if already set, is shown as a reference pin on the picker's map. The picker also has its own map-style menu (Standard, Hybrid, Satellite).
+
+If a coordinate is already set for the field you're editing, the picker opens centred on it and Save is available immediately, but you're asked to confirm before it's replaced. When placing a brand-new coordinate, the picker instead opens centred on the dive's other coordinate (or on a wide world view if neither is set yet), and Save stays disabled until you've actually moved the map, so it can't accidentally save an arbitrary starting position as if it were a real GPS fix.
+
+When editing the exit coordinate, a **Same as Entry** button is also shown — greyed out until an entry coordinate exists, and enabled once it does — to copy the entry coordinate onto the exit field in one tap, handy when you entered and exited at the same spot. If an exit coordinate is already set, you're asked to confirm before it's replaced.
+
+A **Reset** button also appears in each GPS field's header. It's only enabled for dives synced from a Shearwater computer whose raw data contains a recoverable entry or exit GPS point, and restores that field to the exact coordinate the computer originally reported — useful for undoing a manual edit or a pick made in the map picker.
+
 ### Copy from Existing Site
 
 At the top of the edit sheet is a **Copy from Existing Site** section. It lets you search for any other dive in your logbook by site name and copy its location details into the current dive in a single tap — useful when you revisit a site you've already logged.
 
-1. Use the search field to find the site. Results narrow as you type.
+1. Tap the search field — before you type anything, it suggests your 3 most recently dived sites. Start typing to search by site name, location, or country instead; results narrow as you type.
 2. Toggle **Include GPS Coordinates (Entry & Exit)** to control whether entry and exit coordinates are also copied.
 3. Tap **Copy Site Information** to apply the selected site's details to the current dive.
 

@@ -10,7 +10,7 @@ Please refer to the table of contents to find a specific topic you are looking f
 
 BlueDive is organized into four main tabs along the bottom of the screen:
 
-- **Dives** — your logbook. This is where you add, import, browse, search, and filter your dives, and where you reach stats, trips, the calendar, marine life, and the dive calculators.
+- **Dives** — your logbook. This is where you add, import, browse, search, and filter your dives, and where you reach stats, trips, the calendar, and marine life.
 - **Map** — see all of your dive sites plotted on a map.
 - **Equipment** — manage your gear, gear groups, service history, and tank templates.
 - **Documents** — track your diving certifications and diving insurance.
@@ -73,12 +73,12 @@ Your diver profile and all app settings are reached from the Dives tab.
 
 ## First Time Opening the App
 
-The very first time you open BlueDive, two brief steps guide you before you reach the logbook:
+The very first time you open BlueDive, a brief intro animation plays, followed by two steps that guide you before you reach the logbook:
 
-1. **Disclaimer** — a safety and usage disclaimer is presented full screen. Read it and accept it to continue. BlueDive is a logbook and planning aid, not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears after any app update so you can review any changes.
-2. **Welcome Wizard** — a short onboarding wizard introduces the app and helps you set your initial preferences. After you finish the wizard, you land on the Dives tab and can start logging right away.
+1. **Disclaimer** — a safety and usage disclaimer is presented full screen. Read it and accept it to continue. BlueDive is a dive logbook only — not a dive planning tool — and is not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears after any app update so you can review any changes.
+2. **Welcome Tour** — a short, five-page tour introduces what BlueDive can do. After you finish it, you land on the Dives tab and can start logging right away.
 
-Once both steps are complete, they do not appear again on normal launches.
+Once both steps are complete, they do not appear again on normal launches, though you can replay either one afterward from Settings → About.
 
 ## The Main Screen
 
@@ -88,11 +88,11 @@ The Dives tab is the home base for your logbook. From here you can:
 - **Search** — use the search field to find dives by site, location, buddy, diver name, country, dive type, tag, or dive number.
 - **Filter and sort** — tap the filter button to narrow your dives by year, gas type, depth range, rating, country, dive type, tag, or marine life, and to choose how the list is sorted. A badge shows how many filters are active.
 - **Open the more options menu** — tap the three-dot button to reach the Statistics dashboard, My Trips, the Calendar heatmap, the Marine Life log, export options, and merge.
-- **Check iCloud sync** — when iCloud sync is enabled, a cloud icon appears next to the Settings button showing the current sync state at a glance. Tap it to open the iCloud Sync Status sheet.
+- **Check iCloud sync** — a cloud icon next to the Settings button is always on screen, showing the current sync state at a glance (including a grey slashed cloud when sync is turned off). Tap it to open the iCloud Sync Status sheet.
 - **Open Settings** — tap the gear icon to reach all app preferences.
 - **Open your Diver Profile** — tap the three-dot menu and choose Profile.
 - **Export and merge** — export all dives to XML or UDDF, or merge two dives from the three-dot menu.
 
 When your logbook is empty, the screen displays a **Ready?** heading with the message **Waiting for importing data…** — add a dive manually, sync from a dive computer, or import a file to get started. Pull down on the dive list to refresh and trigger an iCloud sync.
 
-When you have dives logged under more than one diver name, the list automatically groups dives by diver, and each group can be collapsed or expanded.
+When the dives currently shown (after any search or filters) come from more than one diver name, the list automatically groups dives by diver, and each group can be collapsed or expanded. This depends on what's currently displayed, not simply how many divers exist in the app overall — see [The Main Screen](The-Main-Screen) for details.

@@ -1,8 +1,8 @@
 # Settings Overview
 
-The **Settings** screen ("Customize your experience") is where BlueDive's app-wide preferences live, separate from per-dive or per-gear data. Open it from the app to change how information is displayed, manage reminders, back up your data, and control iCloud sync. Close the screen at any time using the **Close** button.
+The **Settings** screen is where BlueDive's app-wide preferences live, separate from per-dive or per-gear data. Open it from the app to change how information is displayed, manage reminders, back up your data, and control iCloud sync. Close the screen at any time using the **Close** button.
 
-Settings is organised into dedicated pages — **Appearance**, **Units of Measure**, **Bluetooth Import**, **Notifications**, **Dive Sequence**, **iCloud**, and **Data Management** — each with a card-based layout. Tap a page to open it, and use the back button to return.
+Settings is organised into dedicated pages — **Appearance**, **Units of Measure**, **Bluetooth Import**, **Notifications**, **Dive Sequence**, **Dive Profile**, **iCloud**, and **Data Management** — each with a card-based layout. Tap a page to open it, and use the back button to return.
 
 ## Sections
 
@@ -15,10 +15,10 @@ Switching either setting to or from **System** closes the Settings screen so the
 
 ### Units of Measure
 Choose the units used to display your dive data throughout the app. Changing a unit only affects how values are shown; your underlying data is never altered.
-- **Depth** — meters or feet
+- **Depth** — metres or feet
 - **Tank pressure** — bar, psi, or Pa
 - **Temperature** — Celsius, Fahrenheit, or Kelvin
-- **Tank volume** — liters or cubic feet
+- **Tank volume** — litres or cubic feet
 - **Weight** — kilograms or pounds
 
 See [Units & Preferences](Units-and-Preferences) for more.
@@ -33,10 +33,10 @@ See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for mor
 
 ### Notifications
 Turn reminders on or off. When **Notifications** is enabled, additional options appear:
-- **Equipment maintenance** — reminders when gear is due for servicing.
-- **Certification expiration** — reminders when a certification is approaching its renewal date.
+- **Equipment maintenance** — reminders when gear is due for servicing (on by default).
+- **Certification expiration** — reminders when a certification is approaching its renewal date (on by default).
 - **Insurance expiration** — reminders before a dive insurance policy expires (on by default). Tap the reminder to jump straight to renewing the policy.
-- **Milestones reached** — celebratory notifications when you hit a diving achievement.
+- **Milestones reached** — celebratory notifications when you hit a diving achievement (off by default; counts dives for all divers combined, so it isn't recommended when several divers share the app).
 
 Reminders are updated automatically whenever your data changes. If notifications are blocked at the system level, BlueDive shows a message with instructions for re-enabling them in your device's system settings. See [Notifications & Reminders](Notifications-and-Reminders) for more.
 
@@ -45,7 +45,11 @@ Keep each diver's dive numbers and surface intervals accurate.
 - **Recalculate surface intervals** — recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
 - **Renumber dives** — reassign each diver's dive numbers sequentially in date order, starting at 1. Useful after importing logs from several sources where numbers ended up out of sequence. Dives without a diver name are not affected, and you are asked to confirm first.
 - **Auto-update dive numbers** — off by default. When on, dive numbers and surface intervals are recalculated automatically whenever you add, delete, move, or change the date of a dive. Importing dives never triggers it, so run the two actions above after an import; when the toggle is off, use them whenever you're ready.
-- **Show database in Finder** — on Mac, opens the folder containing your database files. (Not shown on iPhone or iPad.)
+- **Show database in Finder** — opens the folder containing your database files on a native Mac build. This is not present in the current "Designed for iPad" Mac experience or on iPhone/iPad.
+
+### Dive Profile
+Control how the dive profile chart displays decompression stops.
+- **Hide early-cleared decompression stops** — off by default. Sometimes a dive computer predicts a mandatory decompression stop but clears the obligation before you actually reach that depth. When this is turned on, the orange diamond marker for such a stop is hidden — on the dive profile chart, its tooltip and legend, and in the PDF logbook export. The shaded decompression-ceiling band and the **Deco** chart overlay itself are unaffected; only the mandatory-stop diamonds are filtered. This requires a dive with per-sample decompression data (Bluetooth sync, Garmin FIT, Subsurface XML, or BlueDive XML imports); MacDive and UDDF imports never carry this data.
 
 ### iCloud
 Manage syncing your dive data across your devices.
@@ -59,7 +63,7 @@ Changes to the iCloud sync setting take effect after you restart the app. If syn
 Back up, reset, or erase your app data.
 - **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet appears so you can choose where to store the file. See [Backing Up Your Data](Data-Backup-iCloud-Sync).
 - **Reset preferences** — return all preferences to their default values. Your dives, gear, and other data are not affected. You are asked to confirm first.
-- **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, the app finishes erasing and then closes automatically after a 30-second countdown, giving iCloud time to remove the data as well.
+- **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, watch the cloud icon on the main screen and wait for iCloud to finish uploading the deletion before closing the app yourself.
 
 See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 
@@ -67,7 +71,7 @@ See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 - **About BlueDive** — version, contributors, and acknowledgements.
 - **Disclaimer** — review the safety disclaimer shown on first launch.
 - **Welcome Tour** — replay the feature walkthrough shown on first launch (see [First Time Opening the App](First-Time-Opening-the-App)).
-- **Launch Animation** — replay the animation shown the first time you opened BlueDive.
+- **Intro Animation** — replay the animation shown the first time you opened BlueDive.
 
 ## Related pages
 - [First Time Opening the App](First-Time-Opening-the-App)

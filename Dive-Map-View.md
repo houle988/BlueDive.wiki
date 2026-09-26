@@ -15,19 +15,16 @@ Switch between the two using the **Entry / Exit** selector at the top of the scr
 
 ## Pins and clusters
 
-- A single dive appears as a flag pin labelled with its site name. The pin carries the **diver's initials** (up to two letters) in a cyan badge when the dive has a named diver, so you can see who logged the site at a glance; dives with no diver name show an orange pin with a flag icon instead.
-- When two or more pins would overlap on screen, they are combined into a numbered cluster pin (for example, a pin showing "5"). When every dive in a cluster belongs to the same named diver, the cluster shows that diver's initials in cyan instead of the count.
+- A single dive appears as a pin labelled with its site name. The pin carries the **diver's initials** (up to two letters) in a cyan badge when the dive has a named diver, so you can see who logged the site at a glance; dives with no diver name show an orange pin with a flag icon instead.
+- When two or more pins would overlap on screen, they are combined into a numbered cluster pin showing the count of dives at that spot — cyan when every dive in the cluster belongs to the same named diver, orange when the cluster mixes divers (or none are named).
 
-Clusters are based on how close pins sit together at your current zoom level, not on whether a site has been dived more than once. Because of this, zooming out can merge nearby dives into one cluster, and zooming in can split a cluster back into separate pins. Two dives logged at exactly the same site will stay grouped until you zoom in far enough to separate them, and dives at different sites that happen to look close together when zoomed far out can share a cluster.
+Clusters are based on how close pins sit together at your current zoom level, not on whether a site has been dived more than once. Because of this, zooming out can merge nearby dives into one cluster, and zooming in can split a cluster back into separate pins. Two dives logged at genuinely identical coordinates never separate into individual pins no matter how far you zoom — tapping that cluster always opens the list card instead. Dives at merely nearby (not identical) coordinates do separate once you zoom in far enough, and dives at different sites that happen to look close together when zoomed far out can share a cluster.
 
 ## Working with clusters
 
-Tapping a cluster does one of two things depending on how far in you are zoomed:
+Tapping a cluster normally zooms the map in to frame its dives, so tapping repeatedly drills down until the pins separate. A list card appears instead of zooming when the dives are all at (or extremely close to) the exact same spot, or when the map is already zoomed in as far as it can go — and it also opens automatically if a zoom attempt turns out not to actually separate the pins.
 
-- If the dives in the cluster are still spread out on screen, the map zooms in to frame them. Tap again once they separate to keep drilling down.
-- If the dives are already very close together, or you are already zoomed in tightly, a list card appears instead.
-
-The cluster list card shows a header with the number of dives at the location (and the site name when every dive in the cluster shares the same one), followed by each dive with its **date**, **max depth**, and **duration**. Tap any dive in the list to open its summary card.
+The cluster list card shows a header with the number of dives at the location (and the site name when every dive in the cluster shares the same one) and its own **X** close button, followed by each dive with a leading badge — cyan initials for a named diver, an orange flag otherwise, matching the map pins — plus its **date**, **max depth**, and **duration**. Tap any dive in the list to open its summary card, or close the list with its **X** button or by tapping an empty area of the map.
 
 ## The dive summary card
 
@@ -40,7 +37,7 @@ Tapping a single pin, or a dive within a cluster list, brings up a summary card 
 - **Max Depth**, **Duration**, and **Date**.
 - A **View Details** button that opens the dive's full [detail view](Dive-Detail-Overview-Tab).
 
-Close the card with the X button in its top corner.
+Close the card with the X button in its top corner, or tap an empty area of the map.
 
 ## Filtering the map
 
@@ -52,9 +49,9 @@ A **diver filter** is also available so you can focus on a single diver's dives 
 
 The map's built-in controls let you jump to your current location, read the compass, and check the scale. The ellipsis menu in the toolbar adds:
 
-- **Standard Map**, **Hybrid View**, and **Satellite View** map styles.
 - **Global View**, which frames all your plotted dives at once.
-- **Reset**, which returns the map to a centred world view.
+- **Reset**, which returns the map to a large default region (not literally the whole globe) centred slightly north of the equator.
+- **Standard**, **Hybrid**, and **Satellite** map styles.
 
 ## Related pages
 

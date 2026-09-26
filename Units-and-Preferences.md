@@ -14,9 +14,9 @@ You can set your preferred **display** unit independently for each measurement t
 
 Temperature includes Kelvin as a full option alongside Celsius and Fahrenheit, which is useful for scientific divers who prefer that scale. Pressure offers three choices as well: bar, psi, and pascals.
 
-A summary line at the bottom of the section shows your current combination at a glance, for example: "Depth in m · Pressure in bar · Temperature in °C · Volume in L · Weight in kg."
+The Units of Measure row on the main Settings screen shows your current depth, pressure, and temperature units at a glance (for example, "m · bar · °C").
 
-Your selections apply everywhere data is shown — dive lists, dive details, charts, and widgets update to match.
+Your selections apply everywhere data is shown in the app — dive lists, dive details, and charts all update to match. The [home screen widgets](Home-Screen-Widget) only follow your depth unit preference; pressure, temperature, volume, and weight don't reach the widgets.
 
 ### How units interact with imported and synced dives
 
@@ -43,6 +43,8 @@ Choose the language BlueDive displays in:
 - **System** — follows your device's language
 - **English**
 - **Français**
+- **Deutsch**
+- **Nederlands**
 
 As with Theme, switching to or from **System** closes the Settings window so the change can take effect.
 
@@ -58,7 +60,7 @@ If you want to start over, the **Data Management** section includes a **Reset pr
 - Theme: System
 - Language: System
 
-Resetting preferences only affects these display and appearance choices; it does not delete or change any of your dives.
+Resetting preferences also resets several other app-wide settings beyond this page — see [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for the full list. It never deletes or changes any of your dives.
 
 ## Related pages
 

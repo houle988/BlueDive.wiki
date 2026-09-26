@@ -23,7 +23,7 @@ When importing from a file (BlueDive XML, MacDive XML, UDDF, Subsurface XML, or 
 | D | **Same dive ID & profile** | Medium | Computer-assigned dive identifier + compatible serial, timestamps within 24 h (or 2 h when serials are not both confirmed equal), depth and duration within tolerance |
 | E | **Same date, depth and duration** | Low | Timestamp within ±3 min, maximum depth (±1 m), and duration (±2 min) — heuristic fallback; dives where both sides have a site name, serial number, or diver name and those values differ are excluded even when date and profile match |
 
-A dive only reaches a given path if all higher-confidence paths missed. For example, a BlueDive XML file produced by a current export always carries a UUID in `<id>`, so it matches via Path A and never needs to fall through to the heuristic.
+A dive only reaches a given path if all higher-confidence paths missed. For example, a BlueDive XML file produced by a current export always carries a UUID in `<id>`, so its identity is always resolved conclusively via Path A's ID lookup — either it matches an existing dive with that same ID (a duplicate), or it doesn't (correctly treated as new) — and it never needs to fall through to the lower-confidence heuristic paths either way.
 
 ### Match confidence
 
@@ -65,7 +65,7 @@ The review offers three choices:
 - **Import All Anyway** — imports every dive in the file, including the ones flagged as duplicates. This creates a second copy of each matched dive, so use it only when you intentionally want the duplicates added.
 - **Cancel** — closes the review without importing anything.
 
-Because "Import All Anyway" creates additional copies rather than combining dives, importing the same file more than once can leave you with repeated entries. To combine information from a duplicate into an existing dive instead, import only the new dives and then combine the entries yourself. See [Merging Dives](Merging-Dives).
+Because "Import All Anyway" creates additional copies rather than combining dives, importing the same file more than once can leave you with repeated entries. **Don't use [Merge Dives](Merging-Dives) to clean up a duplicate pair** — it's built for combining two genuinely *different* dives (for example, a manual placeholder entry and a later Bluetooth-synced copy of the same real-world dive), and appends one dive's full profile after the other's with a time offset. Run on two copies of the *same* already-imported dive, it would splice a second copy of the same profile onto the first as if they were sequential dives, corrupting the data. If a duplicate carries a detail — a note, a photo, a tag — you want to keep, copy it over by hand and delete the extra copy; there's no automated way to combine an imported duplicate into an existing dive.
 
 ## Technical reference — import type path map
 
@@ -117,7 +117,7 @@ This table shows which paths are reachable for each import type, in the order th
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
 │ UDDF                             │ nil       │ nil            │ ✓/✗    │ nil  │ E    │ Same date, depth and duration│ Low    │
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
-│ Garmin FIT · with serial         │ nil       │ "serial-ts" †  │ ✓      │ nil  │ C    │ Same dive ID & serial        │ High ‡ │
+│ Garmin FIT · with serial         │ nil       │ "serial-ts" †  │ ✓      │ nil  │ C    │ Same dive ID & serial        │ Med    │
 │                                  │ nil       │ "serial-ts" †  │ ✓      │ nil  │ D §  │ Same dive ID & profile       │ Med    │
 │   └ fallback                     │ nil       │ "serial-ts" †  │ ✓      │ nil  │ E    │ Same date, depth and duration│ Low    │
 ├──────────────────────────────────┼───────────┼────────────────┼────────┼──────┼──────┼──────────────────────────────┼────────┤
@@ -128,9 +128,6 @@ This table shows which paths are reachable for each import type, in the order th
    cannot be normalised.
 †  FIT identifier is a non-UUID numeric string ("serial-FITtimestamp" or bare "FITtimestamp"),
    not a logbook integer — routes to the identifier dict (C/D/E), not Path A or A-L.
-‡  FIT Path C is High: the identifier encodes serial + exact FIT epoch making collisions
-   near-impossible, and the engine re-verifies serial equality independently. Path B
-   (fingerprint) is not available for FIT; C is the strongest signal FIT can produce.
 §  Path D fires only when the stored dive's timestamp was manually edited >3 min after
    first import (identifier + serial still match; Δt then exceeds C's 3-min window,
    falling through to the profile check).

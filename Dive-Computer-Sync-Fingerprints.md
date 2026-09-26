@@ -8,7 +8,7 @@ This is an advanced tool intended for troubleshooting. Everyday syncing does not
 
 ## What a fingerprint is
 
-Each time you sync a dive computer, BlueDive stores a "fingerprint" — a bookmark of the newest dive already downloaded — so future syncs only fetch dives that are new. A fingerprint is saved automatically after the first successful sync with a device, and refreshed after every sync afterward. There is nothing to configure to start using them.
+Each time you sync a dive computer and it actually has at least one new dive to send, BlueDive stores a "fingerprint" — a bookmark of the newest dive already downloaded — so future syncs only fetch dives that are new. A fingerprint is saved automatically after the first successful sync with a device, and refreshed after every later sync that downloads something new; a sync that finds nothing new doesn't touch it. There is nothing to configure to start using them.
 
 Fingerprints are kept per device and are tied to the computer's serial number, so each dive computer you've synced has its own independent bookmark. They persist across app reinstalls and iCloud restores.
 
@@ -28,7 +28,7 @@ Once you have synced at least one device, each registered computer appears as a 
 
 Tap a device row to expand it. The expanded view adds:
 
-- **Updated** — the date and time the fingerprint was last saved, which corresponds to your most recent successful sync with that computer.
+- **Updated** — the date and time the fingerprint was last saved, which corresponds to your most recent sync with that computer that actually found a new dive to download. A sync that connects successfully but finds nothing new doesn't update this.
 - **Model ID** — a technical identifier for the exact model, shown only when BlueDive has one on record.
 - **Fingerprint** — the raw fingerprint itself, shown as a string of hexadecimal characters. A dash appears here if no fingerprint has been stored yet. You can scroll this value sideways if it is long.
 
@@ -47,7 +47,7 @@ To change a fingerprint:
 
 If the value can't be read as valid hexadecimal, BlueDive shows an **Invalid hex** warning and nothing is changed. Correct the value and try again.
 
-Setting the fingerprint to a value that no longer matches any dive on the computer, or clearing it, will cause the next sync to re-download more dives than usual. Only change this if you understand the effect on your next sync.
+Setting the fingerprint to a value that no longer matches any dive on the computer will cause the next sync to re-download more dives than usual. Only change this if you understand the effect on your next sync. The field can't be left empty — an empty or invalid value is rejected with an **Invalid hex** warning instead of clearing the fingerprint.
 
 ### Finding a fingerprint from a specific dive
 
@@ -62,7 +62,7 @@ The next sync with that computer will download only dives recorded after the one
 
 ## Making a device sync everything again
 
-The Sync Fingerprints screen is view-and-edit only; it does not remove devices. To make a dive computer re-download all of its dives from scratch, remove it from your known devices from the **Sync** screen instead:
+The Sync Fingerprints screen is view-and-edit only; it does not remove devices. To make a dive computer re-download all of its dives from scratch, you have two options: use **Download All Dives** on the known-device row when starting a sync (it re-downloads everything and merges matched dives without creating duplicates — see [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync)), or remove it from your known devices from the **Sync** screen:
 
 1. Open the **Sync** screen (the Bluetooth import scanner).
 2. In the **Known Dive Computers** list, swipe left on the device you want to reset, or press and hold it, and choose **Delete**.
@@ -72,7 +72,7 @@ Removing a device deletes its stored fingerprint, so the next time you sync that
 
 ## Filter unused (phantom) tanks
 
-In the same **Bluetooth Import** settings section, a **Filter unused tanks** toggle addresses a known quirk with several dive computer brands: **Aqualung, Apeks, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Deepblu, Oceans, and McLean** report *all* configured gas slots on the computer, even if only one was actually used on a given dive.
+In the same **Bluetooth Import** settings section, a **Filter unused tanks** toggle addresses a known quirk with several dive computer brands: **Aqualung, Apeks, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Crest, Genesis, Scorpena, Deepblu, Oceans, and McLean** report *all* configured gas slots on the computer, even if only one was actually used on a given dive.
 
 - **Disabled** (the default): every gas slot the computer reports is imported as-is.
 - **Enabled**: phantom/unused tanks are filtered out, so only gas mixes actually used during the dive are imported.

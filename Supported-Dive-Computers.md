@@ -3,24 +3,23 @@
 BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands.
 
 ## Brands with specific model icons/recognition
-BlueDive has explicit model-level recognition for the following computers, showing a dedicated icon and model name for each:
+BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (a small handful of recognized models currently have no icon asset and fall back to a generic look):
 
-- **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
+- **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
 - **Suunto**: D5, EON Core, EON Steel, EON Steel Black
 - **Scubapro**: G2, G2 Console, G2 HUD, G2 TEK, G3, Aladin A1, Aladin A2, Aladin H Matrix, Aladin Sport Matrix, Luna 2.0, Luna 2.0 AI
-- **Mares**: Genius, Icon HD, Puck 4, Puck Air 2, Puck Lite, Puck Pro, Puck Pro EZ, Puck Pro Ultra, Quad, Quad 2, Quad Air, Quad Ci, Sirius, Sirius L, Smart, Smart Air, Smart Apnea
+- **Mares**: Genius, Icon HD, Puck 4, Puck Air 2, Puck Lite, Puck Pro, Puck Pro +, Puck Pro EZ, Puck Pro Ultra, Quad, Quad 2, Quad Air, Quad Ci, Sirius, Sirius L, Smart, Smart Air, Smart Apnea
 - **Aqualung**: i200C (incl. 2nd generation), i300C, i330R, i330R Console, i470TC, i550C, i750TC, i770R
 - **Oceanic**: Atom 3.1, Geo 4.0, Geo Air, Pro Plus 4, Pro Plus X, Veo 4.0
 - **Heinrichs Weikamp (HW)**: OSTC 2, OSTC 2 TR, OSTC 3, OSTC 4, OSTC 5, OSTC Nano, OSTC Plus, OSTC Sport, OSTC cR
 - **Cressi**: Cartesio, Donatello, Goa, Leonardo 2.0, Michelangelo, Neon, Nepto
 - **Divesoft**: Freedom, Liberty
 - **Halcyon**: Symbios HUD, Symbios Handset
-- **Ratio**: iDive 2 Deep/Easy/Free (incl. GPS), iDive Color Deep/Easy/Free, iX3M 2, iX3M 2021 GPS Easy
-- **DiveSystem**: iDive Deep, iDive Easy, iDive Free
+- **Ratio**: iX3M 2021 GPS Fancy/Easy/Pro/Deep/Tech+/Reb, iDive 2 Free/Fancy/Easy/Pro/Deep/Tech/Reb, iX3M 2 GPS Gauge/Easy/Pro/Deep/Tech/Reb, iX3M 2 Gauge/Easy/Pro/Deep/Tech+, ATOM
 - **Sherwood**: Beacon, Sage, Wisdom 3, Wisdom 4
 - **Apeks**: DSX
 - **DeepSix / Deep Six**: Excursion
-- **Deepblu**: Cosmiq
+- **Deepblu**: Cosmiq+
 - **McLean**: Extreme
 - **Seac**: Tablet
 - **Oceans**: S1
@@ -40,20 +39,20 @@ The icon is purely cosmetic. Even when BlueDive shows a brand or generic icon, s
 ## A known quirk: phantom tanks
 Several families of dive computers report every configured gas slot as a separate "tank", even when only one gas was actually breathed on a given dive. This can create extra tanks with no pressure data in your dive log. The computers affected by this behaviour are:
 
-- Aqualung i200C, i300C, i550C, and i770R
-- Aqualung i330R and Apeks DSX
-- All Oceanic models (Geo, Veo, Pro Plus 4, Atom 3.1, Geo Air)
-- Sherwood Sage and Wisdom
+- Aqualung i200C, i300C, i470TC, i550C, i750TC, and i770R
+- Aqualung i330R, i330R Console, and Apeks DSX
+- All Oceanic models (Geo, Veo, Pro Plus 4, Pro Plus X, Atom 3.1, Geo Air)
+- Sherwood Sage, Beacon, Wisdom 3, and Wisdom 4
 - All Heinrichs Weikamp OSTC models
 - All Cressi models
-- DeepSix Excursion
-- Deepblu Cosmiq
+- DeepSix Excursion, Crest CR-4, Genesis Centauri, and Scorpena Alpha
+- Deepblu Cosmiq+
 - Oceans S1
 - McLean Extreme
 
 Shearwater, Suunto, Scubapro/Uwatec, Mares, Divesoft, DiveSystem/Ratio, Seac, and Halcyon computers are not affected — their dives already report only the tanks that were actually used.
 
-BlueDive can filter these phantom tanks out, but the filter is turned off by default, so all configured gas slots are imported unless you opt in. To turn it on, enable the "Filter unused tanks" option, which appears during sync only when you're connected to (or previously paired with) an affected computer. Leaving it off is useful if you carried a configured-but-unused tank, such as a pony bottle or bailout cylinder, and want every gas slot imported. See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more on controlling this setting.
+BlueDive can filter these phantom tanks out, but the filter is turned off by default, so all configured gas slots are imported unless you opt in. To turn it on, enable **Settings → Bluetooth Import → Filter unused tanks** — it applies to every sync going forward, taking effect only when you're actually syncing an affected computer. Leaving it off is useful if you carried a configured-but-unused tank, such as a pony bottle or bailout cylinder, and want every gas slot imported. See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more on controlling this setting.
 
 ## Missing your dive computer?
 BlueDive is source-available and welcomes contributions to add or improve dive computer support — see [CONTRIBUTING.md](https://github.com/houle988/BlueDive/blob/main/CONTRIBUTING.md) in the main repo.

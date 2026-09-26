@@ -1,7 +1,7 @@
 # Backing Up Your Data & iCloud Sync
 
 ## Backup database
-Under **Settings → Data**, the **Backup database** button creates a single compressed archive containing a complete snapshot of your BlueDive database.
+Under **Settings → Data Management**, the **Backup database** button creates a single compressed archive containing a complete snapshot of your BlueDive database.
 
 This is a full copy of everything the app stores, not a selective export of a few record types. A backup includes:
 
@@ -16,12 +16,12 @@ This is a full copy of everything the app stores, not a selective export of a fe
 Because it captures the entire database, a backup is the best way to preserve your whole logbook or move all of your data to another device at once.
 
 ### How to create a backup
-1. Open **Settings** and go to the **Data** section.
+1. Open **Settings** and go to the **Data Management** section.
 2. Tap **Backup database**.
 3. BlueDive prepares a compressed archive named **BlueDive-Backup-YYYY-MM-DD.zip**, using the date the backup was made.
 4. A save sheet appears so you can store the file in Files, iCloud Drive, or another location.
 
-Keep your backup somewhere safe, such as an external drive or a cloud folder. To restore later, you will need access to the archive file you saved.
+Keep your backup somewhere safe, such as an external drive or a cloud folder. There is currently no in-app restore feature for this archive — it's intended as an offline safety copy of your data, not a one-tap restore point.
 
 ### If a backup fails
 If BlueDive cannot complete the backup, a **Backup Failed** message explains what went wrong. Common reasons include being unable to read the database location, not finding any database files, being unable to copy the files, or being unable to build the archive. If this happens, make sure you have enough free storage space and try again.
@@ -38,14 +38,14 @@ BlueDive can keep your dive data in sync across all of your Apple devices signed
 
 The **Export Sync Log** feature produces a plain-text file that captures a snapshot of recent iCloud sync activity. It is available from two places:
 
-- **Settings → iCloud → Export Sync Log**
-- The **Export Sync Log** button in the [iCloud Sync Status](iCloud-Sync-Status) sheet, which is opened by tapping the cloud icon in the toolbar (available on all platforms when iCloud sync is enabled)
+- **Settings → iCloud → Export Sync Log** (only shown when iCloud sync is enabled)
+- The **Export Sync Log** button in the [iCloud Sync Status](iCloud-Sync-Status) sheet, opened by tapping the cloud icon in the toolbar. This icon is always visible on every platform, regardless of whether sync is enabled — see [iCloud Sync Status](iCloud-Sync-Status).
 
 The log covers the **past 15 minutes** of sync events recorded since the app was last launched and includes:
 
 - App version and build number
-- Device model and operating system version (iOS/iPadOS)
-- Network connection type at the time of export (Wi-Fi, Cellular, Wi-Fi + Cellular, or None)
+- Device type (iPhone or iPad, not the specific model) and iOS version
+- Network connection type at the time of export (Wi-Fi, Cellular, Wi-Fi + Cellular, None, Other, or Unknown if detection times out)
 - System RAM usage: active + wired + compressed memory in use, free memory, and total physical memory
 - System-wide CPU usage percentage and core count (two 100 ms-apart samples)
 - CloudKit container identifier

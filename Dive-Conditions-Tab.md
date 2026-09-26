@@ -28,7 +28,7 @@ Visibility accepts either a number or a short description. When you enter a plai
 
 ## Entering conditions
 
-These fields can be entered manually, or populated automatically for dive computers that record temperature data during a [Bluetooth sync](Importing-Dives-Bluetooth-Sync). The weather, surface, current, and visibility details are typically added by hand after the dive.
+These fields can be entered manually, or populated automatically from recorded temperature data — whether that comes from a [Bluetooth sync](Importing-Dives-Bluetooth-Sync) or from a file import (such as a MacDive XML export) that carries temperature readings. The weather, surface, current, and visibility details are typically added by hand after the dive.
 
 ## Related pages
 

@@ -1,33 +1,31 @@
 # Filtering Dives
 
-The Filters & Sort sheet (available on the Dives and Map tabs) lets you narrow down the dives shown and choose how they're ordered, which is especially handy once your logbook grows.
+The filter sheet is available on the Dives tab (titled **Filters & Sort**, since sorting only applies to the Dives tab) and on the Map tab and Statistics dashboard (titled simply **Filters**, with no sort options).
 
 ## How to open it
 
-Tap or click the filter icon in the toolbar. When one or more filters are active, the icon turns orange and shows a small badge with the number of active filters, so you can tell at a glance that the list isn't showing everything. When no filters are active, the icon is cyan.
-
-The sheet is titled **Filters & Sort** on screens that support sorting, and simply **Filters** elsewhere.
+Tap or click the filter icon in the toolbar. The icon turns orange and shows a small badge with the number of active filters whenever one or more filters are active, so you can tell at a glance that the list isn't showing everything. On the Dives tab, the icon also turns orange when the sort order isn't the default (Date, newest first) — though sort alone never adds to the badge's count. Otherwise the icon is cyan.
 
 ## Sorting
 
-At the top of the sheet you can choose how dives are ordered. Pick one of:
+At the top of the sheet, the Sort card lists four fields: **Date**, **Depth**, **Duration**, and **Dive #**. Every field can be sorted in either direction:
 
-- **Date ↓** — newest dives first (the default)
-- **Date ↑** — oldest dives first
-- **Depth ↓** — deepest dives first
-- **Duration ↓** — longest dives first
-- **Dive # ↓** — highest dive number first
-- **Dive # ↑** — lowest dive number first
+- Tap an unselected field to select it — it always starts descending (newest, deepest, longest, or highest dive number first).
+- Tap the already-selected field again to reverse its direction.
 
-The currently selected option is highlighted with a checkmark.
+The selected field is highlighted with a checkmark and shows a direction arrow next to its name — the arrow briefly pulses whenever a field becomes selected (including when the sheet first opens), unless Reduce Motion is turned on, as a hint that tapping again reverses it. VoiceOver announces the current direction ("Ascending"/"Descending") along with a hint describing what tapping the row will do.
+
+The default is **Date**, descending (newest dives first). Dives with no recorded depth or duration sort to the end of the list when sorting that field ascending, rather than appearing first. Dives with no dive number sort to the end in either direction.
+
+Your chosen sort field and direction are remembered and restored the next time you open the app — they no longer reset to the default on every launch. To return to the default sort, use **Settings → Data Management → Reset preferences** (see [Settings Overview](Settings-Overview)).
 
 ## Filters
 
-The sheet builds its filter sections from your own logbook, so you only ever see options that actually appear in your data. Empty categories are hidden automatically.
+Most sections build their chip options from your own logbook, so you only ever see values that actually appear in your data, and a category with no data of that kind is hidden automatically. This applies to Country, Dive type, Gas type, and Tags. **Year**, **Depth range**, and **Minimum rating** are always shown regardless of your data, since they're plain numeric/star inputs rather than data-driven chip lists.
 
 ### Include / Exclude filters
 
-Year, Country, Dive type, and Gas type each let you pick a single value from a row of chips. Tap **All** to clear the filter. Once you've selected a value, a small **Include / Exclude** switch appears:
+Year, Country, Dive type, and Gas type each let you pick a single value from a row of chips. Tap **All** to clear the filter. Once you've selected a specific value, a small **Include / Exclude** switch appears — except Year, which has no **None** chip and always shows the switch once a year is picked. For Country, Dive type, and Gas type, selecting **None** hides the switch again (there's nothing to include/exclude when nothing is selected), and it resets back to **Include**:
 
 - **Include** — show only dives that match the selected value.
 - **Exclude** — hide dives that match the selected value (the selected chip turns orange to signal exclusion).
@@ -37,7 +35,7 @@ The individual categories:
 - **Year** — filter by the calendar year a dive took place.
 - **Country** — filter by the country of the dive site. A **None** chip is available to find dives with no country set.
 - **Dive type** — filter by the dive types you've assigned to your dives, such as Reef, Wreck, Cave, or Night. The list is drawn from the types you've actually used. A **None** chip finds dives with no type set. A dive can carry several types, and it matches whenever the selected type is among them.
-- **Gas type** — filter by the breathing gas used on the dive. A **None** chip finds dives with no gas type recorded.
+- **Gas type** — filter by the breathing gas used on the dive. A **None** chip is offered, but every dive always resolves to a gas type (falling back to "Air" when nothing is recorded), so in the current app there's no dive left for this chip to actually match.
 
 ### Tags
 
@@ -52,11 +50,11 @@ When you've added more than one species, an **OR / AND** switch appears:
 - **OR** — show dives where any of the selected species was sighted.
 - **AND** — show dives where all of the selected species were sighted.
 
-The Marine life switch works differently from the Include/Exclude filters and does not add to the active filter count.
+The Marine life switch works differently from the Include/Exclude filters and does not add to the active filter count — except on the Statistics dashboard, where turning it to AND does add 1 to that screen's own toolbar badge (though its own Reset button label still doesn't count it).
 
 ### Depth range
 
-Enter a minimum and/or maximum depth to show only dives within that band. Leave both fields empty for "all depths," or fill in just one for an open-ended range (for example, a minimum only means "at least this deep"). If you set the minimum higher than the maximum, BlueDive shows a brief warning and swaps the two values automatically when you confirm. The depth range does not have an Include/Exclude switch.
+Enter a minimum and/or maximum depth to show only dives within that band. Leave both fields empty for "all depths," or fill in just one for an open-ended range (for example, a minimum only means "at least this deep"). If you set the minimum higher than the maximum, an orange warning stays visible for as long as the range is inverted — but the filter already treats the two values as a low-to-high band regardless of which field is larger, so your results are correct either way. Pressing Return in either field (with a hardware keyboard, or on Mac) also swaps the two numbers displayed in the fields to match; the on-screen numeric keypad on iPhone/iPad has no Return key, so this tidy-up doesn't happen there, but the filter itself doesn't need it to work correctly. The depth range does not have an Include/Exclude switch.
 
 ### Minimum rating
 
@@ -64,11 +62,17 @@ Filter to dives at or above a chosen star rating. Choose **All** for any rating,
 
 ## Resetting
 
-When any filter is active or the sort order has been changed from the default, a reset button appears at the top of the sheet. Its label reflects what will be cleared, for example "Reset 3 filter(s) & sort," "Reset 2 filter(s)," or "Reset sort." Tapping it clears every filter and returns sorting to Date ↓. The Marine life OR/AND mode is cleared alongside the filters, though on its own it doesn't count toward the number shown on the button.
+When any filter is active, a reset button appears at the top of the sheet, labelled with the number of filters that will be cleared (for example "Reset 1 filter" or "Reset 3 filters"). Tapping it clears every filter. The Marine life OR/AND mode is cleared alongside the filters, though on its own it doesn't count toward the number shown on the button.
+
+Resetting filters no longer changes your sort order — sort is a persistent, set-it-once preference rather than something tied to a single filtering session. To return sorting to the default (Date, newest first), use **Settings → Data Management → Reset preferences**.
 
 ## Diver filter
 
-Separate from the Filters & Sort sheet, a **Diver filter button** appears on several screens (Dives, Equipment, Certifications) once your logbook contains at least one named diver alongside dives with no diver assigned, or two or more named divers. Tap it to switch between viewing **All Divers** or a single specific diver. When a named diver is selected, the button shows their initials in a colour badge so you can see at a glance whose log you're viewing. The choice is remembered across the app.
+Separate from the Filters & Sort sheet, a **Diver filter button** appears on every screen that supports it (Dives, Map, Statistics, Trips, Marine Life, Calendar, Documents, Equipment, and Diver Profile) — regardless of how many divers you have logged. Tap it to switch between viewing **All Divers** or a single specific diver. The list of divers offered is the same everywhere: anyone with a logged dive, a piece of gear, a certification, or an insurance policy on file. When a named diver is selected, the button shows their initials in a colour badge so you can see at a glance whose log you're viewing. The choice is remembered across the app.
+
+If the selected diver has no matching records, most screens name them directly in the empty state — Dives, Statistics, Calendar, Marine Life, Trips, Documents, and Equipment each show their own version (for example "No Dives for Anna," "No Trips for Anna," "No Equipment for Anna"). The two exceptions: the **Map** tab has no special empty state at all — it just shows a map with no pins — and **Diver Profile** shows the diver's name in its header with all-zero stats, but falls back to the generic (non-personalized) "No Certifications for Diver" / "No Insurance for Diver" for those two sections specifically.
+
+On the Dives tab, when the diver filter is the only reason the list is empty (no search text and no other filters active), the empty state also offers a one-tap **Show All Divers** button. If search text or other filters are also active, the Dives tab instead shows its normal "No dives found" message; a **Clear filters and diver** button appears there too, but only once a filter (not just search text) is also active. Elsewhere, clear the diver filter by reopening the diver filter button and choosing **All Divers**.
 
 ## Related pages
 

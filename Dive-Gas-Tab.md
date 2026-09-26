@@ -17,7 +17,7 @@ All of the cards below update to reflect the tank currently selected here.
 
 ### Changing a tank's slot number
 
-If a tank was assigned to the wrong position after import, you can reassign it. Tap a tank to open its edit sheet, then use the **Tank Number** picker at the top to move it to a different slot. The **Update Samples** toggle (on by default) automatically remaps tank pressures and the active-gas assignments in the dive profile to match the new order — leave it on unless you want to move the tank label without touching the profile data.
+If a tank was assigned to the wrong position after import, you can reassign it — this only applies once the dive has more than one tank, since there's nothing to reorder with just one. Select the tank in the tank picker, then tap the pencil (edit) button to open its edit sheet, where a **Tank Slot** section appears with a **Tank Number** picker to move it to a different slot. The **Update Samples** toggle (on by default) automatically remaps tank pressures and the active-gas assignments in the dive profile to match the new order — leave it on unless you want to move the tank label without touching the profile data.
 
 ## Tank and Gas Blend
 
@@ -40,16 +40,18 @@ Fields that have no data appear as a dash ("—"). When no tank details exist, t
 This card shows how much gas was used from the selected cylinder and the resulting consumption rates.
 
 - **Start Pressure** and **End Pressure** — the cylinder's pressure at the beginning and end of its use, in your preferred pressure unit.
-- **Usage Start** and **Usage End** — the point in the dive when this cylinder began and stopped being used, shown as minutes and seconds. These rows appear only when the dive computer recorded usage times for the tank, which is common on multi-gas dives.
+- **Usage Start** and **Usage End** — the point in the dive when this cylinder began and stopped being used, shown as minutes and seconds. These rows appear whenever a usage time is set for the tank — typically recorded automatically by the dive computer on multi-gas dives, but you can also enter or adjust them by hand in the edit sheet.
 - **RMV** (Respiratory Minute Volume) — your breathing rate expressed as gas volume per minute at the surface. When the selected cylinder is a double or twin, the label reads **RMV (double tank)**.
 - **SAC** (Surface Air Consumption) — your breathing rate expressed as pressure drop per minute. When the selected cylinder is a double or twin, the label reads **SAC (double tank)**.
 
-RMV and SAC cannot always be calculated. When a value is unavailable it shows a dash, along with a short explanation:
+RMV and SAC cannot always be calculated. On a multi-tank dive, when a value is unavailable it shows a dash along with a short explanation:
 
-- **"Multi-tank RMV/SAC requires dive computer data"** — appears when a dive uses multiple cylinders but has no recorded dive profile to work from.
-- **"Usage time required for per-tank RMV/SAC"** — appears when a dive uses multiple cylinders but at least one is missing the usage times needed to attribute consumption to each tank.
+- **"Multi-tank RMV/SAC requires dive computer data"** — appears when a dive uses more than one valid tank (volume plus start/end pressure recorded) but has fewer than 2 recorded profile samples to work from.
+- **"Usage time required for per-tank RMV/SAC"** — appears when a dive uses more than one valid tank and the currently selected tank is missing a usage start or end time — unless that tank is a sidemount cylinder, in which case this check is skipped.
 
-When consumption is calculated from a dive that was not recorded in metric units (bar and litres), an explanatory footnote appears and the value is marked to indicate that working pressure was used to convert the figures.
+Outside those two multi-tank cases (for example, a single-tank dive that simply lacks enough data), RMV or SAC can still show as a plain dash with no explanatory text.
+
+When RMV is calculated from a dive that was not recorded natively in bar and litres, an explanatory footnote with an asterisk (*) appears — only RMV carries this footnote, SAC and other values don't. The wording depends on your current pressure display preference: with **PSI** selected, it names the stored units and notes that the working pressure was used to convert cubic feet to litres; with **bar** or **Pa** selected, it just notes that RMV is only natively available in bar and litres.
 
 ## Decompression & Algorithm
 
@@ -57,7 +59,7 @@ This card summarizes the decompression model and oxygen exposure for the dive.
 
 - **Algorithm** — the decompression model reported by the dive computer, such as "Bühlmann ZH-L16C" or "VPM-B". Shows a dash when none was recorded.
 - **GF Low** and **GF High** — the gradient factors, shown as percentages. These are read automatically from the algorithm description (for example, "ZHL-16C GF 40/85" yields a GF Low of 40% and a GF High of 85%) and only appear when the description contains gradient factor values.
-- **CNS O₂ Toxicity** — your cumulative central-nervous-system oxygen exposure, shown as a percentage with a progress bar and a status label: **Safe** (under 50%), **Moderate** (50–75%), **High** (75–100%), or **Critical** (over 100%). Shows a dash when not recorded.
+- **CNS O₂ Toxicity** — your cumulative central-nervous-system oxygen exposure, shown as a percentage with a progress bar and a status label: **Safe** (under 50%), **Moderate** (50–75%), **High** (75% up to but not including 100%), or **Critical** (100% or more). Shows a dash when not recorded.
 - **Dive Type** — a decompression indicator derived from the dive data. It reads **"With mandatory deco stops"** when the dive required decompression, or **"No-deco (NDL)"** when the dive stayed within no-decompression limits.
 - **Deco Stops** — a list of decompression stops, shown only when the dive required mandatory stops. Each stop shows:
   - **Depth** — the stop depth in your preferred depth unit.

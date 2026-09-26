@@ -4,7 +4,7 @@ Tapping a dive in your logbook opens its Dive Detail view, organised into tabs. 
 
 ## Moving between dives
 
-When you open a dive from your logbook, you can move to the previous or next dive without going back to the list: swipe left or right from the edge of the screen to slide to the next or previous dive. Swipe navigation stays within the diver currently selected by the diver filter and respects any active filters, so you move only through the dives visible in your list — not through every dive in the logbook.
+When you open a dive from your logbook, you can move to the previous or next dive without going back to the list: swipe left or right from the edge of the screen to slide to the next or previous dive. VoiceOver users can reach the same "Previous dive" and "Next dive" actions from the accessibility actions menu, without needing to perform the swipe gesture. Navigation stays within the diver currently selected by the diver filter and respects any active filters, so you move only through the dives visible in your list — not through every dive in the logbook.
 
 The dive number and site name shown at the top always reflect the dive you are currently viewing.
 
@@ -26,7 +26,7 @@ Points where you switched gas are marked along the depth line (labelled **G1**, 
 
 ### Extra metric overlays
 
-Depth is always shown. Buttons above the chart let you add **one** extra metric at a time as a second line sharing the same plot — **Temperature**, **Pressure**, **NDL**, or **PPO₂** — each drawn as its actual recorded curve, read against its own scale on the right-hand axis. Turning one on turns the others off. The legend beneath the chart names the active metric and its recorded range (lowest to highest). On smaller screens or at larger text sizes, long button labels shorten automatically — **Temperature** becomes **Temp.** and **Pressure** becomes **Press.**
+Depth is always shown, and the legend beneath the chart always includes its ascent-rate colour key (Normal/Fast/Dangerous), regardless of which extra metric is active. Buttons above the chart let you add **one** extra metric at a time as a second line sharing the same plot — **Temperature**, **Pressure**, or **NDL** each drawn as its actual recorded curve and named in the legend with its recorded range (lowest to highest), read against its own scale on the right-hand axis — or **PPO₂**, whose legend entry instead names a fixed 0–2 bar scale rather than a recorded range (see below). Turning one on turns the others off. On smaller screens or at larger text sizes, long button labels shorten automatically — **Temperature** becomes **Temp.** and **Pressure** becomes **Press.**
 
 ### PPO₂ overlay
 
@@ -45,6 +45,10 @@ For CCR dives with per-sensor O₂ data, the chart shows one coloured line per s
 
 A separate **Deco** button — available when the dive recorded decompression data — shades any decompression-obligation periods with a translucent orange band and marks each mandatory stop with an orange diamond. Because it is background shading rather than a line, Deco can be shown alongside whichever metric you have selected.
 
+For dive computers that report a decompression ceiling at every sample, the band continuously grows and shrinks through the ascent to show exactly how your decompression obligation evolves, rather than just marking the next stop. Dive computers that only report discrete stop events instead get the previous full-height band. The chart tooltip shows the current ceiling depth and a "Stop" label for the next mandatory stop while you drag across the chart.
+
+If a stop's obligation cleared before you actually reached that depth, its diamond marker can be hidden with **Hide early-cleared decompression stops** in **Settings → Dive Profile** (see [Settings Overview](Settings-Overview)); this is off by default and works immediately on your existing dives. The continuous ceiling band itself, and its ceiling-depth readout in the tooltip, need per-sample ceiling data that older imports don't have — dives imported before this feature shipped will only show the continuous band after being reimported (from file or via Bluetooth sync); until then they keep showing the previous full-height band. No dive data is lost or altered either way.
+
 Manually entered dives have no recorded profile, so the chart doesn't appear for them.
 
 ## Statistics
@@ -60,12 +64,12 @@ Below the profile is a grid of quick-reference cards covering the key numbers fo
 - **RMV** — respiratory minute volume (your gas consumption rate).
 - **SAC** — surface air consumption rate.
 - **Min Temp** — the lowest water temperature recorded.
-- **Gas Mix** — the gas used, listing each tank when there is more than one (for example, "Air / Nitrox 32%").
+- **Gas Mix** — the gas used, listing each tank when there is more than one (for example, "Air / Nitrox 32%"). Unlike most cards on this page, this one defaults to "Air" rather than a dash when the dive has no tanks recorded at all.
 - **Start Press.** — starting tank pressure, listed per tank when there is more than one.
 - **End Press.** — ending tank pressure, listed per tank when there is more than one.
 - **Weight** — the amount of weight carried.
 
-Depths, pressures, temperatures, and weights all follow the units you set in your preferences. A card shows a dash when the information isn't available.
+Depths, pressures, temperatures, and weights all follow the units you set in your preferences. Most cards show a dash when the information isn't available — the exceptions are **Max** and **Average** depth, which show 0.0 instead of a dash for a dive with no recorded depth.
 
 RMV and SAC need enough data to calculate. For dives with multiple tanks, a short message appears on these cards when a value can't be computed — either because the dive lacks dive-computer profile data, or because usage times for the tanks are missing.
 
@@ -75,7 +79,7 @@ This section lists the people and details associated with the dive:
 
 - **Dive #** — the dive's number in your logbook.
 - **Diver** — the diver's name.
-- **Buddy(ies)** — the buddy or buddies you dived with.
+- **Buddies** — the buddy or buddies you dived with.
 - **Dive Type** — the type or types of dive (reef, wreck, drift, night, and so on).
 - **Dive Center** — the dive centre or operator.
 - **Guide/Instructor** — the guide, divemaster, or instructor.
@@ -107,7 +111,7 @@ When no equipment has been recorded, the section shows a placeholder inviting yo
 
 ## Marine Life Seen
 
-Species logged for this specific dive appear as chips showing the name and how many you saw:
+Species logged for this specific dive appear as chips showing the name and an abundance band (**Single**, **Few**, **Many**, or **Abundant** — see [Marine Life Log](Marine-Life-Log) for the exact ranges), not a raw sighting count:
 
 - Tap the plus button to add a sighting, entering a name and choosing a quantity.
 - Tap a chip to edit that sighting.
