@@ -3,7 +3,7 @@
 BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands. The same computers are supported on iPhone, iPad and Mac — on a Mac, BlueDive uses its built-in Bluetooth (see [BlueDive on Mac](BlueDive-on-Mac)).
 
 ## Brands with specific model icons/recognition
-BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the few recognized models without their own artwork — Scubapro Aladin Sport Matrix, Cressi Michelangelo, Neon and Nepto — show no icon):
+BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the few recognized models without their own artwork — Scubapro Aladin Sport Matrix, Cressi Michelangelo, Neon and Nepto — show their brand's icon instead):
 
 - **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
 - **Suunto**: D5, EON Core, EON Steel, EON Steel Black

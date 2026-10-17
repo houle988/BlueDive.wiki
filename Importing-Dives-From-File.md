@@ -71,10 +71,10 @@ You can set the following units, either individually or all at once:
 
 | Unit | Available options |
 | --- | --- |
-| Distance / Depth | Meters (m), Feet (ft) |
+| Distance / Depth | Metres (m), Feet (ft) |
 | Temperature | Celsius (°C), Fahrenheit (°F), Kelvin (°K) |
 | Pressure | Bar, PSI, Pascal (Pa) |
-| Volume / Tank Size | Liters (L), Cubic Feet (ft³) |
+| Volume / Tank Size | Litres (L), Cubic Feet (ft³) |
 | Weight | Kilograms (kg), Pounds (lb) |
 
 BlueDive, UDDF, Subsurface and Garmin FIT files don't show these pickers — their units are already known and applied automatically.

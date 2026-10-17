@@ -61,7 +61,7 @@ The preview is on by default. To turn it off, choose **View → Show Profile Pre
 - **Right-click** a dive and choose **Delete dive**, or swipe left on it with two fingers on a trackpad. You are asked to confirm before the dive is deleted.
 - Swipe right with two fingers to reveal **Move**, which lets you reassign the dive to a different diver.
 
-Swipe-to-delete with two fingers also works in the other lists (Equipment, Documents, Marine Life, tank templates, gear groups and the Bluetooth known devices). In the Equipment list you can also right-click an item for **View Details**, **Edit Equipment** and **Delete**. In Equipment, a swipe deletes the item at once, while **Delete** in the right-click menu asks you to confirm first.
+Swipe-to-delete with two fingers also works in the other lists (Equipment, Documents, Marine Life, tank templates, gear groups and the Bluetooth known devices). In the Equipment list you can also right-click an item for **View Details**, **Edit Equipment** and **Delete**. In Equipment, both a swipe and **Delete** in the right-click menu ask you to confirm first.
 
 ## Column Lists in the Other Tabs
 

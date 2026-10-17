@@ -50,7 +50,7 @@ Items are grouped by category, and you can collapse or expand each category sect
 **On Mac:** in a wide window, each item fits on one line, with its values in columns under a header row that stays visible while you scroll: **Name**, **Model** (manufacturer and model), **Weight**, **Dives**, **Diver**, and **Next Service** — the next service date, shown in orange within 30 days and in red when service is due. In a narrower window the list goes back to the stacked rows described above. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Finding and filtering gear
-- **Search:** Use the search field to filter by equipment name or category. Categories are matched by their English names (for example "Tank" or "Fins"), whatever language the app is set to. On iPhone and iPad the search field is always shown below the navigation bar; on Mac it is in the window toolbar.
+- **Search:** Use the search field to filter by equipment name or category. Categories are matched by their name in the app language as well as in English (for example "Fins" or "Palmes"). On iPhone and iPad the search field is always shown below the navigation bar; on Mac it is in the window toolbar.
 - **Filters sheet:** Tap the filter button in the toolbar to open **Filters**:
   - **Show Inactive Equipment** — inactive items are hidden by default; turn this on to include them. This switch only appears when you have inactive items (or while it is on).
   - **Category** — tap a category to show only that kind of gear, or **All** to show every category. Only categories that have gear the list can currently show are offered (for the selected diver, and counting inactive items only while they are shown).
@@ -82,7 +82,7 @@ Gear can be marked inactive (e.g. retired or sold equipment) without deleting it
 ## Deleting equipment
 There are two ways to delete an item:
 
-- **Swipe** the item to the left and tap **Delete**. A swipe deletes the item right away, without asking. On Mac, swipe left on the row with two fingers on a trackpad.
+- **Swipe** the item to the left and tap **Delete**. On iPhone and iPad a swipe deletes the item right away, without asking. On Mac, swipe left on the row with two fingers on a trackpad; BlueDive asks you to confirm first.
 - Choose **Delete** from the item's [context menu](#item-context-menu). This asks you to confirm first, which makes it the easy way to delete with a mouse.
 
 Deleting an item also cancels any scheduled maintenance reminder for it.

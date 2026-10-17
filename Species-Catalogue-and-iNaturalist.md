@@ -74,7 +74,7 @@ At the top you'll find the species' image, its name, its scientific name (with "
 The page has four sections:
 
 - **Overview** — three figures for this species:
-  - **Sightings** — the number of dives you saw it on.
+  - **Dives** — the number of dives you saw it on (several sightings on one dive count once).
   - **Avg. Depth** — the mean of those dives' average depths (dives without an average depth are left out).
   - **Avg. Temp.** — the mean water temperature of those dives (dives without one are left out).
 

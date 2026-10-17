@@ -59,7 +59,7 @@ A grid of six stats summarizing the whole trip:
 - **Trip Duration** — the span of the trip in days.
 - **Avg. Depth** — the average of each dive's maximum depth, in your preferred depth unit (dives imported in metres and in feet are combined correctly).
 - **Sites** — the number of distinct dive sites.
-- **Avg. RMV** — your average respiratory minute volume across the trip, in litres per minute (L/m), when gas-consumption data is available. When it cannot be calculated, this stat shows **Avg. Rating** (the average star rating of the rated dives, or 0.0 when no dive is rated) instead.
+- **Avg. RMV** — your average respiratory minute volume across the trip, when gas-consumption data is available, shown in litres per minute (L/min), or in cubic feet per minute when your pressure unit is psi — as on the Statistics dashboard. When it cannot be calculated, this stat shows **Avg. Rating** (the average star rating of the rated dives, or a dash when no dive is rated) instead.
 
 ### Highlights
 
