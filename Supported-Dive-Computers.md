@@ -1,9 +1,9 @@
 # Supported Dive Computers
 
-BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands.
+BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands. The same computers are supported on iPhone, iPad and Mac — on a Mac, BlueDive uses its built-in Bluetooth (see [BlueDive on Mac](BlueDive-on-Mac)).
 
 ## Brands with specific model icons/recognition
-BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (a small handful of recognized models currently have no icon asset and fall back to a generic look):
+BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the few recognized models without their own artwork — Scubapro Aladin Sport Matrix, Cressi Michelangelo, Neon and Nepto — show no icon):
 
 - **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
 - **Suunto**: D5, EON Core, EON Steel, EON Steel Black
@@ -30,11 +30,14 @@ BlueDive has explicit model-level recognition for the following computers, showi
 ## How icons are chosen
 BlueDive picks the best available icon for each computer in three tiers:
 
-1. **Model icon** — when the specific model is recognised, its dedicated icon and name are shown.
-2. **Brand icon** — if the exact model isn't recognised, BlueDive falls back to a brand-level icon matched by a keyword in the Bluetooth advertisement name (for example "shearwater", "suunto", or "apeks"). Recognised brand keywords cover Shearwater, Suunto, Scubapro, Mares, Oceanic, Aqualung, Sherwood, Heinrichs Weikamp / OSTC, Cressi, Divesoft, Deep Six, Deepblu, McLean, Oceans, Seac, Halcyon, Ratio, DiveSystem, and Apeks.
-3. **Generic icon** — if neither the model nor the brand is recognised, BlueDive shows a generic gauge icon. Garmin computers are a special case here: they display a watch-face icon instead of the generic gauge.
+1. **Model icon** — when the specific model is recognized, its dedicated icon and name are shown.
+2. **Brand icon** — if the exact model isn't recognized, BlueDive falls back to a brand-level icon matched by a keyword in the Bluetooth advertisement name (for example "shearwater", "suunto", or "apeks"). Recognized brand keywords cover Shearwater, Suunto, Scubapro, Mares, Oceanic, Aqualung, Sherwood, Heinrichs Weikamp / OSTC, Cressi, Divesoft, Deep Six, Deepblu, McLean, Oceans, Seac, Halcyon, Ratio, DiveSystem, and Apeks.
+3. **Generic icon** — if neither the model nor the brand is recognized, BlueDive shows a generic gauge icon. Garmin computers are a special case here: they display a watch-face icon instead of the generic gauge.
 
 The icon is purely cosmetic. Even when BlueDive shows a brand or generic icon, syncing still works through libdivecomputer's broader hardware support, so your dives download normally.
+
+## GPS positions and weather
+Only a few dive computers record GPS coordinates and pass them on over Bluetooth. When a downloaded dive has coordinates, BlueDive can offer to fetch its weather from Open-Meteo right after the sync (see [Online Weather](Online-Weather)); for dives from other computers, add the site's coordinates yourself and fetch the weather from the dive's Edit Conditions screen.
 
 ## A known quirk: phantom tanks
 Several families of dive computers report every configured gas slot as a separate "tank", even when only one gas was actually breathed on a given dive. This can create extra tanks with no pressure data in your dive log. The computers affected by this behaviour are:

@@ -4,7 +4,7 @@ Two distinct, separately-confirmed actions live under **Settings → Data Manage
 
 ## Reset preferences
 
-**Reset preferences** returns most of your app settings to their default values. It does **not** touch any of your records: your dives, marine sightings, gear, certifications, insurance, tank templates, gear groups, and dive computer sync fingerprints are all left untouched.
+**Reset preferences** returns most of your app settings to their default values. It does **not** touch any of your records: your dives, photos, marine sightings, species catalogue, gear, certifications, insurance, tank templates, gear groups, and dive computer sync fingerprints are all left untouched.
 
 Choosing **Reset preferences** shows a confirmation before anything changes:
 
@@ -19,6 +19,10 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 - The "Filter unused tanks" Bluetooth import option is turned off.
 - Chart line visibility returns to its default set of lines.
 - "Hide early-cleared decompression stops" (Settings → Dive Profile) is turned off.
+- "Show photos on the profile" (Settings → Dive Profile) is turned back on.
+- "Show Samples tab" and "Search dive notes" (Settings → Dive Profile) are turned off.
+- "Show profile preview in dive list" (Settings → Dive Profile, Mac only) is turned back on.
+- "Fetch weather online" and "Look up species on iNaturalist" (Settings → Online Services) are turned off, so nothing is sent to Open-Meteo or iNaturalist until you turn them on again. "Common names language" returns to **App language**, and "Use iNaturalist common names" and "Use another Creative Commons photo" are turned back on.
 - "Auto-update dive numbers" (Settings → Dive Sequence) is turned off.
 - The dive list's sort order returns to Date, newest first (see [Filtering Dives](Filtering-Dives)).
 - Any active diver filter is cleared, so all divers are shown again.
@@ -33,16 +37,17 @@ Your data and your iCloud sync preference are also left exactly as they were.
 
 **Erase all data** permanently deletes *everything* you have stored, both on this device and in iCloud. This includes:
 
-- Dives
+- Dives, including their photos
 - Marine sightings
+- The species catalogue, including species pictures
 - Gear (equipment)
 - Certifications
 - Diving insurance records
 - Tank templates
 - Gear groups
-- Dive computer sync fingerprints
+- Dive computer sync fingerprints — so the **Known Dive Computers** list on the Bluetooth sync screen is emptied too, and the next sync with each computer downloads its whole history
 
-Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Notifications already delivered to your lock screen or Notification Center are not removed by this — clear those the normal iOS way.
+Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Photo files left behind on this device are deleted as well. Notifications already delivered to your lock screen or Notification Centre are not removed by this — clear those the usual way for your device.
 
 BlueDive is explicit about the consequences before you confirm:
 
@@ -51,10 +56,9 @@ BlueDive is explicit about the consequences before you confirm:
 
 ### What happens during the erase
 
-1. After you confirm, BlueDive shows "Erasing all data…" while it removes your records.
-2. Once the data is deleted, a completion message appears. If any part of the erase did not fully succeed, the message includes how many errors occurred.
-3. A message guides you to watch the cloud icon on the main screen and wait for iCloud to finish uploading your deletions across your devices.
-4. Once the cloud icon confirms sync is complete, close the app yourself. The app no longer closes automatically.
+1. After you confirm with **Erase All Data**, BlueDive shows "Erasing all data…" while it removes your records. The erase keeps running even if you leave the Data Management screen, and **Backup database** and **Convert photos** are greyed out until it's done.
+2. Once the data is deleted, a completion message appears below the button. It asks you to watch the cloud icon on the main screen and wait for iCloud to finish uploading your deletions before closing the app. If any part of the erase did not fully succeed, the message also says how many errors occurred.
+3. Once the cloud icon confirms the sync is complete, close the app yourself.
 
 **There is no undo for this action.** If you want a safety net beforehand, take a [database backup](Data-Backup-iCloud-Sync) first.
 

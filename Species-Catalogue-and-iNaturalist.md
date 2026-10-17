@@ -1,0 +1,189 @@
+# Species Catalogue & iNaturalist
+
+The **Marine Life** tab is your species catalogue: every critter you have recorded, each with its own page showing where and when you saw it, your photos of it, a map of the sites, and your notes. The marine life you log on each dive comes from this catalogue (see [Marine Life Log](Marine-Life-Log)). If you want, BlueDive can also fill in a species' classification, common names, a Wikipedia summary and a photo from [iNaturalist](https://www.inaturalist.org).
+
+## The Marine Life tab
+
+Select **Marine Life** in the tab bar (between **Equipment** and **Documents**).
+
+### Statistics
+
+A row of chips at the top sums up your marine life logging:
+
+- **Species Seen** — the number of species recorded on your dives. Catalogue species you have never recorded on a dive are not counted; they are listed (with 0 dives) while no diver is selected.
+- **Sightings** — the total number of sightings recorded.
+- **Dives** — the number of dives with at least one sighting.
+
+These totals, like the rest of the tab, follow the diver selected with the diver filter, and they stay current while the tab is open, including changes made on another device through iCloud.
+
+### The species list
+
+Each row shows the species' image (or a fish symbol), its name, its scientific name, the number of dives you saw it on and the month you last saw it, and a summary of the quantities you recorded (for example "3× Abundant · 1× Few"). A badge on the trailing side repeats the dive count.
+
+Species are ordered so the ones you've seen on the most dives come first. When two species were seen on the same number of dives, the one with more sightings ranks higher, and ties beyond that are broken alphabetically.
+
+A species linked to iNaturalist under a former scientific name shows "Current name: …" under the scientific name.
+
+Sightings whose name is not in the catalogue yet (for example sightings imported from another app or recorded with an earlier version) are listed under their recorded name, marked **Not in the catalogue**. See [Sightings not in the catalogue](#sightings-not-in-the-catalogue).
+
+Tap a species to open its [species page](#species-pages) in a sheet.
+
+**On Mac:** in a wide window, each species fits on one line with aligned columns (**Name**, **Scientific Name**, **Last Seen**, **Quantities**, **Dives**) and a column header at the top of the list. When the window narrows, the rows switch back to the stacked layout.
+
+### Searching
+
+Use the search field ("Search marine life…") to narrow the list. The search looks in the common name, the scientific name, the current iNaturalist name, the other names, the names its sightings were recorded under, and the category of each species. If nothing matches, the list shows "No matches".
+
+### Filtering
+
+Tap the **filter** button in the toolbar (between **plus** and **…**) to open the **Filters** sheet. The button turns orange and shows a count while filters are on.
+
+- **Not Linked to iNaturalist** — only species with no iNaturalist link (shown only when iNaturalist lookups are on).
+- **Former Scientific Name** — only species linked through a former scientific name (shown only when at least one species has one).
+- **Category** — the categories used in your catalogue.
+- **Group** — iNaturalist groups by **Class**, **Order**, **Family** and **Genus**, for species linked to iNaturalist.
+
+When any filter is on, a **Reset** button at the top of the sheet clears them all (for example "Reset 2 filters"), and **Clear filters** appears under "No matches" in the list. If there is nothing to filter by yet, the sheet shows "No filters available" — give species a category, or link them to iNaturalist, to filter them here.
+
+When a **Group** filter is on, a green banner above the list names it, with the group's common name when iNaturalist provides one (for example "Family: Pomacentridae (Damselfishes)"). The group chips in the Filters sheet are labelled the same way. Tap **View Dives** to switch to the **Dives** tab showing only the dives with a species of that group, or the ✕ to clear the group filter.
+
+Filters stay on when you switch to another tab and back, but they are not saved: they are cleared when you quit BlueDive.
+
+### Deleting a species
+
+Swipe a catalogue species to the left and tap **Delete**, then confirm. The species is removed from the catalogue; its sightings stay on their dives with the names they were recorded with, and its photos stay on their dives. Rows marked **Not in the catalogue** have no catalogue entry and cannot be swiped.
+
+You can also delete a species from its page (**…** → **Delete Species**).
+
+### The … menu
+
+- **Build Catalogue from Sightings** — creates catalogue species from the names of the sightings not in the catalogue yet, and links those sightings. See [Sightings not in the catalogue](#sightings-not-in-the-catalogue).
+- **Find Species in Photos** — see [Finding species in your photos](#finding-species-in-your-photos).
+- **Export Catalogue** and **Import Catalogue…** — see [Exporting and importing the catalogue](#exporting-and-importing-the-catalogue).
+
+### Empty states
+
+Until you record marine life or add a species to the catalogue, the tab shows "No marine life recorded". If the selected diver has no dives, the tab names them directly (for example "No Dives for Anna").
+
+## Species pages
+
+A species page opens in a sheet from the Marine Life tab or from a sighting on a dive's **Marine Life** tab. From a species name in the photo viewer, it opens inside the viewer.
+
+At the top you'll find the species' image, its name, its scientific name (with "Current name: …" when it was linked through a former name), its category, and its average size. A photo from iNaturalist shows its author's credit and licence under it.
+
+The page has four sections:
+
+- **Overview** — three figures for this species:
+  - **Sightings** — the number of dives you saw it on.
+  - **Avg. Depth** — the mean of those dives' average depths (dives without an average depth are left out).
+  - **Avg. Temp.** — the mean water temperature of those dives (dives without one are left out).
+
+  Then the iNaturalist **Classification** card (or, while iNaturalist lookups are on, a **Not linked to iNaturalist** card with **Look Up on iNaturalist**), and **Encounters**: every dive on which you saw it, with the dive number, date, site and location, maximum depth and water temperature. Tap a dive to open it on its **Marine Life** tab.
+- **Photos** — every photo linked to this species. Tap one to open the [full-size viewer](Dive-Photos#the-full-size-viewer).
+- **Distribution** — a map with a pin for each dive site where you saw it (dives with GPS coordinates only).
+
+The Overview figures, Encounters and Distribution follow the diver selected with the diver filter; the **Photos** section always shows every photo linked to the species.
+- **Notes** — your notes about the species.
+
+When the page is opened from the Marine Life tab and the species has at least one encounter, **View Dives with This Critter** closes it and switches to the **Dives** tab showing only the dives where you saw the species.
+
+The toolbar has the **pencil** button (**Edit Species**) and a **…** menu with **Look Up on iNaturalist** (when lookups are on), **Merge Into Another Species…** and **Delete Species**.
+
+### Merging species
+
+If the same critter ended up in the catalogue twice (for example under two different names), open the one to remove and choose **…** → **Merge Into Another Species…**, then pick the species to keep and confirm. The sightings and photos move to the kept species, which also keeps the merged species' names as other names and takes any details it is missing (such as its image), and the merged species is deleted.
+
+## Adding and editing species
+
+Tap the **plus** button on the Marine Life tab (**Add Species**) to create a species, or the **pencil** button on a species page to edit one. The form has:
+
+- **Featured Image** — **Choose from Photos**, **Choose a File**, or **Remove Image**.
+- **Names** — **Common Name** and **Scientific Name**. When another species already has the name, BlueDive tells you so and **Save** is unavailable. When you rename a species, its former common name is kept in **Other Names**.
+- **Other Names** — other names the species is known by. They are used to recognize sightings and photo keywords written differently. A name another species already uses cannot be added. Removing one does not change any sighting.
+- **Category** — **None**, a built-in category (**Fish**, **Shark & Ray**, **Crustacean**, **Mollusc**, **Cnidarian (Coral, Anemone, Jellyfish)**, **Echinoderm**, **Reptile**, **Marine Mammal**, **Plant & Algae**, **Sponge**, **Worm**, **Other**), one of your own, or **New Category…**.
+- **Average Size** — a value in **cm** or **in** (a new species starts in inches when your depth unit is feet, in centimetres otherwise). On the species page it is shown in inches when your depth unit is feet, and in centimetres otherwise.
+- **Notes**.
+
+When you save, sightings not in the catalogue that were recorded under one of the species' new names are linked to it (their names are not changed).
+
+When iNaturalist lookups are on, the new-species form also offers **Look Up on iNaturalist**. Choosing a taxon:
+
+- sets the scientific name to the taxon's name,
+- fills in the common name when it is empty; when you typed one and **Use iNaturalist common names** is on, iNaturalist's common name replaces it and the name you typed moves to **Other Names** (you can still change this before saving),
+- fills in the category when none is chosen,
+- shows "Will be linked to …", and links the species when you save.
+
+Tap the ✕ beside it (**Don't Link**) to decline; BlueDive then does not link that species automatically, but you can still look it up from its page.
+
+Species can also be created from a dive's **Marine Life Seen** sheet, from **Add "…" to the catalogue** in a sighting's **Link to Species** or **Change Species** sheet, from a photo's **Species on This Photo** sheet, after a photo import, from **Add to Catalogue** on a **Not in the catalogue** row, or with **Build Catalogue from Sightings**.
+
+## iNaturalist
+
+iNaturalist lookups are **off by default**. BlueDive asks once whether to turn them on ("Look up species on iNaturalist?"), and you can change it at any time in **Settings → Online Services → Look up species on iNaturalist**. When a species is created, edited or looked up, only the species name is sent to iNaturalist. When common names are fetched for species already linked, only the species' iNaturalist number and the language are sent.
+
+A species linked to iNaturalist receives:
+
+- its **Classification** (kingdom to species), with the common names of each group,
+- its common names (other ones are listed as "Also known as: …"),
+- a Wikipedia summary, with **View on iNaturalist** and **Wikipedia** links,
+- a photo, if the species has no image yet. Only openly licensed (Creative Commons or public-domain) photos are used, and each is shown with its author's credit and licence.
+
+### Linking a species
+
+- **By hand:** on a species page, tap **Look Up on iNaturalist** (in the **…** menu, or on the **Not linked to iNaturalist** card). The search runs as soon as the sheet opens, starting from the scientific name, else the common name; you can change it and tap **Search**. Results show the photo that would be stored, the common name and the rank — a result found through a former scientific name shows "Formerly …". Tap the matching taxon to link it.
+- **Automatically:** when lookups are on, new species with a scientific name are looked up in the background (from the species form, a dive's marine life, a photo's species, photo keywords, **Build Catalogue from Sightings** or a catalogue import). Only an exact scientific-name match is used. A new species with only a common name is looked up automatically only when that name is written like a scientific name (for example "Octopus vulgaris"); its scientific name is then filled in from an exact match. Look up other species from their page.
+
+### Former scientific names
+
+Keyword libraries and older logbooks often use a name that has since changed (for example *Gobiusculus flavescens*, now *Pomatoschistus flavescens*). Automatic lookups link such a species to its current taxon, but only when iNaturalist itself confirms the rename. The name you wrote is kept, and the current one appears as "Current name: …" on the species page and in the Marine Life list. Use the **Former Scientific Name** filter to find these species.
+
+### Online Services settings
+
+In **Settings → Online Services** (available while **Look up species on iNaturalist** is on):
+
+- **Common names language** — **App language** (default) or a fixed language for the common names fetched from iNaturalist and shown for linked species.
+- **Use iNaturalist common names** (on by default) — when a species is first linked, iNaturalist's common name becomes its name and the name it had is kept in **Other Names**. When off, species keep the names they were given. A common name you correct yourself (even only its capitals) is always shown as you typed it; the **Edit Species** form tells you when the name shown is iNaturalist's.
+- **Use another Creative Commons photo** (on by default) — when a species' main iNaturalist photo can't be used (all rights reserved), its first Creative Commons photo is used instead.
+- **Update Species from iNaturalist** opens the **Update Species** page:
+  - **Update Species** looks up every species with a scientific name that is not linked and has not been looked up yet (exact matches, or a former name iNaturalist confirms).
+  - **Species Not Found** with **Look Up Again** looks again for the species iNaturalist did not find, in case their scientific name has changed (including species whose common name is written like a scientific name). Species you chose not to link stay unlinked.
+  - **Fetch Common Names in …** with **Fetch Names** fetches the common name in your common-names language for species already linked.
+
+Requests are sent one per second. You can stop a run at any time; it also stops when you leave the page, or on iPhone and iPad when BlueDive goes to the background. Start it again to continue. iNaturalist is credited in **Settings → About BlueDive → Acknowledgements**.
+
+## Sightings not in the catalogue
+
+Sightings imported from another app, or recorded before the catalogue existed, keep the name they were recorded with. While some exist in the dives shown, a banner at the top of the Marine Life tab says how many names are not in the catalogue, with **Add to Catalogue…**.
+
+- **Add to Catalogue…** (or **…** → **Build Catalogue from Sightings**) tells you how many sightings will be linked and how many species will be created, then does it with **Build**. Only the selected diver's names are converted, and each name is linked on all dives. Sighting names are not changed.
+- Tap a **Not in the catalogue** row to see the dives with that name, and choose **Add to Catalogue** to create a species from it, or **Link to an Existing Species…** to attach the sightings to a species you already have (the species keeps the name as another name).
+
+You can also link sightings one name at a time from a dive — see [Marine Life Log](Marine-Life-Log#sightings-not-in-the-catalogue).
+
+## Finding species in your photos
+
+**…** → **Find Species in Photos** scans the keywords, captions and titles of the photos in your logbook (for the selected diver) and proposes species to link, in the **Species in Photos** sheet. Only the links you switch on are made, and new species start switched off. **Also add the species to each photo's dive** adds a sighting to the dive when it does not list the species yet. Tap **Link** to apply. If nothing new is found, BlueDive says so ("No New Species Found").
+
+See [Dive Photos](Dive-Photos#species-found-in-photos) for the keyword formats BlueDive recognizes.
+
+## Exporting and importing the catalogue
+
+You can save the whole catalogue to a file, to back it up, move it to another device or share it without iCloud.
+
+- **…** → **Export Catalogue** → **Without Images…** or **With Images…** saves every species to a `BlueDive_Species_yyyy-MM-dd.bluedive` file. Including images makes the file larger. (Unavailable while the catalogue is empty.)
+- **…** → **Import Catalogue…** reads a species file and shows a preview of the new species and the duplicates before anything is added. Species already in your catalogue (the same species, or one known by any of the same names) are skipped, never overwritten. If every species in the file is already in your catalogue, BlueDive says so ("Nothing to Import") instead of showing the preview. Each new species is linked to the matching sightings that are not in the catalogue yet. A summary reports the species imported and the sightings linked.
+
+Opening a species file from Finder, Files, AirDrop or Mail switches to the Marine Life tab and starts the same import. When iNaturalist lookups are on, imported species with a scientific name but no iNaturalist link are looked up afterwards.
+
+BlueDive dive exports also carry the species their sightings are linked to; see [Importing Dives From a File](Importing-Dives-From-File) for the **Import Species** option.
+
+### Coming from MacDive
+
+The MacDive-to-BlueDive migration script carries MacDive's critters into BlueDive as catalogue species — name, species, category, size, notes and picture — with every sighting linked to its species. It can also export the whole critter catalogue as a species file to import with **Import Catalogue…**.
+
+## Related pages
+- [Marine Life Log](Marine-Life-Log)
+- [Dive Photos](Dive-Photos)
+- [Filtering Dives](Filtering-Dives)
+- [Settings Overview](Settings-Overview)
+- [Online Weather](Online-Weather)

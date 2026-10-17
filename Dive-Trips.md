@@ -11,11 +11,11 @@ BlueDive builds trips purely from the timing of your dives:
 
 Because grouping is based on time gaps alone, dives at different destinations that fall within the same window are still combined into one trip. Location is used only to give each trip a friendly name — it does not affect how dives are grouped.
 
-Each trip is named after the location that appears most often among its dives, followed by the year (for example, **Cozumel 2026**). Trips are listed with the most recent first.
+Each trip is named after the location that appears most often among its dives, followed by the year of the trip's first dive (for example, **Cozumel 2026**) — a trip that runs over New Year carries the earlier year. Trips are listed with the most recent first.
 
 ## Filtering by diver
 
-A **diver filter** is available in the toolbar. Choose a diver to show only that person's trips, or clear the selection to see everyone's.
+A **diver filter** is available in the toolbar. Choose a diver to show only that person's trips, or choose **All Divers** to see everyone's.
 
 When the selected diver has no dives at all, the screen names them directly (for example "No Trips for Anna"), explaining that no trips were found for the selected diver.
 
@@ -33,20 +33,22 @@ Below the banner, each trip appears as a card.
 
 Every trip card has:
 
-- A **header image**. If any dive in the trip has photos, the first photo is used as the cover. Otherwise the card shows a colored gradient chosen consistently for the trip's most-common dive site (not the trip's title location).
+- A **header image**. If any dive in the trip has photos, the cover is the earliest photo of the first dive that has one. Otherwise the card shows a coloured gradient chosen consistently for the trip's most-common dive site (not the trip's title location).
 - The **trip name** and its **date range** overlaid on the header.
 - A row of four quick stats:
   - **Dives** — the number of dives in the trip.
   - **Total** — the combined underwater time.
-  - **Max** — the deepest depth reached, in your preferred depth unit.
+  - **Max** — the deepest depth reached, in your preferred depth unit. Trips that mix dives imported in metres and in feet are compared correctly.
   - **Sites** — the number of distinct dive sites.
 - An **average star rating** row, shown only when at least one dive in the trip is rated. It displays five stars filled to match the trip's average, the numeric average out of 5, and a chevron indicating the card can be tapped.
 
 Tap any card to open the trip's detail view.
 
+**On Mac:** trip cards are arranged in a grid (usually two per row). See [BlueDive on Mac](BlueDive-on-Mac).
+
 ## Trip details
 
-The trip detail view opens as a sheet and is organized into three parts.
+The trip detail view opens as a sheet and is organized into three parts. **On Mac,** it opens inside the My Trips sheet instead, with a Back button to return to the list, and its hero stats sit beside Highlights.
 
 ### Hero stats
 
@@ -55,9 +57,9 @@ A grid of six stats summarizing the whole trip:
 - **Dives** — total dives in the trip.
 - **Underwater** — combined dive time.
 - **Trip Duration** — the span of the trip in days.
-- **Avg. Depth** — the average of each dive's maximum depth, in your preferred depth unit.
+- **Avg. Depth** — the average of each dive's maximum depth, in your preferred depth unit (dives imported in metres and in feet are combined correctly).
 - **Sites** — the number of distinct dive sites.
-- **Avg. RMV** — your average respiratory minute volume across the trip when gas-consumption data is available. When it cannot be calculated, this stat shows **Avg. Rating** (the average star rating) instead.
+- **Avg. RMV** — your average respiratory minute volume across the trip, in litres per minute (L/m), when gas-consumption data is available. When it cannot be calculated, this stat shows **Avg. Rating** (the average star rating of the rated dives, or 0.0 when no dive is rated) instead.
 
 ### Highlights
 
@@ -77,7 +79,7 @@ Until you have logged dives, this screen shows **No Trips**, explaining that you
 
 ## Getting around
 
-The screen is titled **✈️ My Trips**. Use **Close** in the toolbar to dismiss it, and **Close** in the trip detail sheet to return to the trips overview.
+The screen is titled **✈️ My Trips**. Use **Close** in the toolbar to dismiss it, and **Close** in the trip detail sheet to return to the trips overview. On Mac, a dive or trip opened inside My Trips also has a close button, so you can close My Trips without going back first.
 
 ## Related pages
 

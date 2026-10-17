@@ -1,9 +1,11 @@
 # Importing Dives via Bluetooth Sync
 
-BlueDive can connect directly to a supported dive computer over Bluetooth (BLE) and download dives without a cable or a computer.
+BlueDive can connect directly to a supported dive computer over Bluetooth (BLE) and download dives without a cable, on iPhone, iPad and Mac.
+
+**On Mac:** the sync uses your Mac's built-in Bluetooth and works the same way as on iPhone and iPad; the few differences are noted below and on [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Starting a sync
-Tap **+** → **Add a dive (Bluetooth)**.
+On the **Dives** tab, tap **+** → **Add a dive (Bluetooth)**.
 
 Make sure your dive computer is turned on and in Bluetooth transfer mode before scanning.
 
@@ -14,7 +16,7 @@ When the screen opens it does not scan automatically. Instead it shows your prev
 ### Known Dive Computers
 Any computer you've synced before appears under **Known Dive Computers**, showing its name, serial number, the diver's name (when known), and when it was last synced with a new dive to download (a sync that finds nothing new doesn't update this). Tap a device to connect to it directly. BlueDive first tries to reconnect using the exact Bluetooth pairing it remembers; if that pairing is no longer available, it automatically searches for the device and connects as soon as it appears.
 
-To remove a computer from this list, swipe left on it (iOS) or use its context menu and choose **Delete**. You'll be asked to confirm. Removing a known computer clears its sync bookmark, so the next sync will re-download all of its dives.
+To remove a computer from this list, swipe left on it (on a Mac, swipe left with two fingers on the trackpad) or use its context menu and choose **Delete**. You'll be asked to confirm. Removing a known computer clears its sync bookmark, so the next sync will re-download all of its dives.
 
 ### Searching for new devices
 Below the known devices are one or more sync options and a **Search for Devices** button:
@@ -54,7 +56,7 @@ Each synced dive computer has a **fingerprint**: a bookmark of the last dive alr
 **Download All Dives** clears that bookmark so the computer re-sends every dive from the beginning. Dives already in your logbook aren't duplicated — they're merged: the computer's recorded data is refreshed while your personal entries are kept.
 
 - **Refreshed from the computer**: depth, duration, temperatures, gas mixes, tank pressures, decompression data, dive profile, computer name, raw data, water type, and GPS coordinates.
-- **Kept from your logbook**: notes, buddy, divemaster, rating, dive type, conditions, site name and details, dive number, and surface interval. Tank material and type are always kept from your logbook and never overwritten. Tank volume and working pressure are kept too, but only when the computer doesn't report a value of its own — if it does, that value replaces yours.
+- **Kept from your logbook**: notes, buddy, divemaster, rating, dive type, conditions (including weather, wind and air temperature), site name and details, dive number, and surface interval. An empty air temperature is filled only when the dive computer itself measured one at the surface. Tank material and type are always kept from your logbook and never overwritten. Tank volume and working pressure are kept too, but only when the computer doesn't report a value of its own — if it does, that value replaces yours.
 - Clearing the fingerprint only affects the specific computer being synced — not your other paired devices. If no serial number is available yet, there is no bookmark to reset, so nothing is cleared.
 
 **Download All Dives** is only available for known (previously synced) computers. On the **Available Devices** list, the toggle is shown but disabled: normally it reads off, with a reminder that you should sync the device once first and then use the option afterward from the known-devices list. If you reached this screen after starting from a known computer that couldn't reconnect directly and fell back to scanning, the toggle instead shows on (carried over from the known-devices screen) with a note that it still applies and can only be turned off from the main screen.
@@ -63,11 +65,13 @@ You can also manage fingerprints directly from **Settings → Bluetooth Import �
 
 ### Limit Import by Date
 
-A **Limit Import by Date** toggle is offered wherever a full-history download could happen: always on the **Search for Devices** screen (since a never-synced computer sends its whole history by default), and on **Known Dive Computers** only while **Download All Dives** is turned on (turning that back off hides the date option too). Turn it on and pick a date with **Import Dives On or After**; dives recorded before that date are still transferred from the dive computer, but are then discarded instead of being added to (or, for a re-download, updated in) your logbook. This doesn't make the sync itself any faster, and only applies to that one sync.
+A **Limit Import by Date** toggle is offered wherever a full-history download could happen: always on the **Search for Devices** screen (since a never-synced computer sends its whole history by default), and on **Known Dive Computers** only while **Download All Dives** is turned on (turning that back off hides the date option too). Turn it on and pick a date with **Import Dives On or After**. The sync then **stops at the first dive recorded before that date**: older dives are never transferred from the dive computer, so they are neither added to your logbook nor, for a re-download, refreshed with the computer's data. Because the older dives are skipped, a computer holding hundreds of dives you already logged by hand or imported from another app syncs in about the time its new dives take. The option only applies to that one sync.
 
 On the Search for Devices screen, the toggle has no effect if the device you connect to turns out to already be known (its sync bookmark restores and the download becomes an ordinary incremental sync) — the screen's footer calls this out.
 
-The date defaults to the most recent dive in your logbook (scoped to that dive computer's diver, when one can be resolved), or one year ago if your logbook is empty. The cutoff isn't saved between syncs — once a computer is known, its sync fingerprint takes over and handles incremental updates on its own; a saved cutoff could otherwise silently hide dives on a later sync. After the download, the sync summary and the Import Dives confirmation both report how many older dives were downloaded but discarded, and which cutoff date was used — if nothing ended up imported or updated and at least one dive was discarded by the cutoff, the summary reads **Older Dives Skipped** instead of the usual result.
+The date defaults to the most recent dive in your logbook (scoped to that dive computer's diver, when one can be resolved), or one year ago if your logbook is empty. Dives recorded on the chosen day itself are still downloaded. The cutoff isn't saved between syncs — once a computer is known, its sync fingerprint takes over and handles incremental updates on its own; a saved cutoff could otherwise silently hide dives on a later sync. The sync bookmark is saved even when no dive on the computer is newer than your date, so the next sync still fetches only genuinely new dives.
+
+After the download, the sync summary notes **The sync stopped at the first dive recorded before …** when the cutoff ended the download. If an older-dated dive still arrives among the newer ones (for example after the computer's clock was reset), it is discarded rather than imported; the summary and the Import Dives confirmation then report how many such dives were downloaded but not imported, and which cutoff date was used. If nothing ended up imported or updated and at least one dive was discarded this way, the summary reads **Older Dives Skipped** instead of the usual result.
 
 ## Clock sync
 **Sync device clock** is turned on by default. When enabled, BlueDive sets the computer's internal clock to your device's current time and time zone immediately after a successful sync — useful for keeping dive timestamps accurate without manually adjusting the computer. This only applies to computers that support remote clock setting; on others, the option has no effect and the sync proceeds normally.
@@ -84,7 +88,7 @@ The top of the screen shows the current stage with an icon and status text:
 
 The **Close** button (✕) in the toolbar is disabled while a sync is actually in flight — during Connecting, Downloading, and Importing — so you can't accidentally interrupt an unsafe teardown, and swiping to dismiss the screen is blocked for the same reason. It's available before a sync starts, once it completes, or after an error; tapping it then stops scanning and closes the whole scanner screen.
 
-To keep the transfer from being interrupted, your screen stays awake while a sync is active.
+To keep the transfer from being interrupted, your iPhone or iPad screen stays awake while a sync is active.
 
 Once the dives have been downloaded, BlueDive asks whether you want to import them, showing how many dives it found. Choose **Import** to add them, or **Cancel** to discard the download.
 
@@ -96,12 +100,30 @@ BlueDive shows a summary of the sync:
 
 If there were no new dives, you'll see **No New Dives** and a note that your logbook is up to date.
 
-If something goes wrong while *connecting to* or *downloading from* your dive computer, a **Sync Error** screen explains the problem and lets you **Retry** or **Close**. **Retry** returns you to the main Sync screen rather than automatically reconnecting — tap your dive computer again to start a fresh attempt. It also resets Download All Dives and Limit Import by Date back off, so re-arm either one again if you still want it for the retry. When a diagnostic log was recorded for that sync — that is, when [BLE Diagnostic Logging](Settings-Overview) was turned on *before* you connected — this screen also offers **Save Diagnostic Log**, so you can share everything the app exchanged with your dive computer for troubleshooting.
+### Air temperature and online weather
+A downloaded dive gets an **Air Temp.** only when the dive computer itself measured the temperature at the surface; most computers don't, so the field stays empty rather than showing the water temperature.
+
+When [Online Weather](Online-Weather) is turned on (**Settings → Online Services → Fetch weather online**) and at least one downloaded dive has GPS coordinates and an empty weather field, the summary also asks whether to fetch the weather from Open-Meteo for those dives. Tap **Fetch Weather** to fill in their weather, air temperature, wind and wind direction — only empty fields are filled, so nothing you entered is overwritten — or close the screen to skip it. Nothing is sent to Open-Meteo unless you tap the button. A progress line and then a result (for example **Weather added to 3 of 4 dives.**) appear below the question; closing the screen while it runs stops it and keeps what was already fetched.
+
+If something goes wrong while *connecting to* or *downloading from* your dive computer, a **Sync Error** screen explains the problem and lets you **Retry** or **Close**. **Retry** returns you to the main Sync screen rather than automatically reconnecting — tap your dive computer again to start a fresh attempt. It also resets Download All Dives and Limit Import by Date back off, so re-arm either one again if you still want it for the retry. When a diagnostic log was recorded for that sync — that is, when [BLE Diagnostic Logging](#ble-diagnostic-logging) was turned on *before* you connected — this screen also offers **Save Diagnostic Log**, so you can share everything the app exchanged with your dive computer for troubleshooting.
 
 If the download succeeded but *saving* the dives to your logbook failed, the **Import Dives** confirmation reappears with a note that the previous save failed. Because the downloaded dives are still held for the session, tapping **Import** again retries the save immediately — there's no need to reconnect or download again. **Cancel** discards the downloaded dives.
+
+## BLE Diagnostic Logging
+
+If a dive computer won't sync, a diagnostic log helps track down the problem. In **Settings → Bluetooth Import**, turn on **BLE Diagnostic Logging** *before* you connect to the dive computer; BlueDive then records the full Bluetooth exchange of each sync. It turns itself off automatically 24 hours after you enable it — leave it off for normal use.
+
+After a failed sync, tap **Save Diagnostic Log** on the **Sync Error** screen, or use **Save Diagnostic Log** in **Settings → Bluetooth Import**, which saves the most recent log as a plain-text (.txt) file. **Clear Diagnostic Logs** deletes the saved logs.
+
+**On Mac:** the log, like other exports, is saved through the standard Mac save panel.
+
+## Keeping your sync bookmarks on a new device
+Sync fingerprints travel with your iCloud data, and you can also save them to a file: **Settings → Bluetooth Import → Export Fingerprints** and **Import Fingerprints** — see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints).
 
 ## Related pages
 - [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)
 - [Supported Dive Computers](Supported-Dive-Computers)
 - [Importing Dives From a File](Importing-Dives-From-File)
 - [Merging Dives](Merging-Dives)
+- [Online Weather](Online-Weather)
+- [BlueDive on Mac](BlueDive-on-Mac)

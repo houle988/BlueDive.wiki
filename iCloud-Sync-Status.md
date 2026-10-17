@@ -1,6 +1,6 @@
 # iCloud Sync Status
 
-A cloud icon is always visible at the top-left of the Main Screen, next to the Settings button. It gives you an at-a-glance view of the current iCloud sync state and opens a detailed status sheet when tapped.
+A cloud icon is always visible in the toolbar of every main tab (Dives, Map, Equipment, Marine Life and Documents), at the leading edge next to the diver filter and the Settings button — on iPhone, iPad and Mac alike. It gives you an at-a-glance view of the current iCloud sync state and opens a detailed status sheet when tapped. On Mac, hovering over it shows **iCloud Sync Status**.
 
 ## The Cloud Icon
 
@@ -9,14 +9,14 @@ The icon changes appearance to reflect what iCloud is doing:
 | Icon | Colour | Meaning |
 |------|--------|---------|
 | Slashed cloud | Grey | iCloud sync is turned off in Settings |
-| Spinner | — | An upload or download is currently in progress |
+| Pulsing cloud with a circular arrow | Cyan | An upload or download is in progress |
 | Exclamation-mark cloud | Orange | A sync error has occurred |
 | Check-mark cloud | Cyan | The last sync completed successfully less than 5 minutes ago |
 | Plain cloud | Grey | Sync is enabled but no recent activity to report |
 
 ## The iCloud Sync Status Sheet
 
-Tapping the cloud icon opens the **iCloud Sync Status** sheet. Below its header, it's organised into four sections in this order: Sync State Cards, Low Power Mode (shown only when relevant), iCloud Account, and Export Sync Log.
+Tapping the cloud icon opens the **iCloud Sync Status** sheet. Below its header, it's organized into four sections in this order: Sync State Cards, Low Power Mode (shown only when relevant), iCloud Account, and Export Sync Log.
 
 ### Sync State Cards
 
@@ -57,19 +57,20 @@ The **Export Sync Log** button at the bottom of the sheet produces a plain-text 
 
 The log includes:
 
-- App version and build number
-- Device type (iPhone or iPad, not the specific model) and iOS version
+- The date and time the log was generated
+- App version and build number, and whether the app is a test (Debug) or release build
+- Device type (iPhone or iPad, not the specific model) and iOS version (not included in logs exported on a Mac)
 - Network type at the moment of export (Wi-Fi, Cellular, Wi-Fi + Cellular, None, Other, or Unknown if detection times out)
 - RAM: active + wired + compressed memory in use; free memory; total physical memory
 - CPU: system-wide usage percentage (sampled over 100 ms) and core count
 - CloudKit container identifier
-- iCloud account status and an anonymised account record name
+- iCloud account status and an anonymized account record name
 - Low Power Mode status
 - A timestamped list of upload, download, and setup events from the past 15 minutes, with duration and any error details
 
 Events are recorded only while the app is running and are not persisted between launches. If no sync events occurred in the past 15 minutes the log says so.
 
-The same export is also available from **Settings → iCloud → Export Sync Log** on iPhone and iPad.
+The same export is also available from **Settings → iCloud → Export Sync Log** (shown while iCloud sync is turned on), on iPhone, iPad and Mac. **On Mac:** the file is saved through the standard save panel.
 
 ## Related pages
 - [The Main Screen](The-Main-Screen)

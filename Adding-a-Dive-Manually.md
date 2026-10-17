@@ -8,7 +8,7 @@ Adding a manual dive is a two-step process: first you create the dive by choosin
 
 Start by opening the new-dive control: tap the **+** button in the top toolbar of the Dives tab, then choose **Add a dive (Manual)**.
 
-A **New Dive Date** sheet appears so you can set when the dive took place and, optionally, who dived it. A calendar-style date and time picker lets you pick the day and the exact start time together. An optional **Diver (optional)** name field below the picker lets you enter the diver's name up front — start typing and BlueDive shows autocomplete suggestions drawn from divers already in your logbook. You can leave this field blank and set the diver later from the dive's detail screen.
+A **New Dive Date** sheet appears so you can set when the dive took place and, optionally, who dived it. A **Date & Time** picker lets you pick the day and the exact start time together — a calendar on iPhone and iPad; **on Mac,** a date and time field that opens a calendar when you click the date. An optional **Diver (optional)** name field below the picker lets you enter the diver's name up front — start typing and BlueDive shows autocomplete suggestions drawn from divers already in your logbook. You can leave this field blank and set the diver later from the dive's detail screen.
 
 The picker defaults to the current date and time. Adjust it to match your dive, then tap **Add** to create the dive (or **Cancel** to back out without saving). Choosing the correct date and time matters, because BlueDive uses it to place the dive in the right order in your logbook and to calculate the surface interval automatically (see below).
 
@@ -22,30 +22,34 @@ All other fields start empty (or at zero) and are ready for you to fill in durin
 
 ## Step 2: Fill in the details
 
-Open the newly created dive from your list to reach the [Dive Detail View](Dive-Detail-Overview-Tab). The details are organised into categories, shown as tabs:
+Open the newly created dive from your list to reach the [Dive Detail View](Dive-Detail-Overview-Tab). The details are organized into categories, shown as tabs:
 
-- **Overview** — diver, dive number, dive centre and crew, buddies, weight, dive types, rating, tags, and notes. For manually created dives, this tab also lets you enter the **maximum depth**, **average depth**, **duration**, and **dive computer name and serial number**.
+- **Overview** — diver, dive number, date and time, dive centre, guide/instructor, captain, boat, entry type, buddies, weight, dive types, rating, tags, and notes. For manually created dives, this tab also lets you enter the **maximum depth**, **average depth**, **duration**, and **dive computer name and serial number**.
 - **Site Details** — site name, country, location, difficulty, water type, body of water, and GPS coordinates (entry and exit) plus altitude. You can also copy all of a site's information from a previously logged dive.
-- **Conditions** — weather, surface conditions, current, visibility, air/surface temperature, and water temperatures.
+- **Conditions** — air temperature, weather, wind, wind direction, water temperatures, surface conditions, current, and visibility. If you use the online weather lookup, the weather, air temperature, and wind can be filled in for you from the dive's GPS coordinates — see [Online Weather](Online-Weather).
 - **Gas** — tank and gas mix information, including oxygen and helium percentages, tank volume, and start/end pressures. You can draw on your saved [Tank Templates](Tank-Templates) if you have them.
+- **Photos** and **Marine Life** — add photos and the critters you saw from their own tabs, using the buttons on their cards. See [Dive Photos](Dive-Photos) and [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist).
 
 To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category. Make your changes and tap **Save** to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
 
-The depth-over-time profile chart (on the Overview tab) and the raw sample data table (on the **Samples** tab) both come from a dive computer and cannot be entered or edited by hand.
+The depth-over-time profile chart (on the Overview tab) and the raw sample data table (on the **Samples** tab, shown only when **Show Samples tab** is turned on in Settings → Dive Profile) both come from a dive computer and cannot be entered or edited by hand.
 
 ## Depth, duration, and computer fields
 
-The depth, duration, and dive computer fields can only be edited on dives you created manually. For dives imported from a computer or a file, these values come straight from the source and are locked to preserve their accuracy. Because you created this dive yourself, the extra **Dive Stats** and **Dive Computer** sections appear on the Overview edit sheet just for you.
+The depth, duration, and dive computer fields can only be edited on dives you created manually. For dives imported from a computer or a file, these values come straight from the source and are locked to preserve their accuracy. Because you created this dive yourself, the extra **Dive Stats** (**Max Depth**, **Avg Depth**, and **Duration (min)**) and **Dive Computer** (**Computer Name** and **Serial Number**) sections appear on the Overview edit sheet just for you.
+
+Duration is stored in whole minutes: a decimal entry is rounded to the nearest minute (for example, 45.9 becomes 46). An entry that can't be read, or that is negative or far too large, is ignored and the stored duration is kept.
 
 ## Entering values
 
 - Numeric fields accept both a period (`.`) and a comma (`,`) as the decimal separator, so you can type numbers the way you normally would.
 - Many fields show a clear (✕) button to quickly empty them.
+- A field you don't change keeps its stored value exactly when you save, even if it is shown rounded — editing one field never rounds the others.
 - Several fields offer autocomplete suggestions drawn from your existing dives — for example diver names, buddies, sites, and dive centres — so repeated entries are faster and stay consistent.
 
 ## Units
 
-Values are stored using the unit system active at the time you create the dive (metric or imperial), and each dive independently remembers its own stored unit for each of depth, temperature, pressure, volume, and weight. This stored unit cannot be changed after the dive exists, so mixing metric and imperial entries across your logbook is safe. Elsewhere in the app (the Overview and Site Details tabs, Statistics, and so on), values are always converted and shown in your current display-unit preferences; only the **edit sheet fields themselves** show and accept the dive's original stored unit, shown in the field label.
+When you create the dive, each of its units — depth, temperature, pressure, volume, and weight — is taken from your display-unit preference for that measurement at that moment (for example metres, °C, psi, litres and kg if that is how your preferences are set), and the dive remembers each one as its stored unit. This stored unit cannot be changed after the dive exists, so mixing metric and imperial entries across your logbook is safe. Elsewhere in the app (the Overview and Site Details tabs, Statistics, and so on), values are always converted and shown in your current display-unit preferences; only the **edit sheet fields themselves** show and accept the dive's original stored unit, shown in the field label.
 
 ## After saving
 

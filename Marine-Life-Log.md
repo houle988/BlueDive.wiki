@@ -1,69 +1,73 @@
 # Marine Life Log
 
-Opened from the **more options menu** (three-dot button) in the Dives tab toolbar (**Marine Life**). This is your personal catalogue of everything you've seen underwater, aggregated automatically from the marine life you tag on individual [dive entries](Dive-Detail-Overview-Tab).
+Every dive can record the marine life you saw on it. Each sighting is a species from your [species catalogue](Species-Catalogue-and-iNaturalist), with an approximate quantity. Your sightings feed the **Marine Life** tab, the species pages, the [dive filters](Filtering-Dives), the [Statistics dashboard](Statistics-Dashboard) and the [Diver Profile](Diver-Profile).
 
-## Overview statistics
+## The Marine Life tab of a dive
 
-At the top of the screen, three summary cards give you an at-a-glance picture of your marine life logging:
+Open a dive and select the **Marine Life** tab (orange, after **Photos**). The **Marine Life Seen** card shows the dive's sightings as a grid of cards, each with the species' image (or a grey placeholder with a fish), the species name, and its quantity in a bar at the bottom-left corner of the image. If the dive has none yet, the card shows "No fish saved."
 
-- **Species** — the number of distinct species you've recorded across all your dives.
-- **Sightings** — the total number of individual sighting records you've logged.
-- **Dives** — the number of dives on which you tagged at least one sighting.
+- Tap a card to open the species' page in a sheet. A sighting that is not in the catalogue opens **Link to Species** instead (see below).
+- Tap the quantity bar to change the quantity.
+- Tap the **minus** button, or press and hold a card, to enter editing mode, then tap the red minus badge on a card to remove the sighting. BlueDive asks you to confirm ("Remove … from this dive?").
+- The **Edit** button shows "Editing Not Available" on this tab: marine life is added and removed with the card's own buttons.
 
-These totals update automatically as you add, edit, or remove sightings, and they reflect whichever diver filter is currently active.
+Dives opened from the Marine Life tab or from a species page open directly on their **Marine Life** tab.
 
-## The species list
+## Adding marine life to a dive
 
-Below the summary cards, **All Species** lists every species you've logged. A counter beside the heading shows how many species are currently visible compared to the total (useful when a search is narrowing the list).
+Tap the **plus** button on the Marine Life Seen card to open the **Marine Life Seen** sheet. Every change applies at once, and the sheet stays open so you can log several critters in one go; tap **Done** when you're finished.
 
-Each row shows:
+- **On This Dive** lists the dive's sightings, each with its quantity menu and a remove button. Tap a sighting to change its species (**Change Species**) or, for a sighting not in the catalogue, to link it (**Link to Species**).
+- **Add a Species** — type in the search field to find a catalogue species by any of its names, then tap it to add it to the dive (with a quantity of **Single**). If the dive already has a sighting not in the catalogue recorded under one of the species' names, that sighting is linked to the species instead of a new one being added. If the name isn't in your catalogue, tap **Add "…" to the catalogue** to create the species and add it in one step; you can complete its details later from its page.
+- **Recently Seen** — while the search field is empty, up to eight species from your ten most recent other dives are offered, so the critters you see often are one tap away.
 
-- The species name.
-- The number of dives on which you've seen it, plus the month and year you last spotted it.
-- An abundance summary describing how many of each quantity you recorded (for example, "3× Abundant · 1× Few").
-- A highlighted count badge showing the number of distinct dives on which the species appears. This dive count — not the raw number of sightings — is the primary ranking metric.
+Species already on the dive are not offered again.
 
-Species are ordered so the ones you've encountered on the most dives appear first. When two species were seen on the same number of dives, the one with more total sightings ranks higher, and ties beyond that are broken alphabetically. The top-ranked species is marked with a distinctive coloured icon.
+## Quantities
 
-## Abundance categories
-
-When you tag marine life on a dive, each sighting is recorded with an abundance category rather than an exact headcount. The categories follow the REEF-style ranges:
+Each sighting is recorded with an approximate quantity rather than an exact headcount, using REEF-style ranges:
 
 - **Single** — exactly one seen.
 - **Few** — 2 to 10 seen.
 - **Many** — 11 to 100 seen.
 - **Abundant** — more than 100 seen.
 
-The abundance summary on each species row tallies how many times you recorded each category, listed from the largest range down to the smallest.
+The quantity menu shows each range on one line (for example "Few · 2 to 10"). If a sighting was imported with an exact count, choosing its current range again keeps that count.
 
-## Searching
+## Linking and changing species
 
-Use the search field to quickly narrow the species list. It's a plain live filter — as you type, only matching species stay visible — and a clear button lets you reset the field. If nothing matches, the list shows "No matches". This is different from the autocomplete suggestions you get when tagging marine life on a dive or when using species as a [filter](Filtering-Dives), which suggest species as you type rather than just filtering a visible list.
+Tap a sighting in the Marine Life Seen sheet (or a card not in the catalogue) to open **Link to Species** or **Change Species**. The sheet shows the current species (or the name the sighting was **Recorded As**), its **Quantity**, and a search field that starts from the recorded name.
 
-## Viewing the dives for a species
+- **Change Species** corrects a wrong pick on this sighting only.
+- **Link to Species** links a sighting not in the catalogue. When other dives have sightings with the same name, BlueDive asks you to confirm, then links all of them, so the name is recognized everywhere — including in later imports. The species keeps the name as one of its other names.
 
-Tap any species to open a list of every dive on which you saw it. For each dive you'll see:
+Linking keeps the name the sighting was recorded under; only the species it belongs to changes.
 
-- The date and time of the dive.
-- The dive site name.
-- The maximum depth reached, shown in your preferred units.
-- The dive duration.
+## Sightings not in the catalogue
 
-Tapping a dive in this list takes you straight to its full [dive detail](Dive-Detail-Overview-Tab). Close the list to return to the species catalogue.
+Sightings imported from another app or a dive file, or recorded with an earlier version of BlueDive, keep the name they were recorded with. They are shown on the dive under that name and are marked **Not in the catalogue** in lists.
 
-## Filtering by diver
+- Imports don't create species from sighting names on their own: a sighting is linked to an existing species when its name matches one of the species' names (ignoring capitals). BlueDive dive files can also bring their species with them — see [Importing Dives From a File](Importing-Dives-From-File).
+- To link all of them at once, use the banner on the Marine Life tab ("… names are not in the catalogue.") with **Add to Catalogue…**, or **…** → **Build Catalogue from Sightings**. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist#sightings-not-in-the-catalogue).
 
-A diver filter is available in the toolbar. Selecting a diver limits every part of this screen — the summary statistics, the species list, and the per-species dive lists — to that diver's dives. If the selected diver has no dives, the screen names them directly (for example "No Dives for Anna").
+## Names shown on a dive
 
-## Empty state
+A sighting linked to the catalogue shows its species' current name, so renaming a species in the catalogue updates every dive it was seen on. The name the sighting was recorded under is never changed: it is still used by the dive search and filters, the map and exports.
 
-Until you start tagging sightings, the species list shows "No marine life recorded". Begin tagging marine life on your dive entries and this catalogue fills in automatically.
+## Marine life and photos
 
-## Related information
+Species can also be linked to individual photos, from the photos' keywords or by hand in the photo viewer. When you link a species to a photo, you can add it to the photo's dive at the same time. See [Dive Photos](Dive-Photos#species-found-in-photos).
 
-The data collected here also feeds the **Most Observed Creatures** ranking shown on the [Diver Profile](Diver-Profile) — note that ranking counts total sighting records, which is a different metric from this page's own species list, which ranks by number of distinct dives.
+## Where your sightings are used
+
+- **Marine Life tab and species pages** — your catalogue, with encounters, photos, a distribution map and notes for each species. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist).
+- **Dive filters** — the **Marine life** section of the filter sheet. See [Filtering Dives](Filtering-Dives).
+- **Statistics and Diver Profile** — species counts, species goals and **Most Observed Creatures** count a linked sighting as its catalogue species, so two spellings linked to the same species are counted once. Note that **Most Observed Creatures** on the [Diver Profile](Diver-Profile) ranks species by total sightings, while the Marine Life tab ranks them by the number of distinct dives.
 
 ## Related pages
+- [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)
+- [Dive Photos](Dive-Photos)
 - [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)
 - [Filtering Dives](Filtering-Dives)
 - [Diver Profile](Diver-Profile)
+- [Statistics Dashboard](Statistics-Dashboard)

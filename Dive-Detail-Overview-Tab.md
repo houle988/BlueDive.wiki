@@ -1,6 +1,12 @@
 # Dive Detail — Overview Tab
 
-Tapping a dive in your logbook opens its Dive Detail view, organised into tabs. The **Overview** tab (chart-line icon) is the default landing tab and gives you a complete summary of the dive at a glance.
+Tapping a dive in your logbook opens its Dive Detail view, organized into tabs. The **Overview** tab (chart-line icon) is the default landing tab and gives you a complete summary of the dive at a glance.
+
+## The tab bar
+
+The tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Photos**, **Marine Life**, and **Samples**. The **Samples** tab is hidden unless you turn on **Show Samples tab** in **Settings → Dive Profile** (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
+
+When the tab bar is wider than the screen (typically on iPhone), a translucent arrow appears on each edge that still has hidden tabs, and the tabs beneath it fade out. Tap an arrow to bring the next hidden tab into view — this scrolls the bar without changing the tab you're viewing. Selecting a tab, or opening a dive directly on a later tab (for example **Marine Life**, from a species page), centres that tab in the bar. When every tab fits, as is usual on iPad and Mac, no arrows are shown.
 
 ## Moving between dives
 
@@ -8,12 +14,15 @@ When you open a dive from your logbook, you can move to the previous or next div
 
 The dive number and site name shown at the top always reflect the dive you are currently viewing.
 
+**On Mac:** use the **Previous dive** and **Next dive** arrow buttons in the toolbar instead of swiping. See [BlueDive on Mac](BlueDive-on-Mac).
+
 ## Header and dive profile
 
-The top card summarises the dive and shows its depth profile:
+The top card summarizes the dive and shows its depth profile:
 
-- **Dive number and site name**, followed by the date and time and the location (site and country).
+- **Dive number and site name**.
 - A **duration badge** (green) showing the total dive time, and, when applicable, a **surface interval badge** (orange) showing the time since your previous dive.
+- The **location and country** of the dive (or "Unknown location" when neither is set), followed by the **date and time**.
 - A **star rating** (out of five) for the dive, shown in the top-right corner.
 - The **depth profile chart** — depth plotted over time.
 
@@ -24,9 +33,11 @@ When your dive includes recorded profile data from a dive computer, the depth li
 
 Points where you switched gas are marked along the depth line (labelled **G1**, **G2**, and so on).
 
+**On Mac:** the chart grows with the window height, and the metric buttons and the legend fit on one line when the window is wide enough.
+
 ### Extra metric overlays
 
-Depth is always shown, and the legend beneath the chart always includes its ascent-rate colour key (Normal/Fast/Dangerous), regardless of which extra metric is active. Buttons above the chart let you add **one** extra metric at a time as a second line sharing the same plot — **Temperature**, **Pressure**, or **NDL** each drawn as its actual recorded curve and named in the legend with its recorded range (lowest to highest), read against its own scale on the right-hand axis — or **PPO₂**, whose legend entry instead names a fixed 0–2 bar scale rather than a recorded range (see below). Turning one on turns the others off. On smaller screens or at larger text sizes, long button labels shorten automatically — **Temperature** becomes **Temp.** and **Pressure** becomes **Press.**
+Depth is always shown: the first button above the chart, **Depth**, stays on and can't be turned off, and a note beneath the buttons reads "Depth is always displayed on the chart". The legend beneath the chart always includes the depth line's ascent-rate colour key (Normal/Fast/Dangerous), regardless of which extra metric is active; it also lists **Gas switch** when the dive has gas changes, and the Deco entries described below when Deco is shown. The other buttons let you add **one** extra metric at a time as a second line sharing the same plot — **Temperature**, **Pressure**, or **NDL** each drawn as its actual recorded curve and named in the legend with its recorded range (lowest to highest), read against its own scale on the right-hand axis — or **PPO₂**, whose legend entry instead names a fixed 0–2 bar scale rather than a recorded range (see below). Turning one on turns the others off. The metric you choose is remembered and applies to every dive's chart. A button is dimmed when the dive has no data for it. On smaller screens or at larger text sizes, long button labels shorten automatically — **Depth** becomes **Prof.**, **Temperature** becomes **Temp.** and **Pressure** becomes **Press.**
 
 ### PPO₂ overlay
 
@@ -43,11 +54,15 @@ For CCR dives with per-sensor O₂ data, the chart shows one coloured line per s
 
 ### Deco overlay
 
-A separate **Deco** button — available when the dive recorded decompression data — shades any decompression-obligation periods with a translucent orange band and marks each mandatory stop with an orange diamond. Because it is background shading rather than a line, Deco can be shown alongside whichever metric you have selected.
+A separate **Deco** button — available when the dive recorded decompression data — shades any decompression-obligation periods with a translucent orange band and marks each mandatory stop with an orange diamond. The legend names the band **Deco ceiling** or **Deco obligation** and the diamonds **Mandatory stop**. Because it is background shading rather than a line, Deco can be shown alongside whichever metric you have selected.
 
-For dive computers that report a decompression ceiling at every sample, the band continuously grows and shrinks through the ascent to show exactly how your decompression obligation evolves, rather than just marking the next stop. Dive computers that only report discrete stop events instead get the previous full-height band. The chart tooltip shows the current ceiling depth and a "Stop" label for the next mandatory stop while you drag across the chart.
+For dive computers that report a decompression ceiling at every sample, the band continuously grows and shrinks through the ascent to show exactly how your decompression obligation evolves, rather than just marking the next stop. Dive computers that only report discrete stop events get a full-height band instead. The chart tooltip shows the current ceiling depth and a "Stop" label for the next mandatory stop while you drag across the chart.
 
-If a stop's obligation cleared before you actually reached that depth, its diamond marker can be hidden with **Hide early-cleared decompression stops** in **Settings → Dive Profile** (see [Settings Overview](Settings-Overview)); this is off by default and works immediately on your existing dives. The continuous ceiling band itself, and its ceiling-depth readout in the tooltip, need per-sample ceiling data that older imports don't have — dives imported before this feature shipped will only show the continuous band after being reimported (from file or via Bluetooth sync); until then they keep showing the previous full-height band. No dive data is lost or altered either way.
+If a stop's obligation cleared before you actually reached that depth, its diamond marker can be hidden with **Hide early-cleared decompression stops** in **Settings → Dive Profile** (see [Settings Overview](Settings-Overview)); this is off by default and works immediately on your existing dives. The continuous ceiling band itself, and its ceiling-depth readout in the tooltip, need per-sample ceiling data. A dive imported with an older version of BlueDive may not have it; such a dive shows the full-height band until you reimport it (from file or via Bluetooth sync). No dive data is lost or altered either way.
+
+### Photos on the profile
+
+A **Photos** button above the chart shows or hides the photos taken during the dive on the profile, each placed at the moment it was taken; it is dimmed when none of the dive's photos falls within the profile. Like **Deco**, it works alongside whichever metric you have selected. It is the same switch as **Show photos on the profile** in **Settings → Dive Profile**, so changing one changes the other. See [Dive Photos](Dive-Photos).
 
 Manually entered dives have no recorded profile, so the chart doesn't appear for them.
 
@@ -90,13 +105,7 @@ This section lists the people and details associated with the dive:
 
 Each entry shows a dash when it hasn't been filled in.
 
-## Photos
-
-Photos attached to the dive appear here in a horizontal strip:
-
-- Tap the plus button to open the import menu, then choose **Apple Photos** to pick from your photo library or **Import from Files** to select image files directly. Up to ten photos can be added per batch.
-- Tap a photo to open it in a full-screen viewer. Swipe left or right to browse all the dive's photos. Use the share button to save or send the current photo, and the trash button to delete it.
-- Tap the minus button, or press and hold a photo, to enter editing mode and remove individual photos with the red minus badge.
+**On Mac:** in a wide window, this card is laid out in two columns.
 
 ## Equipment Used
 
@@ -105,17 +114,18 @@ The gear you tagged to this dive appears as a row of cards, each showing the ite
 - Tap the plus button to add equipment from your gear list.
 - If you have created gear groups, a tray button lets you quickly apply a whole group to the dive at once. Items already on the dive are skipped, so nothing is duplicated.
 - Tap a gear card to open its detail and service information.
-- Tap the minus button, or press and hold a card, to enter editing mode and remove items.
+- Tap the minus button (or, on iPhone and iPad, press and hold a card) to enter editing mode and remove items.
 
 When no equipment has been recorded, the section shows a placeholder inviting you to add some.
 
-## Marine Life Seen
+## Photos and marine life
 
-Species logged for this specific dive appear as chips showing the name and an abundance band (**Single**, **Few**, **Many**, or **Abundant** — see [Marine Life Log](Marine-Life-Log) for the exact ranges), not a raw sighting count:
+Photos and the marine life seen on the dive each have their own tab, after **Gas**:
 
-- Tap the plus button to add a sighting, entering a name and choosing a quantity.
-- Tap a chip to edit that sighting.
-- Tap the minus button, or press and hold a chip, to enter editing mode and remove sightings.
+- **Photos** — the dive's photos in a grid, with buttons to add and remove photos and a full-size viewer. See [Dive Photos](Dive-Photos).
+- **Marine Life** — the species seen on the dive as cards, with their quantity, and a sheet to add several critters from your species catalogue at once. See [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist).
+
+The pencil button on these two tabs shows **Editing Not Available**, because photos and marine life are added and removed with the buttons on their own cards.
 
 ## Notes
 
@@ -123,7 +133,7 @@ The last card shows any free-text notes you recorded for the dive. It displays a
 
 ## Editing
 
-Use the pencil button at the top of the view to open the edit sheet for the Overview tab, where the fields shown here can be changed. These are the same fields available when [adding a dive manually](Adding-a-Dive-Manually). Photos, equipment, and marine life are managed directly from their sections using the plus and minus controls described above.
+Use the pencil button at the top of the view to open the edit sheet for the Overview tab, where the fields shown here can be changed. These are the same fields available when [adding a dive manually](Adding-a-Dive-Manually). Equipment is managed directly from its section using the plus and minus controls described above, and photos and marine life from their own tabs.
 
 ### Editing the date and time
 
@@ -141,4 +151,7 @@ When you save a date, time, or diver-name change, BlueDive recalculates surface 
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Detail — Gas Tab](Dive-Gas-Tab)
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
+- [Dive Photos](Dive-Photos)
+- [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist)
 - [Exporting a Dive](Exporting-a-Dive)
+- [BlueDive on Mac](BlueDive-on-Mac)

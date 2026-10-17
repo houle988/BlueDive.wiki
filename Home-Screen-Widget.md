@@ -1,6 +1,6 @@
 # Home Screen Widget
 
-BlueDive includes four home-screen widgets, so you can start a new dive or check your stats without opening the app. Add them from your device's widget gallery like any other widget.
+BlueDive includes four widgets, so you can start a new dive or check your stats without opening the app. On iPhone and iPad, add them to your Home Screen from the widget gallery like any other widget. On a Mac, add them to your desktop or to Notification Centre from the macOS widget gallery (for example, Control-click the desktop and choose **Edit Widgets**).
 
 ## Small widgets
 
@@ -25,9 +25,9 @@ BlueDive includes four home-screen widgets, so you can start a new dive or check
 
 Some widgets let you choose which diver they display:
 
-1. Touch and hold the widget on your home screen.
-2. Choose **Edit Widget**.
-3. Tap the **Diver** option and pick a specific diver, or choose **All Divers** to see combined totals.
+1. Touch and hold the widget on your Home Screen (on a Mac, Control-click the widget).
+2. Choose **Edit Widget** (on a Mac, the edit command named after the widget).
+3. Choose the **Diver** option and pick a specific diver, or choose **All Divers** to see combined totals.
 
 The Dive Count and Diver Stats widgets both support this. The Manual Dive and Bluetooth Dive widgets have no options, since they simply open the app.
 
@@ -48,3 +48,4 @@ The widgets read from a shared store rather than the app's private database dire
 - [Adding a Dive Manually](Adding-a-Dive-Manually)
 - [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync)
 - [Statistics Dashboard](Statistics-Dashboard)
+- [BlueDive on Mac](BlueDive-on-Mac)

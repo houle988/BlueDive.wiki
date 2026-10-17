@@ -1,14 +1,16 @@
 # First Time Opening the App
 
-When you launch BlueDive for the first time after installing it, a launch animation plays, followed by two screens before you reach the main app: an **Important Notice** (the disclaimer) and a short **Welcome Tour**. This page explains what each screen does and what to expect.
+When you launch BlueDive for the first time after installing it, a launch animation plays, followed by two screens before you reach the main app: an **Important Notice** (the disclaimer) and a short **Welcome Tour**. BlueDive then asks two quick questions about its optional online services. This page explains what each step does and what to expect.
+
+These steps are the same on iPhone, iPad and Mac. On iPhone and iPad the notice and the tour fill the screen; on Mac they open as sheets in the main window.
 
 ## Intro Animation
 
-The first time you open BlueDive, a short animated sequence plays before anything else appears. You can replay it anytime from **Settings → About → Intro Animation**.
+The first time you open BlueDive, and again the first time you open it after each update, a short animated sequence plays before anything else appears. To skip it, tap **Skip** — in the top-right corner on iPhone and iPad, or in the bottom-right corner of the window on Mac. You can replay it anytime from **Settings → About → Intro Animation**.
 
 ## Important Notice (Disclaimer)
 
-The very first screen you see is titled **Important Notice**, with the subtitle **Please read before continuing**. It also shows the current app version so you always know which version of the notice you are agreeing to.
+After the animation, the first screen you see is titled **Important Notice**, with the subtitle **Please read before continuing**. It also shows the current app version and build number (for example "Version 2.0-45") so you always know which version of the notice you are agreeing to.
 
 The notice covers three key points:
 
@@ -24,13 +26,13 @@ To continue into the app you must acknowledge the notice:
 2. Tick the checkbox labelled **I understand that BlueDive is a dive log only and not a dive planning tool**.
 3. Tap **Continue**.
 
-The **Continue** button stays greyed out and unavailable until the checkbox is ticked. This screen cannot be swiped away or dismissed by tapping outside it, so ticking the box and tapping **Continue** is the only way forward.
+The **Continue** button stays greyed out and unavailable until the checkbox is ticked. This screen cannot be swiped away or dismissed by tapping outside it, so ticking the box and tapping **Continue** is the only way forward. On Mac, you can click anywhere on the checkbox row to tick it.
 
 ### When the notice appears again
 
 The Important Notice appears the first time you open the app, and it reappears whenever you update BlueDive to a new version. This ensures you review the current notice after each update. As long as you stay on the same version, you will not see it again after accepting it once.
 
-You can also review it anytime from **Settings → About → Disclaimer**. When reopened this way, it's just for reference — a **✕** button appears and the sheet can be swiped away without ticking the checkbox again.
+You can also review it anytime from **Settings → About → Disclaimer**. When reopened this way, it's just for reference — a close button appears and the sheet can be closed (or swiped away on iPhone and iPad) without ticking the checkbox again.
 
 ## Welcome Tour
 
@@ -39,7 +41,7 @@ Once you have accepted the notice, a five-page **Welcome Tour** introduces you t
 ### The five pages
 
 1. **Welcome to BlueDive** — Your modern personal dive logbook. Learn the ways to get dives in:
-   - **Import Formats** — Import from BlueDive XML, MacDive XML, UDDF, or Garmin FIT files; all major dive log formats are supported.
+   - **Import Formats** — Import dives from dive log files, such as BlueDive, MacDive and Subsurface XML, UDDF and Garmin FIT (see [Importing Dives From a File](Importing-Dives-From-File)).
    - **Bluetooth Sync** — Connect directly to your dive computer via Bluetooth to download dives wirelessly.
    - **Manual Entry** — Log dives manually with full control over date, depth, duration, and all details.
 
@@ -54,18 +56,20 @@ Once you have accepted the notice, a five-page **Welcome Tour** introduces you t
    - **Search & Filters** — Search by site, buddy, country, or tag, and filter by year, depth, gas type, rating, and more.
    - **Merge Dives** — Combine duplicate dive entries into a single, complete record.
    - **Marine Sightings** — Log fish and marine life spotted during each dive.
+   - **Online Weather** — BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. You can change this anytime in Settings → Online Services.
+   - **Species Catalogue** — BlueDive can fill in a species' classification (kingdom to species), common names, Wikipedia summary and a Creative Commons photo from iNaturalist. Only the species name is sent, when a species is created, edited or looked up. You can change this anytime in Settings → Online Services.
 
 4. **Track Your Gear** — Equipment, tanks, and certifications:
    - **Equipment** — Track your gear with service dates and get automatic maintenance reminders.
    - **Gear Groups** — Organize equipment into groups, such as a tropical kit or a cold water setup.
-   - **Tank Templates** — Save your favorite tank configurations for quick reuse.
+   - **Tank Templates** — Save your favourite tank configurations for quick reuse.
    - **Certifications** — Store diving certifications and get expiry alerts.
    - **Diving Insurance** — Store your dive insurance policies and keep renewal dates at hand.
 
 5. **Your Data, Your Way** — Sync, export, and personalize:
    - **iCloud Sync** — Your dives sync automatically across all your Apple devices.
    - **Export Anytime** — Export your logbook to XML, UDDF, or PDF format whenever you need.
-   - **Home Screen Widgets** — Add BlueDive widgets to your home screen for quick access to your recent dives and dive stats.
+   - **Home Screen Widgets** — Add BlueDive widgets to see your dive count and diver stats at a glance, and to start adding a dive with one tap (see [Home Screen Widget](Home-Screen-Widget)).
    - **Diver Profile** — Keep your diver info, emergency contacts, and insurance details handy.
    - **Settings** — Choose your units (metric or imperial), appearance, language, and notification preferences.
    - **Documentation** — Guides, tips, and reference material (this wiki) to help you get the most out of BlueDive.
@@ -79,10 +83,19 @@ Controls at the bottom of the screen let you navigate the tour:
 - **Skip** jumps straight past the tour (available on every page except the last).
 - **Get Started** appears on the final page and takes you into the app.
 
-A row of page indicators shows how many pages there are and which one you are currently viewing, and the highlighted indicator moves as you go.
+A row of page indicators shows how many pages there are and which one you are currently viewing, and the highlighted indicator moves as you go. On iPhone and iPad you can also swipe sideways between pages; on Mac, use the buttons.
 
 Whether you tap through to **Get Started** or choose **Skip** at any point, the tour is marked as complete and will not appear again the next time you open the app.
 
+## Online Services Questions
+
+Right after the Welcome Tour, BlueDive asks two questions, one after the other. Both services are off unless you turn them on:
+
+1. **Fetch the weather online for your dives?** — BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. The coordinates and date are sent only when you fetch the weather online. See [Online Weather](Online-Weather).
+2. **Look up species on iNaturalist?** — BlueDive can fill in a species' classification, common names, Wikipedia summary and a Creative Commons photo from iNaturalist. Only the species name is sent. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist).
+
+Answer **Turn On** or **Not Now**. Each question is asked only once, and never when that service is already on. You can change either choice anytime in **Settings → Online Services**. If you update from a version of BlueDive that did not offer these services, the questions appear once on the first launch after updating. They are not asked when BlueDive was opened with a file or from a widget, and they wait until a screen opened from a reminder is closed.
+
 ## After the Welcome Tour
 
-Once you have accepted the Important Notice and finished or skipped the Welcome Tour, you land on the main app and can start logging dives. Neither screen appears again automatically — the Important Notice returns only when you update BlueDive to a newer version — but you can replay the Welcome Tour anytime from **Settings → About → Welcome Tour**.
+Once you have accepted the Important Notice, finished or skipped the Welcome Tour, and answered the online services questions, you land on the main app and can start logging dives. The Welcome Tour does not appear again automatically; the intro animation and the Important Notice return only after you update BlueDive. You can replay the Welcome Tour anytime from **Settings → About → Welcome Tour**.

@@ -1,15 +1,17 @@
 # Settings Overview
 
-The **Settings** screen is where BlueDive's app-wide preferences live, separate from per-dive or per-gear data. Open it from the app to change how information is displayed, manage reminders, back up your data, and control iCloud sync. Close the screen at any time using the **Close** button.
+The **Settings** screen is where BlueDive's app-wide preferences live, separate from per-dive or per-gear data. Open it with the gear button at the top left of any tab to change how information is displayed, manage reminders, choose online services, back up your data, and control iCloud sync. Close the screen at any time using the **Close** button.
 
-Settings is organised into dedicated pages — **Appearance**, **Units of Measure**, **Bluetooth Import**, **Notifications**, **Dive Sequence**, **Dive Profile**, **iCloud**, and **Data Management** — each with a card-based layout. Tap a page to open it, and use the back button to return.
+Settings is organized into dedicated pages — **Appearance & Language**, **Units of Measure**, **Bluetooth Import**, **Notifications**, **Dive Sequence**, **Dive Profile**, **iCloud**, **Online Services**, and **Data Management** — each with a card-based layout, followed by an **About** section. Tap a page to open it, and use the back button to return. The **Appearance & Language** row shows the language and theme currently in use (for example "English · Dark"), and the **Units of Measure** row shows your depth, pressure and temperature units (for example "m · bar · °C").
+
+**On Mac:** you can also open Settings from the menu bar with **BlueDive → Settings…** (**⌘,**). Every Settings page has its own close button, and **Escape** closes Settings from any page. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Sections
 
-### Appearance
-Control how BlueDive looks and which language it uses.
-- **Theme** — choose **System** to follow your device's appearance, or override with **Light** or **Dark**.
+### Appearance & Language
+Control which language BlueDive uses and how it looks.
 - **Language** — choose **System** to follow your device's language, or override with **English**, **Français**, **Deutsch**, or **Nederlands**.
+- **Theme** — choose **System** to follow your device's appearance, or override with **Light** or **Dark**.
 
 Switching either setting to or from **System** closes the Settings screen so the new choice can be applied. See [Appearance & Language](Appearance-and-Language) for details.
 
@@ -25,9 +27,12 @@ See [Units & Preferences](Units-and-Preferences) for more.
 
 ### Bluetooth Import
 Fine-tune how dives imported from a dive computer are handled.
-- **Filter unused tanks** — some dive computers report every configured gas slot even when only one was used during the dive. When enabled, these phantom tanks are filtered out. Turn it off if you carry configured-but-unused tanks such as a pony bottle or bailout.
+- **Filter unused tanks** — off by default. Some dive computers report every configured gas slot even when only one was used during the dive. When enabled, these phantom tanks are filtered out. Turn it off if you carry configured-but-unused tanks such as a pony bottle or bailout.
 - **Sync Fingerprints** — view and edit the sync fingerprints your dive computers use to track which dives have already been imported.
-- **BLE Diagnostic Logging** — off by default. Turn it on before connecting to a dive computer and BlueDive records everything it exchanges with the device, so a failed or misbehaving sync can be troubleshooted. Afterwards, **Save Diagnostic Log** (also offered on the sync error screen) shares the file the same way you save an XML export, and **Clear Diagnostic Logs** removes saved logs; only the five most recent are kept automatically. It turns itself off 24 hours after you enable it and has no effect while off — leave it off for normal use. See [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync).
+- **Export Fingerprints** / **Import Fingerprints** — save the fingerprints to a file, or import a file to add the dive computers that are not stored yet (for example on a new device).
+- **BLE Diagnostic Logging** — off by default. Turn it on before connecting to a dive computer and BlueDive records everything it exchanges with the device, so you can troubleshoot a failed or misbehaving sync. It turns off automatically 24 hours after you enable it and records nothing while off — leave it off for normal use.
+  - **Save Diagnostic Log** — appears once a log has been recorded and saves the most recent log to a file, the same way you save an XML export (a save panel on Mac). It is also offered on the sync error screen.
+  - **Clear Diagnostic Logs** — appears while saved logs exist and deletes them all. Only the five most recent logs are kept automatically. See [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync).
 
 See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more.
 
@@ -43,32 +48,51 @@ Reminders are updated automatically whenever your data changes. If notifications
 ### Dive Sequence
 Keep each diver's dive numbers and surface intervals accurate.
 - **Recalculate surface intervals** — recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
-- **Renumber dives** — reassign each diver's dive numbers sequentially in date order, starting at 1. Useful after importing logs from several sources where numbers ended up out of sequence. Dives without a diver name are not affected, and you are asked to confirm first.
+- **Renumber dives** — reassign each diver's dive numbers sequentially in date order, starting at 1. Useful after importing logs from several sources where numbers ended up out of sequence. Dives without a diver name are not affected. You are asked to confirm first, and a confirmation appears when it finishes.
 - **Auto-update dive numbers** — off by default. When on, dive numbers and surface intervals are recalculated automatically whenever you add, delete, move, or change the date of a dive. Importing dives never triggers it, so run the two actions above after an import; when the toggle is off, use them whenever you're ready.
-- **Show database in Finder** — opens the folder containing your database files on a native Mac build. This is not present in the current "Designed for iPad" Mac experience or on iPhone/iPad.
+- **Show database in Finder** — Mac only. Opens the folder containing your database files in Finder.
 
 ### Dive Profile
-Control how the dive profile chart displays decompression stops.
+Control what the dive profile chart, the dive details and the dive list show.
 - **Hide early-cleared decompression stops** — off by default. Sometimes a dive computer predicts a mandatory decompression stop but clears the obligation before you actually reach that depth. When this is turned on, the orange diamond marker for such a stop is hidden — on the dive profile chart, its tooltip and legend, and in the PDF logbook export. The shaded decompression-ceiling band and the **Deco** chart overlay itself are unaffected; only the mandatory-stop diamonds are filtered. This requires a dive with per-sample decompression data (Bluetooth sync, Garmin FIT, Subsurface XML, or BlueDive XML imports); MacDive and UDDF imports never carry this data.
+- **Show photos on the profile** — on by default. Each photo taken during the dive appears on the profile chart at the moment it was taken, at the depth recorded by your dive computer. Tap a thumbnail to open the photo. See [Dive Photos](Dive-Photos).
+- **Show Samples tab** — off by default. When on, the dive details show a **Samples** tab with the raw data recorded by your dive computer at each sample point. Long dives can take a moment to display in full. See [Dive Detail — Samples Tab](Dive-Samples-Tab).
+- **Search dive notes** — off by default. When on, the dive list search also looks in each dive's notes, ignoring capitals and accents. With a large logbook, search results can take a moment longer to appear. See [The Main Screen](The-Main-Screen).
+- **Show profile preview in dive list** — Mac only, on by default. Shows the profile chart of the selected dive above the dive list: click a dive to select it, double-click it or press Return to open it. When off, a click opens the dive. You can also switch it with **View → Show Profile Preview** (**⇧⌘P**). See [BlueDive on Mac](BlueDive-on-Mac).
 
 ### iCloud
 Manage syncing your dive data across your devices.
 - **iCloud account** — shows the current status of your iCloud account (for example, signed in, no account, restricted, or temporarily unavailable).
-- **iCloud sync** — turn syncing of your dive data across devices on or off.
+- **iCloud sync** — on by default. Turn syncing of your dive data across devices on or off.
 - **Export Sync Log** — appears when iCloud sync is enabled. Exports a plain-text file containing the past 15 minutes of sync activity, along with a snapshot of network status, RAM, and CPU at the time of export. Useful when troubleshooting sync issues.
 
 Changes to the iCloud sync setting take effect after you restart the app. If sync is enabled but no iCloud account is available, BlueDive stores your data locally until you sign in and shows a warning to that effect. See [iCloud Sync](Data-Backup-iCloud-Sync) for more.
 
+### Online Services
+Choose whether BlueDive may use two optional online services. Both are off by default; BlueDive asks about each one once, after the Welcome Tour (see [First Time Opening the App](First-Time-Opening-the-App)).
+- **Fetch weather online** — off by default. BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. The coordinates and date are sent only when you fetch the weather online.
+- **Update Weather for All Dives** — fetches the weather online for every dive with GPS coordinates, for example after importing your logbook. Available only while **Fetch weather online** is on. See [Online Weather](Online-Weather).
+- **Look up species on iNaturalist** — off by default. BlueDive can fill in a species' classification (kingdom to species), common names, Wikipedia summary and a Creative Commons photo from iNaturalist. Only the species name is sent, when a species is created, edited or looked up. The following options are available only while it is on:
+  - **Common names language** — the language of the common names fetched from iNaturalist; **App language** (the default) follows BlueDive's language.
+  - **Use iNaturalist common names** — on by default. When a species is linked, iNaturalist's common name becomes its name and the name it had is kept in Other Names. When off, species keep the names they were given.
+  - **Use another Creative Commons photo** — on by default. When a species' main iNaturalist photo can't be used (all rights reserved), its first Creative Commons photo is used instead.
+  - **Update Species from iNaturalist** — opens a page to look up every species in your catalogue that has a scientific name and is not linked to iNaturalist yet, to look again for species iNaturalist did not find, and to fetch the common names of linked species in your chosen language.
+
+See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist) for more.
+
 ### Data Management
 Back up, reset, or erase your app data.
-- **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet appears so you can choose where to store the file. See [Backing Up Your Data](Data-Backup-iCloud-Sync).
+- **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet (a save panel on Mac) appears so you can choose where to store the file. See [Backing Up Your Data](Data-Backup-iCloud-Sync).
+- **Convert photos** — converts photos added with earlier versions of BlueDive: each photo gets its own record with a thumbnail and its capture time, and photos taken during a dive appear on its profile. The images are not changed. You are asked to confirm first; with many photos it can take a while, so keep BlueDive open until it finishes. See [Dive Photos](Dive-Photos).
 - **Reset preferences** — return all preferences to their default values. Your dives, gear, and other data are not affected. You are asked to confirm first.
 - **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, watch the cloud icon on the main screen and wait for iCloud to finish uploading the deletion before closing the app yourself.
+
+A backup, a photo conversion and an erase can't run at the same time; the other two buttons are unavailable while one of them is running. A photo conversion or an erase keeps running if you close the Data Management page, while a backup in progress is cancelled.
 
 See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 
 ### About
-- **About BlueDive** — version, contributors, and acknowledgements.
+- **About BlueDive** — version and build number, the BlueDive website and support contact, a link to this documentation, contributors, and acknowledgements (libdivecomputer, LibDC-Swift, Open-Meteo and iNaturalist).
 - **Disclaimer** — review the safety disclaimer shown on first launch.
 - **Welcome Tour** — replay the feature walkthrough shown on first launch (see [First Time Opening the App](First-Time-Opening-the-App)).
 - **Intro Animation** — replay the animation shown the first time you opened BlueDive.
@@ -78,6 +102,9 @@ See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 - [Units & Preferences](Units-and-Preferences)
 - [Appearance & Language](Appearance-and-Language)
 - [Notifications & Reminders](Notifications-and-Reminders)
+- [Online Weather](Online-Weather)
+- [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)
 - [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)
 - [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
 - [Resetting Preferences & Erasing Data](Reset-and-Erase-Data)
+- [BlueDive on Mac](BlueDive-on-Mac)

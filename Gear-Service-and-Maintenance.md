@@ -14,18 +14,18 @@ Records are displayed in reverse-chronological order. Once at least one record h
 ## Logging a service
 
 1. Open the gear item from the Equipment tab.
-2. Tap **Mark as Serviced** from the status banner or the menu in the top-right corner — or tap the **+** button in the **Maintenance History** section header, which opens the same form (its accessibility label reads "Add Service Record").
+2. Tap **Mark as Serviced** from the status banner or the menu in the top-right corner — or tap the **+** button in the **Maintenance History** section header, which opens the same **Log Service** form (its accessibility label reads "Add Service Record"). On the status banner, the button's second line reads **Reset Counters**; it opens this same form, and the item's usage statistics are kept (see [What's tracked](#whats-tracked)).
 3. Pick the **Service Date** (today or any past date).
-4. Enter a **Description** of the work done.
-5. Optionally enter a **Cost**.
-6. Optionally turn on **Schedule Next Service** and pick the next due date to start a new countdown.
+4. Enter a **Description** of the work done (optional).
+5. Optionally enter a **Cost**. If the amount can't be read as a number, "Invalid amount." appears and **Confirm** stays disabled until you correct or clear it.
+6. Optionally turn on **Schedule Next Service** and pick the next due date to start a new countdown. The date starts one year after the service date.
 7. Tap **Confirm**.
 
 The new record appears in Maintenance History, and **Last Maintenance** is updated to reflect the most recent service date across all records.
 
 ## Editing or deleting a record
 
-Tap any record in the Maintenance History list to open it in the edit sheet. You can update the date, description, and cost, then tap **Save**. To remove a record, open it and tap **Delete Record** — a confirmation dialog appears before the record is permanently removed.
+Tap any record in the Maintenance History list to open it in the edit sheet. You can update the date, description, and cost, then tap **Save**. The cost is shown with two decimals; if you save without changing it, the stored amount is kept exactly as it was. To remove a record, open it and tap **Delete Record** — a confirmation dialog appears before the record is permanently removed.
 
 ## Legacy notes
 
@@ -37,6 +37,9 @@ If a gear item was previously tracked with a single free-text maintenance note (
 - **Next Maintenance** — an optional date you can set either when logging a service (via **Schedule Next Service**) or directly from the item's Add/Edit Equipment screen (via **Set a maintenance reminder**). When set, BlueDive shows a countdown gauge and can send a reminder notification.
 - **Total Cost** — the sum of all record costs, shown once at least one record has a cost entered.
 - **Usage statistics** — total dives and total submerged time logged with the item. These reflect the item's entire history and are not reset when you log a service.
+- **Recent dives** — the five most recent dives the item was used on, each with its site, date, maximum depth, and duration (in the same "0h 42m" format as the dive list).
+
+**On Mac:** the item's screen pairs its sections side by side — the Next Maintenance gauge beside Usage Statistics, and Recent dives beside Maintenance & Notes. Gear with no next service date shows the **No Maintenance Scheduled** card and Usage Statistics one above the other at full width, and gear not yet used on any dive shows Maintenance & Notes at full width. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Status indicators
 
@@ -47,7 +50,7 @@ When the next service due date is within 30 days, or on or past that date, a hig
 
 When the due date is more than 30 days away, no banner appears, but the countdown gauge still shows the days remaining. If no next service date has been set, a **No Maintenance Scheduled** card appears instead.
 
-These statuses also feed into the counts shown on the [Equipment list](Equipment-Gear-List) — for example, "2 overdue, 1 due soon."
+These statuses also feed into the counts shown on the [Equipment list](Equipment-Gear-List) — for example, "2 overdue, 1 due soon." You can hide that list banner with its **X** button until the next time you open the app.
 
 ## Clearing all records
 

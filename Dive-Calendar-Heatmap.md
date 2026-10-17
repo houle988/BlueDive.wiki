@@ -7,20 +7,22 @@ Opened from the **more options menu** (three-dot button) in the Dives tab toolba
 The view focuses on a single year at a time and is organized top to bottom as follows:
 
 - **Year selector** at the top, with left and right arrows to move between years. The view opens on the current calendar year, even if it has no dives yet — use the arrows to jump to a year that does. The arrows themselves only ever jump to years that contain dives; an arrow is dimmed when there is no earlier or later year with dives to move to.
-- **Current streak** capsule (a flame icon and a day count), shown beside the year selector when you have an active streak of consecutive diving days ending today. It stays hidden when there is no active streak.
+- **Current streak** capsule (a flame icon and a day count, such as "1 day" or "12 days"), shown beside the year selector when you have an active streak of consecutive diving days ending today. It stays hidden when there is no active streak.
 - **Year summary** row with three totals for the selected year:
   - **Dives** — the number of dives logged that year.
-  - **Time** — total time underwater for the year, shown as minutes, or as hours and minutes once it reaches a full hour (for example, "1h 20m").
+  - **Time** — total time underwater for the year, shown as minutes, or as hours and minutes once it reaches a full hour (for example, "42min" or "1h 20min"), written in the app's language.
   - **Sites** — the number of distinct dive sites visited that year.
 - **Legend** explaining how to read the calendars (see below).
-- **Monthly calendars** for every month of the selected year, from January through December. Each month is shown as its own small calendar grid with weekday headers.
+- **Monthly calendars** for every month of the selected year, from January through December. Each month is shown as its own small calendar grid with weekday headers. Weeks start on Monday, and the weekend columns are tinted cyan.
+
+**On Mac:** the months are shown side by side, as many per row as fit at a readable width (usually two), and the year summary and legend share one line when there is room. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Reading a day cell
 
-Each day is a cell showing the day number. Days with no dives appear plain. Days with dives are filled with color, and the fill gets more intense as the day gets busier:
+Each day is a cell showing the day number. Days with no dives appear plain. Days with dives are filled with colour, and the fill gets more intense as the day gets busier:
 
-- A single shallow dive (under 20 metres, or under 20 feet for a dive imported in feet — the threshold currently compares the dive's raw stored depth without converting to metres) shows a lighter blue.
-- A single deeper dive (at or above that threshold) shows a stronger blue.
+- A single shallow dive shows a lighter blue.
+- A single deeper dive shows a stronger blue.
 - Two dives on the day show a light cyan.
 - Three or more dives on the day show a full cyan.
 
@@ -32,7 +34,7 @@ Inside each dive day, small markers indicate how many dives were logged: one to 
 
 The legend has two parts:
 
-- A **Less → More** color scale showing the shading levels, plus a swatch identifying the **Today** outline.
+- A **Less → More** colour scale showing the shading levels, plus a swatch identifying the **Today** outline.
 - A **dive-count key** showing what the dot and bar markers mean: one to four dots stand for one to four dives on a day, and a bar stands for five or more.
 
 ## Opening a day's dives

@@ -13,26 +13,26 @@ Once the master toggle is on, four additional reminder types appear, each with i
 ## Reminder types
 
 ### Equipment maintenance
-Labeled **Equipment maintenance**, on by default once notifications are enabled. This reminds you when a piece of gear is due for servicing, based on the service due dates you track in [Gear Service & Maintenance](Gear-Service-and-Maintenance).
+Labelled **Equipment maintenance**, on by default once notifications are enabled. This reminds you when a piece of gear is due for servicing, based on the service due dates you track in [Gear Service & Maintenance](Gear-Service-and-Maintenance).
 
 - A reminder is scheduled only for gear that has a next-service date set.
 - The reminder fires 30 days before the service date, at 9:00 AM.
 - If a service date is already less than 30 days away or has passed, a catch-up reminder is scheduled for the next 9:00 AM instead of the usual 30-day-out one (see [Late additions and overdue items](#late-additions-and-overdue-items) below).
 
 ### Certification expiration
-Labeled **Certification expiration**, on by default once notifications are enabled. This reminds you before a certification lapses, based on the expiration dates you track in [Certifications](Certifications).
+Labelled **Certification expiration**, on by default once notifications are enabled. This reminds you before a certification lapses, based on the expiration dates you track in [Certifications](Certifications).
 
 - A reminder fires 30 days before a certification's expiration date, at 9:00 AM.
 - Certifications without an expiration date do not generate a reminder.
 
 ### Insurance expiration
-Labeled **Insurance expiration**, on by default once notifications are enabled. This reminds you before a dive insurance policy lapses, based on the end dates you track in [Diving Insurance](Diving-Insurance). It works just like the certification reminder.
+Labelled **Insurance expiration**, on by default once notifications are enabled. This reminds you before a dive insurance policy lapses, based on the end dates you track in [Diving Insurance](Diving-Insurance). It works just like the certification reminder.
 
 - A reminder fires 30 days before a policy's end date, at 9:00 AM.
 - Every policy has an end date (it defaults to one year from today when you first add it), so every policy that hasn't already expired gets a reminder.
 
 ### Milestones reached
-Labeled **Milestones reached**, off by default (unlike the other three reminder types). This congratulates you when your total dive count reaches a milestone. A note beneath the switch calls out that milestones count dives for all divers combined, so it isn't recommended when several divers share the app.
+Labelled **Milestones reached**, off by default (unlike the other three reminder types). This congratulates you when your total dive count reaches a milestone. A note beneath the switch calls out that milestones count dives for all divers combined, so it isn't recommended when several divers share the app.
 
 - Milestones follow a tier-based schedule: every **25 dives** up to 100 (at 25, 50, 75, and 100), then every **100 dives** from 100 to 500 (at 200, 300, 400, and 500), then every **250 dives** from 500 to 1,000 (at 750 and 1,000), then every **500 dives** from 1,000 onward (at 1,500, 2,000, 2,500, 3,000, and so on).
 - Each milestone is celebrated only once. If you import a batch of dives that skips past several milestones at once, only the highest one you reached is celebrated.
@@ -64,6 +64,12 @@ Tapping the body of a maintenance, certification, or insurance reminder does the
 
 Once notifications are enabled, reminders are recalculated automatically whenever your data changes. After editing a service date or a certification's expiry, there is nothing to reschedule by hand. Settings itself displays a confirmation of this: "Reminders are automatically updated when your data changes."
 
+Changes that arrive through iCloud from your other devices also update the reminders on this device.
+
+### Changing the app language
+
+Reminder messages and their action buttons are written in BlueDive's language when they are scheduled. When you change the language in [Settings → Appearance & Language](Appearance-and-Language), BlueDive reschedules every pending reminder and updates the action buttons (**Open**, **Renew**, **Remind in 1 Day**, **Remind in 1 Week**, **Remind in 1 Month**, **Dismiss**) in the new language right away, without restarting the app. Notifications you have already received keep the language they arrived in.
+
 ## Late additions and overdue items
 
 The normal reminder fires 30 days before a due date, which can't happen if the date is already close. So if you add a certification or insurance policy that is already due within 30 days — or you have equipment that is already overdue for service — BlueDive schedules a catch-up reminder for the next 9:00 AM instead (later the same day if it's still before 9:00 AM, otherwise the following morning), so the item isn't missed entirely.
@@ -75,7 +81,7 @@ The normal reminder fires 30 days before a due date, which can't happen if the d
 
 ## App icon badge
 
-BlueDive keeps the number on its app icon in sync with your delivered notifications whenever it can — the count is refreshed each time you open the app, and again after you interact with a notification (tap it, act on one of its buttons, or dismiss it). Erasing all data clears the badge and cancels every pending reminder, but doesn't remove notifications already delivered to your lock screen or Notification Center — those clear the normal iOS way (open the app, or dismiss them there directly).
+The number on BlueDive's app icon shows how many of its notifications are waiting for you. Opening BlueDive clears the badge and removes BlueDive's delivered notifications from your lock screen and Notification Centre. When you interact with a notification without opening the app (act on one of its buttons, or dismiss it), the badge is updated to match the notifications still delivered. Erasing all data clears the badge and cancels every pending reminder.
 
 ## Turning individual reminders off
 
@@ -86,12 +92,15 @@ BlueDive keeps the number on its app icon in sync with your delivered notificati
 
 ## If notifications are blocked by your device
 
-BlueDive detects when notifications have been turned off at the system level and shows a warning in the Notifications section, with instructions to re-enable them in Settings → BlueDive → Notifications (macOS: System Settings → Notifications → BlueDive).
+BlueDive detects when notifications have been turned off at the system level and shows a warning in the Notifications section, with instructions to re-enable them in Settings → BlueDive → Notifications on iPhone and iPad.
+
+**On Mac:** the warning points to System Settings → Notifications → BlueDive, and includes an **Open** button that takes you straight to the Notifications pane of System Settings. Reminders appear in macOS Notification Centre, with the same action buttons. See [BlueDive on Mac](BlueDive-on-Mac).
 
 This warning is what you'll see if you had the master **Notifications** toggle on and then blocked notifications at the system level afterward. If you instead try to turn the toggle on for the first time while system permission is already denied, there's no warning at all — the toggle just silently switches back off.
 
 ## Related pages
 
+- [Settings Overview](Settings-Overview)
 - [Gear Service & Maintenance](Gear-Service-and-Maintenance)
 - [Certifications](Certifications)
 - [Diving Insurance](Diving-Insurance)

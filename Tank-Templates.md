@@ -18,10 +18,10 @@ A template's volume and working pressure are *stored* in whichever units your gl
 That said, a template's stored values are always *displayed* converted to whatever is current: the Tank Templates list shows each template's summary converted to your current unit preferences (so it keeps reading correctly even after you change them), and copying a template into a dive (see below) converts its values into that specific dive's own units.
 
 ## Where to find Tank Templates
-Tank Templates are managed from the **Equipment / Gear List** area of the app. Open the gear list and choose Tank Templates to view, add, edit, and delete them.
+Tank Templates are managed from the **Equipment** tab. Tap the **…** (More) button in the Equipment toolbar and choose **Tank Templates** to view, add, edit, and delete them.
 
 ## Creating a template
-1. Open the Equipment / Gear List and go to Tank Templates.
+1. In the Equipment tab, tap **…** (More) and choose **Tank Templates**.
 2. Tap the **+** button to open the New Template form.
 3. Enter a **Name** (at least 2 characters).
 4. Enter the **Working pressure** — this field is required and must be a number greater than zero; Save stays disabled until a valid pressure is entered. The field is marked with a red asterisk.
@@ -38,23 +38,26 @@ If required information is missing, an on-screen message explains what needs fix
 ## Editing a template
 1. Open the Tank Templates list.
 2. Tap a template to open the Edit form.
-3. Change any field, keeping in mind that Name and Working pressure remain required. The Edit form's validation messages are worded slightly differently from the Add form's, but enforce the same requirements.
+3. Change any field, keeping in mind that Name and Working pressure remain required. If either is missing, a **Validation required** message explains what to fix ("The name must contain at least 2 characters" or "Working pressure is required").
 4. Tap **Save**.
 
 The Edit form shows the units the template already uses and confirms that they cannot be changed.
 
+The Edit form shows the volume rounded to one decimal and the working pressure to a whole number. If you save without changing those fields, the stored values are kept exactly as they were.
+
 ## Deleting a template
-1. In the Tank Templates list, swipe a template to delete it.
-2. Confirm when prompted.
+1. In the Tank Templates list, swipe a template to the left to delete it. On Mac, swipe left on the row with two fingers on a trackpad.
+2. Confirm when asked "Delete tank template?".
 
 Deleting a template is permanent and cannot be undone. It does not affect dives you have already logged.
 
 ## Where templates are used
-- Templates are applied from the [Gas tab](Dive-Gas-Tab)'s edit sheet, under the **Copy from Tank Template** section — which only appears once you have at least one template saved. Select one in the **Template** picker, then tap **Copy Tank Information** to apply it. This converts the template's working pressure, volume, material, and format into the dive's own units and fills in the selected tank's specs; manufacturer and model are not copied.
-- The Tank Templates list shows each template's full summary description (combined volume, working pressure, material, and format) for quick identification; if no details are set, a placeholder is shown instead. The picker inside the Gas tab's edit sheet shows just the template's name.
+- Templates are applied from the [Gas tab](Dive-Gas-Tab)'s edit sheet, under the **Copy from Tank Template** section — which only appears once you have at least one template saved. Select one in the **Template** picker, then tap **Copy Tank Information** to apply it. This converts the template's working pressure and volume into the dive's own units without rounding them, and copies its material and format into the selected tank. A Material or Format left unset ("—") in the template clears that value on the tank. Manufacturer and model are not copied.
+- The picker inside the Gas tab's edit sheet shows just each template's name, so give your templates distinct names: when two templates share a name, the first one in the list is always the one applied.
+- The Tank Templates list, sorted by name, shows each template's full summary description (combined volume, working pressure, material, and format) for quick identification — or a placeholder when no details are set — and, when set, its manufacturer and model on a line of their own (for example "Aqualung / Calypso").
 
 ## Backup and reset
-Tank Templates are included in BlueDive's gear XML import and export, so they travel with the rest of your equipment data. Performing a full data reset from Settings permanently removes all tank templates along with your other data.
+Tank Templates are included in the Equipment tab's gear export and import, so they travel with the rest of your equipment data, and in **Settings → Data Management → Backup database** (see [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)). **Settings → Data Management → Erase all data** permanently removes all tank templates along with your other data — see [Resetting Preferences & Erasing Data](Reset-and-Erase-Data).
 
 ## Related pages
 - [Equipment & Gear List](Equipment-Gear-List)
