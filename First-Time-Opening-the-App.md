@@ -69,7 +69,7 @@ Once you have accepted the notice, a five-page **Welcome Tour** introduces you t
 5. **Your Data, Your Way** — Sync, export, and personalize:
    - **iCloud Sync** — Your dives sync automatically across all your Apple devices.
    - **Export Anytime** — Export your logbook to XML, UDDF, or PDF format whenever you need.
-   - **Home Screen Widgets** — Add BlueDive widgets to see your dive count and diver stats at a glance, and to start adding a dive with one tap (see [Home Screen Widget](Home-Screen-Widget)).
+   - **Widgets** — Add BlueDive widgets to see your dive count and diver stats at a glance, and to start adding a dive with one tap (see [Home Screen Widget](Home-Screen-Widget)).
    - **Diver Profile** — Keep your diver info, emergency contacts, and insurance details handy.
    - **Settings** — Choose your units (metric or imperial), appearance, language, and notification preferences.
    - **Documentation** — Guides, tips, and reference material (this wiki) to help you get the most out of BlueDive.

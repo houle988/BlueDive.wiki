@@ -31,7 +31,7 @@ A grid of six lifetime totals summarizing your logbook (or the filtered subset):
 
 - **Dives** — the total number of dives.
 - **Total Time** — combined bottom time across all dives.
-- **Sites** — the number of distinct dive sites you've visited.
+- **Sites** — the number of distinct dive sites you've visited. Site names that differ only in capitals or extra spaces ("Blue Hole" and "blue hole ") count as one site, and dives without a site name are not counted. Diver Profile and the trip details count sites the same way.
 - **Consecutive Days** — your longest streak of consecutive days spent diving.
 - **Countries** — the number of distinct countries where you've dived.
 - **Air Consumed** — the total volume of air consumed across all dives, shown in your preferred volume unit.
@@ -65,7 +65,7 @@ A measure of how much gas you breathe, useful for gauging your air consumption e
 - **Best** is your most efficient dive — the lowest RMV value.
 - **Worst** is your least efficient — the highest RMV value.
 
-RMV is shown in litres per minute (L/min), or in cubic feet per minute when your pressure unit is psi. If any dive included in the average was imported in units other than bar and litres, the average is marked with an asterisk (*).
+RMV is shown in litres per minute (L/min), or in cubic feet per minute when your pressure unit is psi. If any dive included in the average was imported in units other than bar and litres, the average is marked with an asterisk (*), and a note under the RMV and SAC tiles explains it.
 
 Tap the best or worst value to open that dive.
 
@@ -75,7 +75,7 @@ The standard metric for comparing gas consumption across dives with different de
 
 ### Favourite Sites
 
-Your five most-dived sites, ranked from most to least, each with its location, country, and a dive count. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded"**
+Your five most-dived sites, ranked from most to least, each with its location, country, and a dive count. Sites are grouped the same way as the **Sites** count, and each is shown with its most used spelling. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded"**
 
 ### At a Glance
 
