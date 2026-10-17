@@ -82,7 +82,7 @@ Gear can be marked inactive (e.g. retired or sold equipment) without deleting it
 ## Deleting equipment
 There are two ways to delete an item:
 
-- **Swipe** the item to the left and tap **Delete**. On iPhone and iPad a swipe deletes the item right away, without asking. On Mac, swipe left on the row with two fingers on a trackpad; BlueDive asks you to confirm first.
+- **Swipe** the item to the left and tap **Delete**. BlueDive asks you to confirm before the item is deleted. On Mac, swipe left on the row with two fingers on a trackpad.
 - Choose **Delete** from the item's [context menu](#item-context-menu). This asks you to confirm first, which makes it the easy way to delete with a mouse.
 
 Deleting an item also cancels any scheduled maintenance reminder for it.
