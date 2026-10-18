@@ -179,7 +179,7 @@ BlueDive dive exports also carry the species their sightings are linked to; see 
 
 ### Coming from MacDive
 
-The MacDive-to-BlueDive migration script carries MacDive's critters into BlueDive as catalogue species — name, species, category, size, notes and picture — with every sighting linked to its species. It can also export the whole critter catalogue as a species file to import with **Import Catalogue…**.
+The [MacDive-to-BlueDive migration script](Migrating-From-MacDive) carries MacDive's critters into BlueDive as catalogue species — name, species, category, size, notes and picture — with every sighting linked to its species. It can also export the whole critter catalogue as a species file to import with **Import Catalogue…**.
 
 ## Related pages
 - [Marine Life Log](Marine-Life-Log)

@@ -33,6 +33,7 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 - [Supported Dive Computers](Supported-Dive-Computers)
 - [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)
 - [Importing Dives From a File](Importing-Dives-From-File)
+- [Migrating From MacDive](Migrating-From-MacDive)
 - [Duplicate Detection](Duplicate-Detection)
 - [Merging Dives](Merging-Dives)
 - [Searching & Filtering Dives](Filtering-Dives)
