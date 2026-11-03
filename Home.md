@@ -43,6 +43,8 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 - [Dive Detail — Site Details Tab](Dive-Site-Details-Tab)
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Detail — Gas Tab](Dive-Gas-Tab)
+- [Dive Detail — Equipment Tab](Dive-Equipment-Tab)
+- [Dive Detail — Notes Tab](Dive-Notes-Tab)
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
 - [Online Weather](Online-Weather)
 - [Exporting a Dive](Exporting-a-Dive)
@@ -86,12 +88,12 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 
 The very first time you open BlueDive, a brief intro animation plays (you can skip it), followed by two steps that guide you before you reach the logbook:
 
-1. **Disclaimer** — a safety and usage disclaimer is presented full screen (in a sheet on Mac). Read it and accept it to continue. BlueDive is a dive logbook only — not a dive planning tool — and is not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears after any app update so you can review any changes.
+1. **Disclaimer** — a safety and usage disclaimer is presented full screen (in a sheet on Mac). Read it and accept it to continue. BlueDive is a dive logbook only — not a dive planning tool — and is not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears once after each new app version (for example, 2.0 → 2.1) so you can review any changes.
 2. **Welcome Tour** — a short, five-page tour introduces what BlueDive can do. After you finish it, you land on the Dives tab and can start logging right away.
 
 Right after the tour, BlueDive asks once whether you want to fetch the weather online for your dives, and then whether you want to look up species on iNaturalist. Both are off unless you choose **Turn On**, and you can change them anytime in Settings → Online Services.
 
-Once these steps are complete, they do not appear again on normal launches; only the intro animation and the disclaimer return, once, after each app update. You can replay the disclaimer, the tour and the intro animation afterward from Settings → About.
+Once these steps are complete, they do not appear again on normal launches; only the intro animation and the disclaimer return, once, after each new app version. You can replay the disclaimer, the tour and the intro animation afterward from Settings → About.
 
 ## The Main Screen
 
@@ -99,7 +101,7 @@ The Dives tab is the home base for your logbook. From here you can:
 
 - **Add a dive** — tap the plus button to add a dive manually, sync from a Bluetooth dive computer, or import from a file. Once you have dives, the same menu also lets you import photos.
 - **Search** — use the search field to find dives by site, location, buddy, diver name, country, dive type, tag, or dive number. You can also include dive notes in the search with Settings → Dive Profile → **Search dive notes**.
-- **Filter and sort** — tap the filter button to narrow your dives by year, gas type, depth range, rating, country, dive type, tag, or marine life, and to choose how the list is sorted. A badge shows how many filters are active.
+- **Filter and sort** — tap the filter button to narrow your dives by year, country, dive type, tag, buddy, gas type, depth range, rating, or marine life — the single-choice filters can include or exclude their value — and to choose how the list is sorted. A badge shows how many filters are active.
 - **Open the more options menu** — tap the three-dot button to reach your diver Profile, the Statistics dashboard, My Trips, the Calendar heatmap, export options, and merge.
 - **Filter by diver, open Settings, and check iCloud sync** — the diver filter, the gear icon (Settings) and the cloud icon (iCloud sync status) are at the top left of every tab. The cloud icon always shows the current sync state at a glance (including a grey slashed cloud when sync is turned off); tap it to open the iCloud Sync Status sheet.
 - **Export and merge** — export all dives to XML or UDDF, or merge two dives from the three-dot menu.

@@ -3,7 +3,7 @@
 BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands. The same computers are supported on iPhone, iPad and Mac — on a Mac, BlueDive uses its built-in Bluetooth (see [BlueDive on Mac](BlueDive-on-Mac)).
 
 ## Brands with specific model icons/recognition
-BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the few recognized models without their own artwork — Scubapro Aladin Sport Matrix, Cressi Michelangelo, Neon and Nepto — show their brand's icon instead):
+BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the Scubapro Aladin Sport Matrix, the only recognized model without its own artwork, shows the Scubapro brand icon instead):
 
 - **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
 - **Suunto**: D5, EON Core, EON Steel, EON Steel Black
@@ -12,7 +12,7 @@ BlueDive has explicit model-level recognition for the following computers, showi
 - **Aqualung**: i200C (incl. 2nd generation), i300C, i330R, i330R Console, i470TC, i550C, i750TC, i770R
 - **Oceanic**: Atom 3.1, Geo 4.0, Geo Air, Pro Plus 4, Pro Plus X, Veo 4.0
 - **Heinrichs Weikamp (HW)**: OSTC 2, OSTC 2 TR, OSTC 3, OSTC 4, OSTC 5, OSTC Nano, OSTC Plus, OSTC Sport, OSTC cR
-- **Cressi**: Cartesio, Donatello, Goa, Leonardo 2.0, Michelangelo, Neon, Nepto
+- **Cressi**: Cartesio, Donatello, Goa, Leonardo 2.0, Michelangelo, Neon, Nepto, Raffaello
 - **Divesoft**: Freedom, Liberty
 - **Halcyon**: Symbios HUD, Symbios Handset
 - **Ratio**: iX3M 2021 GPS Fancy/Easy/Pro/Deep/Tech+/Reb, iDive 2 Free/Fancy/Easy/Pro/Deep/Tech/Reb, iX3M 2 GPS Gauge/Easy/Pro/Deep/Tech/Reb, iX3M 2 Gauge/Easy/Pro/Deep/Tech+, ATOM
@@ -26,6 +26,13 @@ BlueDive has explicit model-level recognition for the following computers, showi
 - **Crest**: CR-4
 - **Genesis**: Centauri
 - **Scorpena**: Alpha
+
+Cressi computers are shown under their real model name in the scanner. Earlier versions of BlueDive showed many Cressi models as a Cressi Cartesio.
+
+## What is downloaded
+Every computer sends its dive profile. Depending on the model, BlueDive also saves its gases and tank pressures, the maximum and average depth the computer recorded, its dive time to the second, the surface pressure and, on rebreathers, the CCR setpoints — see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer).
+
+Some models send more than others. For example, the Apeks DSX also sends its minimum and maximum temperatures, its decompression model (Bühlmann with gradient factors) and PPO₂ and CNS readings in the profile, and the Aqualung i770R its minimum temperature and water salinity. The Apeks DSX no longer reports salinity, because its value wasn't decoded correctly; DSX dives imported earlier keep the water type they were saved with.
 
 ## How icons are chosen
 BlueDive picks the best available icon for each computer in three tiers:

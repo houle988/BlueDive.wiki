@@ -1,10 +1,10 @@
 # Notifications & Reminders
 
-BlueDive can send local notifications so you never miss an important date. Everything is controlled from the **Notifications** section in Settings, which starts with a master switch and reveals the individual reminder types once it is turned on.
+BlueDive can send local notifications so you never miss an important date. Everything is controlled from **Settings → Notifications**, which starts with a master switch and reveals the individual reminder types once it is turned on.
 
 ## Turning notifications on
 
-1. Open **Settings** and find the **Notifications** section.
+1. Open **Settings → Notifications**.
 2. Turn on the **Notifications** toggle. It's off by default.
 3. The first time you enable it, your device asks for permission to send notifications. Allow it to continue.
 

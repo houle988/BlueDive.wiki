@@ -16,7 +16,7 @@ The free script **macdive_to_bluedive.py** reads your MacDive database together 
 
 Values are copied as stored in MacDive and are never converted. Distance, temperature, pressure and volume units are detected from the XML export's unit setting: **Metric** (metres, °C, bar, litres), **Canadian** (feet, °C, psi, cubic feet) or **Imperial** (feet, °F, psi, cubic feet).
 
-Not carried over: rebreather set-point switches (they are counted in the log).
+Not carried over: rebreather set-point switches (they are counted in the log), and the seconds of each dive time — dives from the script's file are imported in whole minutes, rounded to the nearest minute. MacDive's own XML export keeps the dive time to the second (see [Importing Dives From a File](Importing-Dives-From-File#dive-time-setpoints-and-surface-pressure)).
 
 ## Before you start
 

@@ -4,27 +4,39 @@ Tapping a dive in your logbook opens its Dive Detail view, organized into tabs. 
 
 ## The tab bar
 
-The tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Photos**, **Marine Life**, and **Samples**. The **Samples** tab is hidden unless you turn on **Show Samples tab** in **Settings → Dive Profile** (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
+The tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Equipment**, **Photos**, **Marine Life**, **Notes**, and **Samples**. The **Samples** tab is hidden unless you turn on **Show Samples tab** in **Settings → Dive Profile** (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
 
 When the tab bar is wider than the screen (typically on iPhone), a translucent arrow appears on each edge that still has hidden tabs, and the tabs beneath it fade out. Tap an arrow to bring the next hidden tab into view — this scrolls the bar without changing the tab you're viewing. Selecting a tab, or opening a dive directly on a later tab (for example **Marine Life**, from a species page), centres that tab in the bar. When every tab fits, as is usual on iPad and Mac, no arrows are shown.
+
+## The dive header
+
+A line under the tab buttons always shows which dive is open, whatever tab you are on: the **dive number** badge and the **site name**. It stays in place while you scroll and switch tabs. A long site name is shortened with "…" rather than wrapped.
+
+Where the dive's **date and time** appear depends on the space available:
+
+- **iPhone** (in any orientation) and **iPad in a narrow Split View** — the date is shown centred in the navigation bar at the top of the screen, so the line under the tabs gives its whole width to the site name. On small iPhones at the largest text sizes, the date falls back to a short numeric form (for example "9/18/26, 9:44 AM").
+- **iPad (full screen) and Mac** — the date is on the right of the same line as the dive number and site name.
+
+The date follows the language you chose in **Settings → Appearance & Language → Language**.
 
 ## Moving between dives
 
 When you open a dive from your logbook, you can move to the previous or next dive without going back to the list: swipe left or right from the edge of the screen to slide to the next or previous dive. VoiceOver users can reach the same "Previous dive" and "Next dive" actions from the accessibility actions menu, without needing to perform the swipe gesture. Navigation stays within the diver currently selected by the diver filter and respects any active filters, so you move only through the dives visible in your list — not through every dive in the logbook.
 
-The dive number and site name shown at the top always reflect the dive you are currently viewing.
+The dive header slides with the dive, so the number, site name and date always reflect the dive you are currently viewing.
 
 **On Mac:** use the **Previous dive** and **Next dive** arrow buttons in the toolbar instead of swiping. See [BlueDive on Mac](BlueDive-on-Mac).
 
-## Header and dive profile
+## Summary and dive profile
 
 The top card summarizes the dive and shows its depth profile:
 
-- **Dive number and site name**.
-- A **duration badge** (green) showing the total dive time, and, when applicable, a **surface interval badge** (orange) showing the time since your previous dive.
-- The **location and country** of the dive (or "Unknown location" when neither is set), followed by the **date and time**.
+- A **duration badge** (green) showing the dive time in hours and minutes, and, when applicable, a **surface interval badge** (orange) showing the time since your previous dive.
+- The **location and country** of the dive (or "Unknown location" when neither is set).
 - A **star rating** (out of five) for the dive, shown in the top-right corner.
 - The **depth profile chart** — depth plotted over time.
+
+The dive number, site name and date are not repeated in this card: they are in the dive header above.
 
 When your dive includes recorded profile data from a dive computer, the depth line is colour-coded by how quickly you ascended:
 
@@ -33,15 +45,30 @@ When your dive includes recorded profile data from a dive computer, the depth li
 
 Points where you switched gas are marked along the depth line (labelled **G1**, **G2**, and so on).
 
+The depth scale always reaches the deeper of the dive's recorded maximum depth and its deepest profile sample, so no part of the profile is ever cut off — even when your dive computer recorded a maximum slightly different from its logged samples. The plot ends on the depth gridline at or just below that deepest point. The time axis covers the longer of the recorded profile and the dive time.
+
 **On Mac:** the chart grows with the window height, and the metric buttons and the legend fit on one line when the window is wide enough.
 
 ### Extra metric overlays
 
-Depth is always shown: the first button above the chart, **Depth**, stays on and can't be turned off, and a note beneath the buttons reads "Depth is always displayed on the chart". The legend beneath the chart always includes the depth line's ascent-rate colour key (Normal/Fast/Dangerous), regardless of which extra metric is active; it also lists **Gas switch** when the dive has gas changes, and the Deco entries described below when Deco is shown. The other buttons let you add **one** extra metric at a time as a second line sharing the same plot — **Temperature**, **Pressure**, or **NDL** each drawn as its actual recorded curve and named in the legend with its recorded range (lowest to highest), read against its own scale on the right-hand axis — or **PPO₂**, whose legend entry instead names a fixed 0–2 bar scale rather than a recorded range (see below). Turning one on turns the others off. The metric you choose is remembered and applies to every dive's chart. A button is dimmed when the dive has no data for it. On smaller screens or at larger text sizes, long button labels shorten automatically — **Depth** becomes **Prof.**, **Temperature** becomes **Temp.** and **Pressure** becomes **Press.**
+Depth is always shown on the chart and has no button of its own: the note beneath the buttons, "Depth is always displayed on the chart", starts with a short cyan line matching the depth profile. The buttons above the chart are laid out in two rows — **Temperature**, **NDL** and **GF** on the first; **Pressure**, **PPO₂**, **Deco** and **Photos** on the second.
+
+**Temperature**, **Pressure**, **NDL**, **GF** and **PPO₂** each add **one** extra metric at a time as a second line sharing the same plot; turning one on turns the others off. The metric you choose is remembered and applies to every dive's chart. A button is dimmed when the dive has no data for it. On smaller screens or at larger text sizes, long button labels shorten automatically — **Temperature** becomes **Temp.** and **Pressure** becomes **Press.** — and, as a last resort on the smallest iPhones, the **GF** and **Photos** buttons show only their icons.
+
+The extra metric is read against the **right-hand axis**. Its values sit on the same gridlines as the depth scale on the left: each depth gridline carries a round value of the metric (for example every 50 bar, every 2 °C, or every 10 minutes of NDL), marked by a small triangle in the metric's colour pointing at its line. BlueDive chooses the depth grid and the metric's scale together for each dive, so every gridline is labelled and the line fills the plot. Because of this, the depth labels on the left can change slightly when you switch to another metric.
+
+- **Pressure** starts no lower than 0, in round steps of at least 10 bar (100 psi). On a dive with several tanks, each tank has its own line.
+- **Temperature** is labelled in whole degrees.
+- **NDL** is labelled in whole minutes and never above 99: readings of 99 minutes or more are drawn on the top line, labelled "99min".
+- **GF** and **PPO₂** are described below.
+
+When the dive has no usable readings for the metric, a standard scale is used instead (for example 0–300 bar for pressure, or 0–100 min for NDL).
+
+The legend beneath the chart always includes the depth line's ascent-rate colour key (Normal/Fast/Dangerous). It also names the extra metric you chose with the range recorded on this dive, lowest to highest — one entry per tank for pressure on a multi-tank dive (**T1 Pressure**, **T2 Pressure**, …) and one entry per O₂ sensor for PPO₂ when the dive has sensor readings — and lists **Gas switch** when the dive has gas changes, the Deco entries described below when Deco is shown, and the setpoint entries on CCR dives. Touch and drag across the chart (or hover on Mac) to see the values at that moment in a tooltip.
 
 ### PPO₂ overlay
 
-Selecting **PPO₂** overlays your oxygen partial pressure on the chart as a second line, on a 0–2 bar scale. Values are taken directly from your dive computer's O₂ sensors when available; otherwise PPO₂ is calculated from the active gas mix and depth. When you touch and drag across the chart, the tooltip shows the PPO₂ at that point, colour-coded by zone:
+Selecting **PPO₂** overlays your oxygen partial pressure on the chart as a second line. Its scale runs from 0 on the surface line, increasing downward, in quarter-bar steps fitted to the highest value of the dive (including the setpoint on CCR dives); a 0–1.5 bar scale is used only when the dive has no PPO₂ at all. Values are taken directly from your dive computer when available; otherwise PPO₂ is calculated from the active gas mix and depth. The legend shows the range of PPO₂ on the dive (for example "PPO₂: 0.21-1.40 bar"). When you touch and drag across the chart, the tooltip shows the PPO₂ at that point, colour-coded by zone:
 
 | Colour | Range | Zone |
 |--------|-------|------|
@@ -50,7 +77,32 @@ Selecting **PPO₂** overlays your oxygen partial pressure on the chart as a sec
 | Orange | 1.4 – 1.6 bar | Caution |
 | Red | > 1.6 bar | High |
 
-For CCR dives with per-sensor O₂ data, the chart shows one coloured line per sensor cell (S1, S2, S3) instead of a single PPO₂ line — useful for spotting a cell that is drifting or reading low. The tooltip shows the voted PPO₂ alongside each individual sensor's value at the selected point. OC dives are unaffected.
+For CCR dives with per-sensor O₂ data, the chart shows one coloured line per sensor cell (S1, S2, S3) instead of a single PPO₂ line — useful for spotting a cell that is drifting or reading low. The legend lists each sensor with the range it reported (for example "S1 PPO₂: 0.68-1.74 bar"), and the tooltip shows the voted PPO₂ alongside each individual sensor's value at the selected point. During an open-circuit bailout, where the cells recorded nothing, the bailout gas's calculated PPO₂ is drawn dotted and lighter, so it can't be mistaken for a cell reading. The cell lines break at each switch between the loop and open circuit instead of bridging the bailout. OC dives are unaffected.
+
+### CCR setpoints
+
+When your dive computer recorded the CCR setpoint, the chart shows it whatever metric you have selected:
+
+- A square marker on the depth line wherever the setpoint changes, with a chip giving the new value (for example **SP 1.30**) — including the return to the loop after a bailout.
+- A **Setpoint** row in the tooltip with the setpoint in effect at that moment (for example "Setpoint 1.30 bar"). There is no setpoint row while you are on open circuit.
+- A **Setpoint change** entry in the legend.
+
+With **PPO₂** selected, the setpoint is also drawn as a dashed step line on the PPO₂ scale, which breaks at bailouts, and the legend adds the **Setpoint** range. On the loop, the chart shows only the PPO₂ your computer recorded, never a value calculated from the gas.
+
+### GF99 and Surface GF
+
+Selecting **GF** (magenta) draws two values that BlueDive calculates along the profile with its own Bühlmann ZHL-16C tissue model:
+
+- **GF99** (solid line) — how close your leading tissue was to its M-value at your current depth, as a percentage.
+- **Surface GF** (dashed line) — what that percentage would have been had you surfaced at that moment.
+
+They are read on a percentage scale on the right-hand axis, with a dotted line at 100 % (the raw Bühlmann limit), which is always on the plot. Values at or below 0 % — when your tissues were not supersaturated — are drawn on the 0 % line and shown as "≤ 0 %" in the tooltip. The tooltip shows both values at the cursor, and the legend shows the highest GF99 and Surface GF of the dive, with the note "Calculated by BlueDive (Bühlmann ZHL-16C)".
+
+**Repetitive dives:** the nitrogen loading from the same diver's earlier dives is carried over. Dives are chained back as long as each one ended less than 48 hours before the next one started, with the surface intervals breathed on air; the legend then shows "Earlier dives included:" with the number of dives. If an earlier dive in that series can't be calculated (no profile or unknown gas), the dive starts with clean tissues and the legend says so.
+
+The calculation uses only what the dive recorded: its profile, its tanks' gases and gas switches, the surface pressure recorded by your dive computer (or, when there is none, the pressure for the site's altitude — sea level when no altitude is set; see [Dive Detail — Conditions Tab](Dive-Conditions-Tab)), and the water type (salt water when not set). On CCR dives, the loop uses the PPO₂ your computer recorded (the voted value, else the O₂ cells), or the setpoint where no PPO₂ was recorded — the legend then says "Setpoint used where no PPO₂ was recorded". When the gas can't be known (for example a tank with no O₂ recorded), no GF is shown rather than a guess, and the legend reads "GF could not be calculated for this dive". The GF button is dimmed for dives with no tank gas or no recorded profile. Nothing is calculated while the button is off.
+
+GF99 and Surface GF do not depend on any GF low/high setting. **They are calculated by BlueDive, not reported by your dive computer, and are not a substitute for it.** Nothing is stored, exported or synced.
 
 ### Deco overlay
 
@@ -74,7 +126,8 @@ Below the profile is a grid of quick-reference cards covering the key numbers fo
 - **Serial** — the computer's serial number.
 - **Max** — maximum depth reached.
 - **Average** — average depth.
-- **Duration** — total dive time.
+- **Duration** — the dive time. When your dive computer or the imported file recorded it to the second, it is shown with its seconds (for example "1h 08m 34s"); otherwise in hours and minutes (for example "1h 09m").
+- **Profile Time** — the length of the recorded depth profile, shown only when the dive has one. It can be longer than the duration, because many dive computers keep logging for a while after you surface.
 - **Repetitive** — whether this was a repetitive dive (Yes or No).
 - **RMV** — respiratory minute volume (your gas consumption rate).
 - **SAC** — surface air consumption rate.
@@ -85,6 +138,8 @@ Below the profile is a grid of quick-reference cards covering the key numbers fo
 - **Weight** — the amount of weight carried.
 
 Depths, pressures, temperatures, and weights all follow the units you set in your preferences. Most cards show a dash when the information isn't available — the exceptions are **Max** and **Average** depth, which show 0.0 instead of a dash for a dive with no recorded depth.
+
+For dives downloaded over Bluetooth, **Max** and **Average** are the values your dive computer recorded itself whenever it provides them. A computer tracks its maximum depth continuously, so it can be slightly deeper than the deepest logged profile sample. Dives downloaded with an earlier version of BlueDive keep their values until you download them again.
 
 RMV and SAC need enough data to calculate. For dives with multiple tanks, a short message appears on these cards when a value can't be computed — either because the dive lacks dive-computer profile data, or because usage times for the tanks are missing.
 
@@ -107,33 +162,27 @@ Each entry shows a dash when it hasn't been filled in.
 
 **On Mac:** in a wide window, this card is laid out in two columns.
 
-## Equipment Used
+## Equipment and notes have moved
 
-The gear you tagged to this dive appears as a row of cards, each showing the item's category and name:
+A dive's equipment and its notes each have their own tab:
 
-- Tap the plus button to add equipment from your gear list.
-- If you have created gear groups, a tray button lets you quickly apply a whole group to the dive at once. Items already on the dive are skipped, so nothing is duplicated.
-- Tap a gear card to open its detail and service information.
-- Tap the minus button (or, on iPhone and iPad, press and hold a card) to enter editing mode and remove items.
+- **Equipment** (after **Gas**) — the gear used on the dive and its total weight. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
+- **Notes** (after **Marine Life**) — the dive's notes in full, optionally formatted as Markdown. See [Dive Detail — Notes Tab](Dive-Notes-Tab).
 
-When no equipment has been recorded, the section shows a placeholder inviting you to add some.
+Where their cards used to be, at the bottom of the Overview, an **Equipment Has Moved** banner and a **Notes Have Moved** banner point to the new tabs. Tap a banner to open its tab from the top. Tap its **X** to hide it for good on this device; each banner is hidden separately.
 
 ## Photos and marine life
 
-Photos and the marine life seen on the dive each have their own tab, after **Gas**:
+Photos and the marine life seen on the dive each have their own tab, after **Equipment**:
 
 - **Photos** — the dive's photos in a grid, with buttons to add and remove photos and a full-size viewer. See [Dive Photos](Dive-Photos).
 - **Marine Life** — the species seen on the dive as cards, with their quantity, and a sheet to add several critters from your species catalogue at once. See [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist).
 
 The pencil button on these two tabs shows **Editing Not Available**, because photos and marine life are added and removed with the buttons on their own cards.
 
-## Notes
-
-The last card shows any free-text notes you recorded for the dive. It displays a dash when no notes have been added.
-
 ## Editing
 
-Use the pencil button at the top of the view to open the edit sheet for the Overview tab, where the fields shown here can be changed. These are the same fields available when [adding a dive manually](Adding-a-Dive-Manually). Equipment is managed directly from its section using the plus and minus controls described above, and photos and marine life from their own tabs.
+Use the pencil button at the top of the view to open the **Edit Dive** sheet for the Overview tab, where the dive's details can be changed: diver, dive number, date and time, dive centre, guide/instructor, captain, boat, entry type, buddies, weight, dive types, rating and tags. For a dive you [added manually](Adding-a-Dive-Manually), the sheet also has **Dive Stats** (maximum depth, average depth and duration) and **Dive Computer** (name and serial number) sections; for a dive downloaded or imported from a file, these values come from the source and can't be edited. Notes are edited from the [Notes tab](Dive-Notes-Tab), equipment from the [Equipment tab](Dive-Equipment-Tab), and photos and marine life from their own tabs.
 
 ### Editing the date and time
 
@@ -150,6 +199,8 @@ When you save a date, time, or diver-name change, BlueDive recalculates surface 
 - [Dive Detail — Site Details Tab](Dive-Site-Details-Tab)
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Detail — Gas Tab](Dive-Gas-Tab)
+- [Dive Detail — Equipment Tab](Dive-Equipment-Tab)
+- [Dive Detail — Notes Tab](Dive-Notes-Tab)
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
 - [Dive Photos](Dive-Photos)
 - [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist)

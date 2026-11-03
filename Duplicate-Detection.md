@@ -31,6 +31,7 @@ Some rules keep different dives apart:
 - In tests 4 and 5, a dive with the same dive ID but a different diver name (without matching serial numbers) or a different serial number is ruled out, and the last test won't match it either. The same applies when its depth or duration doesn't fit.
 - Each logbook dive can be matched by only one dive in the file.
 - Depths are compared in metres, whatever unit each dive was recorded in.
+- Durations are compared in whole minutes. Since BlueDive 2.1, a file's dive time is rounded to the nearest minute (30 seconds round up) instead of having its seconds dropped, and a dive imported by an earlier version with the seconds dropped is still recognized.
 - Dives in the file without a date aren't imported and aren't compared.
 
 A file exported by BlueDive always carries each dive's record ID, so its dives are recognized by the first test whenever they're still in your logbook.

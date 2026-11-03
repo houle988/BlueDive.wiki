@@ -52,6 +52,8 @@ When the due date is more than 30 days away, no banner appears, but the countdow
 
 These statuses also feed into the counts shown on the [Equipment list](Equipment-Gear-List) — for example, "2 overdue, 1 due soon." You can hide that list banner with its **X** button until the next time you open the app.
 
+The same warning icon (orange within 30 days, red when due or past) appears next to the item in a dive's **Equipment** tab, whose rows also show the next service date (for example "Service: 12 Mar 2027"). Tapping a row there opens the item's service screen. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
+
 ## Clearing all records
 
 The menu in the top-right corner includes **Clear All Records**. This permanently removes every service record for the item, and resets both the last service date and the next service (maintenance reminder) date, cancelling any scheduled reminder along with it. A confirmation dialog appears before anything is deleted.
@@ -68,3 +70,4 @@ Service records are fully preserved when you export and re-import gear using Blu
 
 - [Equipment & Gear List](Equipment-Gear-List)
 - [Notifications & Reminders](Notifications-and-Reminders)
+- [Dive Detail — Equipment Tab](Dive-Equipment-Tab)

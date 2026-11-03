@@ -13,7 +13,7 @@ The view focuses on a single year at a time and is organized top to bottom as fo
   - **Time** — total time underwater for the year, shown as minutes, or as hours and minutes once it reaches a full hour (for example, "42min" or "1h 20min"), written in the app's language.
   - **Sites** — the number of distinct dive sites visited that year.
 - **Legend** explaining how to read the calendars (see below).
-- **Monthly calendars** for every month of the selected year, from January through December. Each month is shown as its own small calendar grid with weekday headers. Weeks start on Monday, and the weekend columns are tinted cyan.
+- **Monthly calendars** for every month of the selected year, from January through December. Each month is shown as its own small calendar grid with weekday headers. Weeks start on Monday, and the Saturday and Sunday column headers are tinted cyan.
 
 **On Mac:** the months are shown side by side, as many per row as fit at a readable width (usually two), and the year summary and legend share one line when there is room. See [BlueDive on Mac](BlueDive-on-Mac).
 
@@ -21,8 +21,8 @@ The view focuses on a single year at a time and is organized top to bottom as fo
 
 Each day is a cell showing the day number. Days with no dives appear plain. Days with dives are filled with colour, and the fill gets more intense as the day gets busier:
 
-- A single shallow dive shows a lighter blue.
-- A single deeper dive shows a stronger blue.
+- A single dive shallower than 20 m (66 ft) shows a lighter blue.
+- A single dive of 20 m (66 ft) or deeper shows a stronger blue.
 - Two dives on the day show a light cyan.
 - Three or more dives on the day show a full cyan.
 
@@ -47,7 +47,7 @@ Each month is labelled with its name. When a month contains dives, a small cyan 
 
 ## Filtering by diver
 
-A diver filter is available in the toolbar. Choosing a diver limits the calendars, the streak, and all year totals to that diver's dives. If the selected diver has no dives, the view names them directly (for example "No Dives for Anna") instead of the calendars.
+A diver filter is available in the toolbar (**on Mac**, it is the first button in the bar at the bottom of the sheet). Choosing a diver limits the calendars, the streak, and all year totals to that diver's dives. If the selected diver has no dives, the view names them directly (for example "No Dives for Anna") instead of the calendars.
 
 ## Related pages
 

@@ -28,6 +28,8 @@ When no item has the same record number — or when the file format doesn't carr
    - **Neither item has a serial number** — the diver name is compared instead, ignoring upper/lower case. Both the name and diver must match for the items to be considered the same. An item with a diver name never matches one without — this matters for MacDive CSV imports, which bring every item in without a diver name: a CSV item with no serial number will not match an existing item that has a diver set, and is added as a new item.
    - **One has a serial and the other doesn't** — the items are treated as different and no merge occurs.
 
+Within a single BlueDive file, two items with different record numbers are never merged into each other, even when their name and serial number match — the file holds them as separate records (for example two regulators of the same model), so each keeps its own item and dive links. Matching against gear that was already in your inventory before the import is unchanged.
+
 Serial numbers that are placeholder values — `n/a`, `na`, `unknown`, `none`, `0`, `00`, `-`, or `--` — are treated the same as having no serial number.
 
 ## What happens when a match is found

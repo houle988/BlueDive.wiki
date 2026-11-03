@@ -42,10 +42,22 @@ Each place that fetches the weather lets you choose how existing values are trea
 
 After a Bluetooth download, BlueDive always fills empty fields only.
 
+### How the switch starts in Edit Conditions
+
+**Settings → Online Services → Replace existing weather** sets how the **Replace existing weather** switch in Edit Conditions starts each time the sheet opens:
+
+- **Off** — the switch always starts off.
+- **On** — the switch always starts on.
+- **Last Used** (default) — the switch starts the way you last left it in Edit Conditions. Until you have changed it once, it starts off, so **Fetch Weather** fills only empty fields.
+
+Before BlueDive 2.1 the switch always started on; choose **On** to keep that behaviour.
+
+The setting is greyed out while **Fetch weather online** is off. The switch in the sheet applies only to that sheet; with **Off** or **On**, changing it never changes the setting. **Update Weather for All Dives** has its own **Replace existing weather** switch, which always starts off and is not affected by this setting.
+
 ## Fetching the weather for one dive
 
 1. Open the dive, select the **Conditions** tab and tap the **edit** (pencil) button to open **Edit Conditions**.
-2. At the top, the **Fetch weather online** section has a **Fetch Weather** button and a **Replace existing weather** switch (on by default each time the sheet opens).
+2. At the top, the **Fetch weather online** section has a **Fetch Weather** button and a **Replace existing weather** switch, which starts as set in **Settings → Online Services → Replace existing weather** (see [above](#how-the-switch-starts-in-edit-conditions)).
 3. Tap **Fetch Weather**. While the lookup runs, the weather fields and **Save** are locked.
 4. Review the fields, then tap **Save** to keep them, or **Cancel** to discard them. Nothing is stored until you save.
 
@@ -81,7 +93,7 @@ The fetch after a download only ever fills empty fields, so weather you entered 
 
 - Only the dive's **GPS coordinates** and **date** are sent to Open-Meteo, and only when you fetch the weather. No name, account or other dive data is sent, and Open-Meteo needs no account or sign-in.
 - Requests aren't kept in BlueDive's on-disk web cache.
-- **Reset preferences** (Settings → Data Management) turns **Fetch weather online** back off.
+- **Reset preferences** (Settings → Data Management) turns **Fetch weather online** back off, and sets **Replace existing weather** back to **Last Used** (forgetting your last choice).
 
 ## Credits
 

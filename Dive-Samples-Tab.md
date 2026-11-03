@@ -38,6 +38,7 @@ Unlike the rest of the app, some columns show the values as stored rather than i
 - **Temp.** — the water temperature in your preferred temperature unit, with its symbol, or a dash when none was recorded.
 - **Pressure** — tank pressure in your preferred pressure unit. When the dive recorded pressure for only one tank, the column is labelled **Press.**; when it recorded pressures for several tanks, each gets its own column (**T1**, **T2**, and so on), with a dash where a given tank has no reading.
 - **PPO₂** — the oxygen partial pressure in bar, or a dash when none was recorded. For dives with per-sensor PPO₂ data from a CCR rebreather, individual O₂ cell columns appear alongside the composite value — labelled **S1**, **S2**, **S3**, and so on — each colour-coded by its oxygen partial pressure level.
+- **SP** — the CCR setpoint in effect at that moment, in bar. This column appears only on dives whose dive computer recorded a setpoint, and shows a dash where no setpoint applies, for example during an open-circuit bailout.
 - **CNS** — the oxygen toxicity (CNS) percentage at that moment, as reported by the dive computer, or a dash when none was recorded. The dive's overall CNS % is shown on the [Gas tab](Dive-Gas-Tab).
 - **NDL** — the remaining no-decompression limit in minutes, or a dash when none was recorded or no limit applies.
 - **Ceiling** — the decompression ceiling depth at that moment, in the same stored distance unit as the Depth column, or a dash when the dive computer doesn't report one.

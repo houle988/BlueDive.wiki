@@ -41,7 +41,7 @@ Once you choose a model override, the device row shows the corrected model name 
 
 Sometimes a computer you've synced before shows up as a new, unrecognized device — for example after you delete and re-add its Bluetooth pairing in your phone's settings, or after reinstalling the app. When you tap such a device, BlueDive checks whether its name or model matches a computer you've already synced:
 
-- **One match** — an **Update Bluetooth Pairing?** prompt appears, identifying the computer (by the diver's name and last sync date, or by model, serial, and last sync date). You can choose:
+- **One match** — an **Update Bluetooth Pairing?** prompt appears, identifying the computer (by the diver's name, model and last sync date, or by model, the last characters of its serial number, and last sync date). You can choose:
   - **Connect** — reconnect to your existing computer and link it to this new pairing, so its sync history and bookmark carry over.
   - **Connect as New Device** — treat it as a brand-new computer with its own separate history.
   - **Cancel** — do nothing.
@@ -49,15 +49,34 @@ Sometimes a computer you've synced before shows up as a new, unrecognized device
 
 This keeps your dive history and sync bookmark attached to the right computer even when its Bluetooth identity changes.
 
+## What BlueDive saves from your dive computer
+Along with the profile, gases and tank pressures, each downloaded dive keeps these values as the dive computer recorded them — BlueDive doesn't estimate them:
+
+- **Maximum depth** — the maximum the computer recorded itself. A computer tracks depth continuously, so its maximum can be slightly deeper than any profile sample it logged. Shearwater dives in Shearwater's older log format keep the deepest profile sample instead, because that format records the maximum only in whole metres or feet. When a computer records no maximum, the deepest sample is used.
+- **Average depth** — the computer's own average where it records one (for example Mares, Cressi, Heinrichs Weikamp OSTC, Seac, Divesoft, Deep Six, McLean, the Aqualung i330R and the Apeks DSX); otherwise it's calculated from the profile. Shearwater computers record no average: for dives in their current log format, the calculated average ends at the computer's dive time, leaving out the samples logged at the surface afterwards.
+- **Duration** — the dive time the computer recorded, to the second when the computer records seconds. The dive's **Duration** card shows it (for example "1h 08m 34s"), and a separate **Profile Time** card shows the length of the recorded profile, which is often a little longer because many computers keep logging for a while at the surface (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)). The dive list shows the duration in minutes, rounded to the nearest minute. When the computer records no dive time, the duration is the length of the profile in whole minutes.
+- **Surface pressure** — the atmospheric pressure at the surface, for the computers that record it (including Shearwater, Suunto EON Steel, Heinrichs Weikamp OSTC, Mares, Divesoft and Cressi). It appears as **Surface Pressure** in bar in the dive's Conditions tab (see [Dive Detail — Conditions Tab](Dive-Conditions-Tab)), and the profile chart's PPO₂, GF99 and Surface GF use it instead of the pressure worked out from the site's altitude. A value outside 0.4–1.2 bar, such as the 0 some computers report when they have none, isn't saved.
+- **CCR setpoints** — on rebreather dives, the setpoint at each profile sample, shown on the profile chart and in the **SP** column of the Samples tab (see [Dive Detail — Samples Tab](Dive-Samples-Tab)). After a bailout to open circuit, the open-circuit samples carry no setpoint or loop PPO₂. A few computers, such as the Deep Six Excursion, can't report a bailout. Open-circuit dives are unaffected.
+
+Dives downloaded with an earlier version of BlueDive keep the depths and duration that version saved, and have no surface pressure or setpoints; [Download All Dives](#download-all-dives) replaces them with the computer's values.
+
 ## Fingerprints — how BlueDive avoids re-downloading everything
 Each synced dive computer has a **fingerprint**: a bookmark of the last dive already downloaded. Normally, only dives newer than the last sync are fetched.
 
 ### Download All Dives
 **Download All Dives** clears that bookmark so the computer re-sends every dive from the beginning. Dives already in your logbook aren't duplicated — they're merged: the computer's recorded data is refreshed while your personal entries are kept.
 
-- **Refreshed from the computer**: depth, duration, temperatures, gas mixes, tank pressures, decompression data, dive profile, computer name, raw data, water type, and GPS coordinates.
+- **Refreshed from the computer**: maximum and average depth, duration, temperatures, gas mixes, tank pressures, decompression data, dive profile (including CCR setpoints), computer name, raw data, water type, and GPS coordinates. The surface pressure is replaced only when the computer records one; otherwise the dive keeps the value it has.
 - **Kept from your logbook**: notes, buddy, divemaster, rating, dive type, conditions (including weather, wind and air temperature), site name and details, dive number, and surface interval. An empty air temperature is filled only when the dive computer itself measured one at the surface. Tank material and type are always kept from your logbook and never overwritten. Tank volume and working pressure are kept too, but only when the computer doesn't report a value of its own — if it does, that value replaces yours.
 - Clearing the fingerprint only affects the specific computer being synced — not your other paired devices. If no serial number is available yet, there is no bookmark to reset, so nothing is cleared.
+
+Because the computer's own values replace the stored ones, re-downloading dives logged with an earlier version of BlueDive can change them slightly:
+
+- **Depths** — the maximum and average depth become the values the computer recorded (see [What BlueDive saves from your dive computer](#what-bluedive-saves-from-your-dive-computer)), which can differ from the earlier values by a few tenths of a metre.
+- **Duration** — the dive gets the computer's own dive time, with its seconds when the computer records them, and its minutes in the dive list can change by one (for example 70 → 69): many computers keep logging for a while at the surface after their dive time ends.
+- **CCR setpoints and surface pressure** — dives downloaded before BlueDive saved them are filled in.
+- **Tanks** — each gas stays on the same air-integrated transmitter as in the first download (Shearwater computers don't say which gas each transmitter was on, so BlueDive matches them from the pressure drops in the profile, as it does on the first download), and tanks for gases without a transmitter, such as a stage without a pod, are kept. Tank volume, working pressure, material and type follow the tank's position: if you reordered the tanks with **Tank Number** when editing a tank, a re-download brings back the computer's order. Dives a previous re-download mixed up are corrected by downloading them again.
+- **Merged dives** — a dive from this computer that you combined with another using [Merge Dives](Merging-Dives) goes back to the computer's original single dive, and a second dive that came from the same computer is downloaded again as a dive of its own.
 
 **Download All Dives** is only available for known (previously synced) computers. On the **Available Devices** list, the toggle is shown but disabled: normally it reads off, with a reminder that you should sync the device once first and then use the option afterward from the known-devices list. If you reached this screen after starting from a known computer that couldn't reconnect directly and fell back to scanning, the toggle instead shows on (carried over from the known-devices screen) with a note that it still applies and can only be turned off from the main screen.
 
@@ -88,7 +107,7 @@ The top of the screen shows the current stage with an icon and status text:
 
 The **Close** button (✕) in the toolbar is disabled while a sync is actually in flight — during Connecting, Downloading, and Importing — so you can't accidentally interrupt an unsafe teardown, and swiping to dismiss the screen is blocked for the same reason. It's available before a sync starts, once it completes, or after an error; tapping it then stops scanning and closes the whole scanner screen.
 
-To keep the transfer from being interrupted, your iPhone or iPad screen stays awake while a sync is active.
+To keep the transfer from being interrupted, your iPhone or iPad screen stays awake while a sync is active, and while the weather is being fetched afterwards.
 
 Once the dives have been downloaded, BlueDive asks whether you want to import them, showing how many dives it found. Choose **Import** to add them, or **Cancel** to discard the download.
 

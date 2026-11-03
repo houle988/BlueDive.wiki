@@ -4,7 +4,7 @@ Every dive can record the marine life you saw on it. Each sighting is a species 
 
 ## The Marine Life tab of a dive
 
-Open a dive and select the **Marine Life** tab (orange, after **Photos**). The **Marine Life Seen** card shows the dive's sightings as a grid of cards, each with the species' image (or a grey placeholder with a fish), the species name, and its quantity in a bar at the bottom-left corner of the image. If the dive has none yet, the card shows "No fish saved."
+Open a dive and select the **Marine Life** tab (orange, after **Photos**). The **Marine Life Seen** card shows the dive's sightings as a grid of cards, each with the species' image (or a grey placeholder with a fish), the species name, and its quantity in a bar at the bottom-left corner of the image. If the dive has none yet, the card shows "No marine life saved."
 
 - Tap a card to open the species' page in a sheet. A sighting that is not in the catalogue opens **Link to Species** instead (see below).
 - Tap the quantity bar to change the quantity.
@@ -17,7 +17,7 @@ Dives opened from the Marine Life tab or from a species page open directly on th
 
 Tap the **plus** button on the Marine Life Seen card to open the **Marine Life Seen** sheet. Every change applies at once, and the sheet stays open so you can log several critters in one go; tap **Done** when you're finished.
 
-- **On This Dive** lists the dive's sightings, each with its quantity menu and a remove button. Tap a sighting to change its species (**Change Species**) or, for a sighting not in the catalogue, to link it (**Link to Species**).
+- **On This Dive** lists the dive's sightings, each with its quantity menu and a remove button ("No marine life saved." while there are none). Tap a sighting to change its species (**Change Species**) or, for a sighting not in the catalogue, to link it (**Link to Species**).
 - **Add a Species** — type in the search field to find a catalogue species by any of its names, then tap it to add it to the dive (with a quantity of **Single**). If the dive already has a sighting not in the catalogue recorded under one of the species' names, that sighting is linked to the species instead of a new one being added. If the name isn't in your catalogue, tap **Add "…" to the catalogue** to create the species and add it in one step; you can complete its details later from its page.
 - **Recently Seen** — while the search field is empty, up to eight species from your ten most recent other dives are offered, so the critters you see often are one tap away.
 

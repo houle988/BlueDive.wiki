@@ -20,7 +20,7 @@ Your selections apply everywhere data is shown in the app, on iPhone, iPad and M
 
 ### How units interact with imported and synced dives
 
-Changing your preferred display units does **not** alter the underlying data. Every dive keeps its raw values in the unit it was originally recorded or imported in (see the per-dive metadata fields covered in [Adding a Dive Manually](Adding-a-Dive-Manually)). BlueDive converts and displays each dive using your current preference, so you can freely mix metric and imperial dive computers, imports, and manual entries in one logbook without any data loss or double-conversion.
+Changing your preferred display units does **not** alter the underlying data. Every dive keeps its raw values in the unit it was originally recorded or imported in (see [Adding a Dive Manually](Adding-a-Dive-Manually#units)). BlueDive converts and displays each dive using your current preference, so you can freely mix metric and imperial dive computers, imports, and manual entries in one logbook without any data loss or double-conversion.
 
 ## Appearance & Language
 
@@ -35,6 +35,8 @@ Choose the language BlueDive displays in:
 - **Français**
 - **Deutsch**
 - **Nederlands**
+- **Norsk bokmål**
+- **Español**
 
 Switching to or from **System** closes the Settings window so the change can take effect.
 

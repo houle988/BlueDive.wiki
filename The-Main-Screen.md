@@ -4,10 +4,6 @@ The Main Screen of BlueDive is your home base. It shows your logbook of dives an
 
 BlueDive has five tabs: **Dives**, **Map**, **Equipment**, **Marine Life** and **Documents**. Every tab shares the same three buttons at the top left — the **diver filter**, **Settings** and **iCloud sync status** — while the buttons at the top right belong to the tab you are on.
 
-The following two images show the Main Screen of BlueDive; the first image is from the iPhone version of the app (in Dark Mode) before any dives have been added to the app, while the second image is from the iPad version of the app (in Light Mode) with a bunch of dives added, from more than one diver.
-
-<img width="375" height="667" alt="BlueDive: Main Screen No Dives (iPhone, Dark Mode)" src="https://github.com/user-attachments/assets/e004e44a-9953-4f4d-9715-2d43024af1f7" /> <img width="495" height="660" alt="BlueDive: Main Screen With Dives (iPad, Light Mode)" src="https://github.com/user-attachments/assets/fa05abbd-e03b-47a1-8612-be937f38108d" />
-
 The _Diver filter button_ is shown on every screen that supports it, at any diver count — including when no divers have been added yet.
 
 ### The Empty State ###
@@ -16,13 +12,7 @@ When you first install BlueDive and have not yet added any dives, the Main Scree
 
 ### Key Components of the Main Screen ###
 
-The following images have numbered bubbles added to highlight the key components of the **Main Screen**, (Dark Mode is the iPhone view, Light Mode is the iPad view).
-
-<img width="375" height="667" alt="BlueDive: Main Screen With Dives With Indicators (iPhone)" src="https://github.com/user-attachments/assets/f4f2a414-8359-40d5-80f7-6704c9de3026" /> <img width="495" height="660" alt="BlueDive: Main Screen With Dives With Indicators (iPad)" src="https://github.com/user-attachments/assets/45c71366-6886-4146-abb5-658bf4d891dd" />
-
-*Note: these screenshots show four tabs instead of five, and some icons and toolbar buttons differ from the current app.*
-
-
+The **Main Screen** is made up of the following components: the diver filter, Settings and iCloud buttons at the top left; the tabs (at the bottom on iPhone, at the top on iPad, in the centre of the toolbar on Mac); the tab's own buttons at the top right (on the Dives tab: Add, Filters and More options); and the primary area below.
 
 1. **Divers filter button**: This button is always visible at the top left of every tab, at any diver count. Touching this button brings up the Diver filter options allowing you to select a **Specific Diver** (the icon changes to a cyan badge showing that diver's initials, with a checkmark next to their name in the menu) or **All Divers** (the icon shows two people). The list of divers offered includes anyone with a logged dive, a piece of gear, a certification, or an insurance policy on file.
 1. **Settings**: touching this button brings up the **Settings Screen**, from any tab. See [Settings Overview](Settings-Overview) for more details. **On Mac:** you can also choose **BlueDive → Settings…** in the menu bar, or press **⌘,**.
@@ -59,7 +49,7 @@ If a diver filter is the *only* reason the list is empty — no search text, no 
 
 ### Filters and Sorting ###
 
-The **Filters** button opens a panel where you can narrow the dive list and choose how it is sorted. You can filter by year, gas type, depth range (a minimum, a maximum, or both), minimum star rating, country, dive type, tag, and marine life. When filtering by marine life you can choose to match dives that include **any** of the selected species or **all** of them. Several of the filters can also be reversed, so you can just as easily show every dive *except* a chosen year, gas type, country, or dive type.
+The **Filters** button opens a panel where you can narrow the dive list and choose how it is sorted. You can filter by year, country, dive type, tag, buddy, gas type, marine life, depth range (a minimum, a maximum, or both), and minimum star rating. Year, country, dive type, tag, buddy, and gas type are each a row with a menu showing the current choice. When filtering by marine life you can choose to match dives that include **any** of the selected species or **all** of them. Each of the single-choice filters can also be switched from **Include** to **Exclude**, so you can just as easily show every dive *except* a chosen year, country, dive type, tag, buddy, or gas type.
 
 You can sort the list by date, depth, duration, or dive number, each in either direction — tap a sort option to select it, tap it again to reverse the order. Your chosen sort is remembered between launches. See [Filtering Dives](Filtering-Dives) for details. Changing the sort order away from the default also turns the Filters button orange, giving you an at-a-glance reminder that you are not looking at your logbook in its default order — though sort alone doesn't add to the button's filter-count badge.
 
@@ -74,12 +64,12 @@ Each row in the dive list summarizes a single dive at a glance:
 - A green badge shows the **dive duration**, and an orange badge shows the **surface interval** since the previous dive whenever there is one to display.
 - The **location and country** are shown, with a small location-arrow icon when GPS coordinates are available.
 - The **date and time** of the dive appear below the location.
-- The **gases** used on the dive appear below the date, one per gas in tank order (for example "Trimix + Nitrox"). A dive with no tanks recorded shows no gas.
+- The **gases** used on the dive appear below the date, each kind of gas once, in tank order (for example "Trimix + Nitrox"). A dive with no tanks recorded shows no gas.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.
 
-Touching a row opens the full details for that dive. Pressing and holding a row and choosing **Delete dive**, or swiping it to the left, lets you delete the dive after confirming.
+Touching a row opens the full details for that dive. Pressing and holding a row and choosing **Delete dive**, or swiping it to the left, lets you delete the dive after confirming; the confirmation reminds you that the dive's marine life sightings and photos are deleted with it, while your equipment is kept.
 
-**On Mac:** in a wide window each dive is shown on one line, with its values in aligned columns under a header that stays visible as you scroll, and the selected dive's profile can be previewed above the list. Right-click a row to delete it, or swipe with two fingers on a trackpad. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac:** in a wide window each dive is shown on one line, with its values in aligned columns under a header that stays visible as you scroll, and the selected dive's profile can be previewed above the list (the preview is cleared when a search, filter or diver filter hides the selected dive). Right-click a row to delete it, or swipe with two fingers on a trackpad. See [BlueDive on Mac](BlueDive-on-Mac).
 
 Swiping a row to the **right** reveals a blue **Move** action. Tapping it opens a **Move dive** sheet where you can reassign the dive to a different diver — pick an existing diver, type a new name, or choose **No diver** to leave it unassigned (the **Move** button stays disabled until you pick a different diver). If **Auto-update dive numbers** is turned on in Settings → Dive Sequence, BlueDive then recalculates surface intervals and dive numbers for both the diver the dive left and the diver it joined, so both logbooks stay accurate; with that setting off, the dive is simply reassigned.
 

@@ -20,12 +20,12 @@ Each category has its own icon and colour so you can spot items at a glance in t
 - Name, category, manufacturer, and model
 - Serial number
 - Purchase date, price, currency (CAD, USD, EUR, GBP, CHF, AUD, JPY, or Other — CAD by default), and where it was bought
-- Weight contribution, in kilograms or pounds (recorded for reference; not summed into any dive weighting calculation)
+- Weight contribution, in kilograms or pounds (recorded for reference: a dive's Equipment tab shows the total **Gear Weight** of the gear used on it, but it is not added to the dive's weights)
 - Next service due date
 - Last service date, which is recorded when you mark the item as serviced
 - A structured maintenance history (individual service records with date, description, and optional cost) and general notes
 - Which diver the item belongs to
-- Which dives it's been used on — BlueDive automatically tracks total dive count and total bottom time for each item
+- Which dives it's been used on — BlueDive automatically tracks total dive count and total bottom time for each item (see [Adding gear to a dive](#adding-gear-to-a-dive))
 
 ## Adding equipment
 1. Tap the **plus** button in the Equipment tab toolbar.
@@ -38,7 +38,7 @@ Each category has its own icon and colour so you can spot items at a glance in t
 As you type into the manufacturer, model, and store fields, BlueDive suggests values you have entered on previous items so you can reuse them with a single tap. The diver name field suggests from every diver known anywhere in the app — dives, gear, certifications, and insurance — not just names used on previous gear items. The manufacturer field also suggests a built-in list of known dive brands — including HOG and DIRZONE — alongside the values you've entered before.
 
 ## Editing equipment
-Tap any item in the list to open it, then choose to edit its details — or choose **Edit Equipment** from the item's context menu (see [Item context menu](#item-context-menu)). The edit screen mirrors the add screen and also lets you mark the item **inactive**. When you turn a maintenance reminder off, its scheduled notification is cancelled; when you set or change the date, a new reminder is scheduled.
+Tap any item in the list to open it, then choose to edit its details — or choose **Edit Equipment** from the item's context menu (see [Item context menu](#item-context-menu)). The edit screen mirrors the add screen and also lets you mark the item inactive with the **Inactive Equipment** switch. When you turn a maintenance reminder off, its scheduled notification is cancelled; when you set or change the date, a new reminder is scheduled.
 
 The add and edit screens let you set the **next service due** date. The **last service date** is recorded separately when you mark an item as serviced from its service screen — see [Gear Service & Maintenance](Gear-Service-and-Maintenance).
 
@@ -70,7 +70,7 @@ Long-press an item (iPhone and iPad) or right-click it (Mac) to open its context
 When any active item is due for service within the next 30 days or is already past due, a banner appears at the top of the list. There is a single banner at any time:
 
 - **Service Upcoming** (orange) appears when items are approaching their service date but none are overdue yet.
-- **Service Required** (red) appears when one or more items are past due, and it takes priority over the upcoming state.
+- **Service Required** (red) appears when one or more items are due today or past due, and it takes priority over the upcoming state.
 
 The banner's summary line reflects your situation, for example "2 overdue, 1 due soon", "3 overdue", or "1 due soon". The banner stays in place at the top while the list scrolls beneath it. Tap the **X** button on the banner to hide it; it comes back the next time you open the app. Hiding the banner does not affect reminder notifications or the warning icons on the rows.
 
@@ -97,6 +97,9 @@ The overflow menu (the "…" button in the toolbar) includes options to export a
 
 This makes it easy to move your inventory between devices, migrate from MacDive, or keep a backup. In all cases BlueDive avoids creating duplicates — see [Gear Deduplication](Gear-Deduplication) for details on how items are matched.
 
+## Adding gear to a dive
+Gear is added to a dive from the dive's own **Equipment** tab: tap the edit (pencil) button to open **Edit Equipment**, where you can remove items from the dive, add any of your active gear, or use **Quick Add** to add a whole [gear group](Gear-Groups) or copy the gear of another dive in one step. The dive's Equipment tab also shows each item's weight and next service date, with the same service warning icon as the list. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
+
 ## Gear Groups
 Related items can be organized into **Gear Groups** (e.g. "Cold Water Setup" or "Travel Kit"). Open Gear Groups from the overflow menu — see [Gear Groups](Gear-Groups).
 
@@ -108,3 +111,4 @@ Reusable tank definitions are managed under **Tank Templates**, also available f
 - [Gear Groups](Gear-Groups)
 - [Tank Templates](Tank-Templates)
 - [Gear Deduplication](Gear-Deduplication)
+- [Dive Detail — Equipment Tab](Dive-Equipment-Tab)

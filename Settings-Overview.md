@@ -10,10 +10,11 @@ Settings is organized into dedicated pages — **Appearance & Language**, **Unit
 
 ### Appearance & Language
 Control which language BlueDive uses and how it looks.
-- **Language** — choose **System** to follow your device's language, or override with **English**, **Français**, **Deutsch**, or **Nederlands**.
+- **Language** — choose **System** to follow your device's language, or override with **English**, **Français**, **Deutsch**, **Nederlands**, **Norsk bokmål**, or **Español**.
 - **Theme** — choose **System** to follow your device's appearance, or override with **Light** or **Dark**.
+- **Wide species photos** — on by default. Shows species photos in a wider 3:2 format in Marine Life and on species pages. Photos that are taller than they are wide are cropped at the top and bottom. When off, species photos are shown as squares. Your stored images are not changed either way.
 
-Switching either setting to or from **System** closes the Settings screen so the new choice can be applied. See [Appearance & Language](Appearance-and-Language) for details.
+Switching the language or theme to or from **System** closes the Settings screen so the new choice can be applied. See [Appearance & Language](Appearance-and-Language) for details.
 
 ### Units of Measure
 Choose the units used to display your dive data throughout the app. Changing a unit only affects how values are shown; your underlying data is never altered.
@@ -37,7 +38,7 @@ Fine-tune how dives imported from a dive computer are handled.
 See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more.
 
 ### Notifications
-Turn reminders on or off. When **Notifications** is enabled, additional options appear:
+Turn reminders on or off with the **Notifications** switch (off by default; the first time you turn it on, your device asks for permission). When **Notifications** is enabled, additional options appear:
 - **Equipment maintenance** — reminders when gear is due for servicing (on by default).
 - **Certification expiration** — reminders when a certification is approaching its renewal date (on by default).
 - **Insurance expiration** — reminders before a dive insurance policy expires (on by default). Tap the reminder to jump straight to renewing the policy.
@@ -58,6 +59,8 @@ Control what the dive profile chart, the dive details and the dive list show.
 - **Show photos on the profile** — on by default. Each photo taken during the dive appears on the profile chart at the moment it was taken, at the depth recorded by your dive computer. Tap a thumbnail to open the photo. See [Dive Photos](Dive-Photos).
 - **Show Samples tab** — off by default. When on, the dive details show a **Samples** tab with the raw data recorded by your dive computer at each sample point. Long dives can take a moment to display in full. See [Dive Detail — Samples Tab](Dive-Samples-Tab).
 - **Search dive notes** — off by default. When on, the dive list search also looks in each dive's notes, ignoring capitals and accents. With a large logbook, search results can take a moment longer to appear. See [The Main Screen](The-Main-Screen).
+- **Format notes as Markdown** — off by default. When on, the dive's [Notes](Dive-Notes-Tab) tab and the PDF logbook show notes with Markdown formatting: headings, bold and italic text, lists, quotes, code blocks and tables. Notes are still saved, searched and exported exactly as you typed them.
+- **Include GPS coordinates when copying a site** — **Off**, **On** or **Last Used** (the default). Sets whether the **Include GPS Coordinates (Entry & Exit)** switch in Edit Site Details is on when the sheet opens. When that switch is on, **Copy from Existing Site** also copies the chosen site's entry and exit GPS coordinates and altitude; when off, the dive keeps its own. **Last Used** starts the switch the way you last left it, and off until you have turned it on once. See [Dive Detail — Site Details Tab](Dive-Site-Details-Tab).
 - **Show profile preview in dive list** — Mac only, on by default. Shows the profile chart of the selected dive above the dive list: click a dive to select it, double-click it or press Return to open it. When off, a click opens the dive. You can also switch it with **View → Show Profile Preview** (**⇧⌘P**). See [BlueDive on Mac](BlueDive-on-Mac).
 
 ### iCloud
@@ -71,10 +74,11 @@ Changes to the iCloud sync setting take effect after you restart the app. If syn
 ### Online Services
 Choose whether BlueDive may use two optional online services. Both are off by default; BlueDive asks about each one once, after the Welcome Tour (see [First Time Opening the App](First-Time-Opening-the-App)).
 - **Fetch weather online** — off by default. BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. The coordinates and date are sent only when you fetch the weather online.
+- **Replace existing weather** — **Off**, **On** or **Last Used** (the default). Sets whether the **Replace existing weather** switch in Edit Conditions is on when the sheet opens. When that switch is on, **Fetch Weather** replaces the values already in the fields, including the air temperature; when off, it fills only empty fields. **Last Used** starts the switch the way you last left it, and off until you have turned it on once. Greyed out while **Fetch weather online** is off. See [Online Weather](Online-Weather).
 - **Update Weather for All Dives** — fetches the weather online for every dive with GPS coordinates, for example after importing your logbook. Available only while **Fetch weather online** is on. See [Online Weather](Online-Weather).
 - **Look up species on iNaturalist** — off by default. BlueDive can fill in a species' classification (kingdom to species), common names, Wikipedia summary and a Creative Commons photo from iNaturalist. Only the species name is sent, when a species is created, edited or looked up. The following options are available only while it is on:
   - **Common names language** — the language of the common names fetched from iNaturalist; **App language** (the default) follows BlueDive's language.
-  - **Use iNaturalist common names** — on by default. When a species is linked, iNaturalist's common name becomes its name and the name it had is kept in Other Names. When off, species keep the names they were given.
+  - **Use iNaturalist common names** — on by default. When a species is linked or looked up again, iNaturalist's common name becomes its name and the name it had is kept in Other Names — unless iNaturalist's name is already one of its other names. When off, species keep the names they were given.
   - **Use another Creative Commons photo** — on by default. When a species' main iNaturalist photo can't be used (all rights reserved), its first Creative Commons photo is used instead.
   - **Update Species from iNaturalist** — opens a page to look up every species in your catalogue that has a scientific name and is not linked to iNaturalist yet, to look again for species iNaturalist did not find, and to fetch the common names of linked species in your chosen language.
 
@@ -84,10 +88,12 @@ See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist) for mor
 Back up, reset, or erase your app data.
 - **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet (a save panel on Mac) appears so you can choose where to store the file. See [Backing Up Your Data](Data-Backup-iCloud-Sync).
 - **Convert photos** — converts photos added with earlier versions of BlueDive: each photo gets its own record with a thumbnail and its capture time, and photos taken during a dive appear on its profile. The images are not changed. You are asked to confirm first; with many photos it can take a while, so keep BlueDive open until it finishes. See [Dive Photos](Dive-Photos).
-- **Reset preferences** — return all preferences to their default values. Your dives, gear, and other data are not affected. You are asked to confirm first.
+- **Repair photos** — puts photos that no longer appear on their dive back on it. Photos that can't be put back are listed, and you choose whether to delete them or keep them. See [Backing Up Your Data](Data-Backup-iCloud-Sync#repair-photos).
+- **Delete temporary files** — shows how much space BlueDive's temporary files use and deletes them. These are the copies BlueDive makes to preview, share or save photos and to build backups. Your dives and photos are not affected.
+- **Reset preferences** — return your preferences to their default values. Your notification settings, the iCloud sync setting, your dives, gear, and other data are not affected. You are asked to confirm first.
 - **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, watch the cloud icon on the main screen and wait for iCloud to finish uploading the deletion before closing the app yourself.
 
-A backup, a photo conversion and an erase can't run at the same time; the other two buttons are unavailable while one of them is running. A photo conversion or an erase keeps running if you close the Data Management page, while a backup in progress is cancelled.
+A backup, a photo conversion, a photo repair, an erase and a temporary-files deletion can't run at the same time; the other buttons are unavailable while one of them is running. A photo conversion or an erase keeps running if you close the Data Management page, while a backup in progress is cancelled.
 
 See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 

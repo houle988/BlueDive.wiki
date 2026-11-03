@@ -1,15 +1,15 @@
 # Appearance & Language
 
-Open **Settings → Appearance & Language** to choose the language BlueDive uses and how it looks. The Language card comes first, followed by the Theme card.
+Open **Settings → Appearance & Language** to choose the language BlueDive uses and how it looks. The Language card comes first, followed by the Theme card and the Wide species photos card.
 
 The **Appearance & Language** row on the main Settings screen shows the language and theme currently in use, for example "Deutsch · Light". When a setting is **System**, the row shows what your device actually uses rather than the word "System". The language is always written in its own language, so you can find the row even if you can't read the language the app is currently shown in.
 
 ## Language
-Choose **System** to follow your device's language, or override it with **English**, **Français**, **Deutsch**, or **Nederlands** directly from within the app — independent of your device's system language. Switching to or from System closes Settings so the change can be applied.
+Choose **System** to follow your device's language, or override it with **English**, **Français**, **Deutsch**, **Nederlands**, **Norsk bokmål**, or **Español** directly from within the app — independent of your device's system language. Switching to or from System closes Settings so the change can be applied.
 
-The Canadian variants are used for English and French: **English** (Canadian English) and **Français** (Canadian French). **Deutsch** uses standard German, and **Nederlands** is Dutch. Your language choice also applies to the BlueDive widgets, which update to match as soon as you change the setting.
+The Canadian variants are used for English and French: **English** (Canadian English) and **Français** (Canadian French). **Deutsch** uses standard German, **Nederlands** is Dutch, and **Norsk bokmål** is Norwegian Bokmål. **Español** is a neutral Spanish, written to be understood in Spain and Latin America alike; a device set to any regional Spanish uses it. Your language choice also applies to the BlueDive widgets, which update to match as soon as you change the setting.
 
-BlueDive is fully localized into English, French (Canada), German, and Dutch (Nederlands), including data-model values (e.g. weather, current, tank type) and PDF exports.
+BlueDive is fully localized into English, French (Canada), German, Dutch (Nederlands), Norwegian Bokmål (Norsk bokmål), and Spanish (Español), including data-model values (e.g. weather, current, tank type) and PDF exports.
 
 When you change the language, reminders that are already scheduled — and their action buttons, such as **Remind in 1 Week** — switch to the new language right away. Notifications you have already received keep the language they arrived in. See [Notifications & Reminders](Notifications-and-Reminders).
 
@@ -28,6 +28,9 @@ To show these in another language as well, set BlueDive's language at the system
 Choose **System** to follow your device's appearance setting automatically (**Settings → Display & Brightness** on iPhone and iPad, **System Settings → Appearance** on Mac), or override it with **Light** or **Dark** mode directly. Switching to or from System closes Settings so the new appearance can be applied.
 
 Your appearance choice also applies to the BlueDive widgets, which update to match as soon as you change the setting.
+
+## Wide species photos
+**Wide species photos** is on by default. It shows species photos in a wider 3:2 format in the Marine Life list, on species pages and in the Edit Species image preview, instead of small squares. Photos that are taller than they are wide are cropped at the top and bottom, and can look slightly softer on the species page. Turn it off to see the same images as squares again. This is a display option only: your species images are stored exactly as before. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist).
 
 ## Related pages
 - [Settings Overview](Settings-Overview)

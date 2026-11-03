@@ -32,7 +32,7 @@ Tapping a single pin, or a dive within a cluster list, brings up a summary card 
 
 - The **site name**.
 - The **location and country**, shown with a location marker icon when the dive has GPS coordinates. If no name or country is recorded, it reads "Unknown location."
-- A **fish icon** when marine life was logged on the dive.
+- A **fish icon** when marine life was logged on the dive (VoiceOver reads it as "Has marine life sightings").
 - A **camera icon** when photos are attached to the dive.
 - **Max Depth**, **Duration**, and **Date**, each shown as a coloured badge like those in the dive list.
 - A **View Details** button that opens the dive's full [detail view](Dive-Detail-Overview-Tab).
@@ -43,7 +43,7 @@ Close the card with the X button in its top corner, or tap an empty area of the 
 
 ## Filtering the map
 
-Use the filter button in the top toolbar to narrow which dives are plotted. Like every main tab, the Map toolbar also has the diver filter, Settings, and iCloud sync status buttons at its leading edge. The filter sheet offers the same options as the Dives tab, including year, gas type, depth range, rating, country, dive type, tag, and marine life. When one or more filters are active, a count badge appears on the filter button and only matching dives are shown. See [Filtering Dives](Filtering-Dives) for details.
+Use the filter button in the top toolbar to narrow which dives are plotted. Like every main tab, the Map toolbar also has the diver filter, Settings, and iCloud sync status buttons at its leading edge. The filter sheet offers the same options as the Dives tab: year, country, dive type, tag, buddy, gas type, marine life, depth range, and rating. Year, country, dive type, tag, buddy, and gas type each have an **Include / Exclude** switch, so you can also plot every dive *except* those matching a value — for example, every dive without a particular buddy. When one or more filters are active, a count badge appears on the filter button and only matching dives are shown. See [Filtering Dives](Filtering-Dives) for details.
 
 A **diver filter** is also available so you can focus on a single diver's dives across the map. The filter options offered in the sheet are drawn from every diver's dives that have coordinates for the current Entry/Exit mode, so they reflect what is actually plottable; they are not narrowed to the selected diver. Map filters are separate from the Dives tab's and are cleared when you quit the app.
 

@@ -12,7 +12,7 @@ The **Tanks** card is where you choose which cylinder you are viewing and manage
 
 - When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total.
 - The **tank picker** menu lets you switch between cylinders. Each entry is labelled with its number and gas mix, for example "Tank 1 — Air" or "Tank 2 — Nitrox 32%".
-- The green **plus** button adds a new tank. A blank tank is created, selected, and its edit sheet opens so you can fill in its details right away.
+- The green **plus** button adds a new tank. A new tank (Air, with no other details yet) is created, selected, and its edit sheet opens so you can fill in its details right away.
 - The red **minus** button removes the tank you are currently viewing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder.
 
 All of the cards below update to reflect the tank currently selected here.
@@ -66,7 +66,7 @@ RMV and SAC cannot always be calculated. On a multi-tank dive, when a value is u
 
 Outside those two multi-tank cases (for example, a single-tank dive that simply lacks enough data), RMV or SAC can still show as a plain dash with no explanatory text.
 
-When RMV is calculated from a dive that was not recorded natively in bar and litres, an explanatory footnote with an asterisk (*) appears — only RMV carries this footnote, SAC and other values don't. The wording depends on your current pressure display preference: with **PSI** selected, it names the stored units and notes that the working pressure was used to convert cubic feet to litres; with **bar** or **Pa** selected, it just notes that RMV is only natively available in bar and litres.
+When RMV is calculated from a dive that was not recorded natively in bar and litres, an explanatory footnote with an asterisk (*) appears — only RMV carries this footnote, SAC and other values don't. The wording depends on your current pressure display preference: with **PSI** selected, it names the stored units and notes that the working pressure was used to convert cubic feet to litres; with **bar** or **Pa** selected, it names the stored units and notes that RMV is only natively available in bar and litres.
 
 ## Decompression & Algorithm
 

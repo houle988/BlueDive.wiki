@@ -30,6 +30,15 @@ BlueDive auto-detects the file format for you — you do not need to tell it whi
 
 If a file doesn't match any of these, you'll see an "Unrecognised file format" message.
 
+## Dive time, setpoints and surface pressure
+These values are imported as the file stores them:
+
+- **Dive time** — MacDive XML, UDDF, Subsurface and Garmin FIT files record the dive time in seconds, and the imported dive keeps it to the second: its **Duration** shows, for example, "1h 08m 34s", while the dive list shows the minutes, rounded to the nearest minute (30 seconds round up). A BlueDive file brings back the seconds only for dives that had a dive time in seconds when they were exported with BlueDive 2.1 or later; its other dives, and every dive in a file from an earlier version, are imported in whole minutes. Because UDDF has only one duration, a dive logged in whole minutes (for example a manual 45-minute dive) comes back from a UDDF export with seconds ("45m 00s") — the same time, written differently. Use a BlueDive file to move dives between BlueDive logbooks exactly as they are.
+- **CCR setpoints** — read from Subsurface (on CCR and PSCR dives), UDDF and BlueDive files, sample by sample. Bailouts to open circuit are followed, so no setpoint is carried into the open-circuit part of the dive. From Subsurface files, BlueDive also reads the PPO₂ the dive computer recorded itself.
+- **Surface pressure** — read from UDDF, Subsurface (from the dive's first dive computer) and BlueDive files, and shown in bar as **Surface Pressure** in the dive's Conditions tab (see [Dive Detail — Conditions Tab](Dive-Conditions-Tab)). A value outside 0.4–1.2 bar isn't imported. MacDive XML and Garmin FIT files carry no surface pressure.
+
+Dives imported with an earlier version of BlueDive keep what that version saved; to bring in these values, delete those dives and import the file again.
+
 ## Exporting a FIT file from the Garmin Dive app
 
 To send a dive from your Garmin device to BlueDive, use the **Garmin Dive** app (not Garmin Connect):
@@ -50,7 +59,7 @@ After you pick a file, BlueDive shows an import screen before the dives are adde
 In every case you can confirm with **Import** or back out with **Cancel**.
 
 ### Import Gear toggle
-The **Import Gear** toggle decides whether equipment items listed in the file are brought in alongside the dives. It is on by default and appears for BlueDive, UDDF, Subsurface, and MacDive imports. When it's on, gear from the file is added and linked to the imported dives; when it's off, only the dives are imported. MacDive gear types are mapped to BlueDive's own equipment categories — see [Equipment & Gear List](Equipment-Gear-List).
+The **Import Gear** toggle decides whether equipment items listed in the file are brought in alongside the dives. It is on by default and appears for BlueDive, UDDF, Subsurface, and MacDive imports. When it's on, gear from the file is added and linked to the imported dives; when it's off, only the dives are imported. Gear already in your logbook is matched first by its BlueDive identifier, then by its name and category together with its serial number — or, for an item without a serial number, its diver. In a BlueDive file, items with identifiers of their own stay separate records even when they share a name and serial number — for example two regulators of the same model — so each dive stays linked to the right one, and a gear file and a dive file can be imported in either order. MacDive gear types are mapped to BlueDive's own equipment categories — see [Equipment & Gear List](Equipment-Gear-List).
 
 ### Import Species toggle
 The **Import Species** toggle ("Add the file's species missing from the catalogue") appears only for BlueDive dive files that carry species. It is on by default.

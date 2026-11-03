@@ -12,6 +12,7 @@ The air conditions come first, then the water conditions. The fields appear on s
 - **Weather** — one of: Sunny (Day), Clear (Night), Cloudy, Overcast, Fog, Drizzle, Rain, Snow, Storm, or Variable
 - **Wind** — the wind strength, one of: Calm, Light, Moderate, Fresh, Strong, or Gale
 - **Wind Direction** — the wind direction, one of the eight compass points: N, NE, E, SE, S, SW, W, or NW
+- **Surface Pressure** — the atmospheric pressure at the surface recorded by your dive computer or the imported file (see [Surface pressure](#surface-pressure) below)
 - **Minimum Temperature** — the coldest temperature recorded during the dive, in your preferred unit
 - **Maximum Temp.** — the warmest temperature recorded during the dive, in your preferred unit
 - **Surface** — the state of the water surface, one of: Calm, Slightly choppy, Choppy, or Heavy swell
@@ -20,13 +21,26 @@ The air conditions come first, then the water conditions. The fields appear on s
 
 A divider separates each row.
 
-**On Mac:** in a wide window, the card is laid out in two columns — the air conditions (Air Temp., Weather, Wind, Wind Direction) on the left and the water conditions on the right. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac:** in a wide window, the card is laid out in two columns — the air conditions (Air Temp., Weather, Wind, Wind Direction, Surface Pressure) on the left and the water conditions on the right. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Temperatures
 
 The three temperature fields are shown in your preferred unit (see [Units & Preferences](Units-and-Preferences)) while remaining stored in the unit they were originally recorded in.
 
 The **Air Temp.** row reflects the surface air temperature rather than the water temperature.
+
+## Surface pressure
+
+**Surface Pressure** is the atmospheric pressure at the surface for this dive, as recorded by your dive computer or the file the dive was imported from. It is always shown in bar with three decimals (for example `1.013 bar`), whatever your pressure unit, and with your region's decimal separator. It shows an em-dash (—) when the dive has no recorded value. It is read-only: it does not appear in Edit Conditions.
+
+The value comes from:
+
+- a [Bluetooth sync](Importing-Dives-Bluetooth-Sync), for dive computers that record it (for example Shearwater, Suunto EON Steel, Heinrichs Weikamp OSTC, Mares iconHD, Divesoft and the Cressi Goa family). Downloading a dive again replaces the value only when the computer reports one;
+- a UDDF, Subsurface or BlueDive XML file that contains it.
+
+BlueDive never estimates it: dives entered by hand, dives from computers or files that record none, and dives imported with earlier versions have no value until they are downloaded again or re-imported from a file that has one. Only values between 0.4 and 1.2 bar are kept; anything else (such as the 0 some computers report) is ignored. When dives are merged, the earlier dive's value is kept, or the later one's if the earlier dive has none.
+
+When a dive has a surface pressure, BlueDive uses it to calculate PPO₂ and the GF99 and Surface GF values on the profile chart. Otherwise those calculations use the pressure for the site's altitude (sea level when no altitude is set). The surface pressure is also printed in the Site Details section of the PDF logbook.
 
 ## Visibility
 
@@ -47,7 +61,7 @@ To edit, select the Conditions tab and tap the pencil button. The **Edit Conditi
 If you have turned on **Fetch weather online** in **Settings → Online Services**, the Edit Conditions sheet starts with a **Fetch weather online** section:
 
 - **Fetch Weather** — looks up the weather from Open-Meteo for the dive site at the time the dive started, using the dive's entry GPS coordinates (or its exit coordinates when there is no entry point). It fills **Weather**, **Air Temp.**, **Wind**, and **Wind Direction**. The button is disabled until the dive has GPS coordinates — add them on the [Site Details](Dive-Site-Details-Tab) tab.
-- **Replace existing weather** (on by default) — when on, every field Open-Meteo returns a value for is replaced; when off, only empty fields are filled. Fields Open-Meteo has no value for are never cleared.
+- **Replace existing weather** — when on, every field Open-Meteo returns a value for is replaced; when off, only empty fields are filled. Fields Open-Meteo has no value for are never cleared. How the switch starts each time the sheet opens is set in **Settings → Online Services → Replace existing weather**: **Off**, **On**, or **Last Used** (the default), which starts it the way you last left it — off until you have changed it once.
 
 The fetched values only fill the sheet's fields: review them, then tap **Save** to keep them, or **Cancel** to discard them. See [Online Weather](Online-Weather) for what is sent, how to update the weather for all your dives at once, and the offer to fetch the weather after a Bluetooth download.
 

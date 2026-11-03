@@ -16,11 +16,13 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 - Units of measure (depth, tank pressure, temperature, tank volume, and weight) return to their defaults: metres, bar, Celsius, litres, and kilograms.
 - Appearance returns to **System**.
 - Language returns to **System**.
+- "Wide species photos" (Settings → Appearance & Language) is turned back on.
 - The "Filter unused tanks" Bluetooth import option is turned off.
 - Chart line visibility returns to its default set of lines.
 - "Hide early-cleared decompression stops" (Settings → Dive Profile) is turned off.
 - "Show photos on the profile" (Settings → Dive Profile) is turned back on.
-- "Show Samples tab" and "Search dive notes" (Settings → Dive Profile) are turned off.
+- "Show Samples tab", "Search dive notes" and "Format notes as Markdown" (Settings → Dive Profile) are turned off.
+- "Include GPS coordinates when copying a site" (Settings → Dive Profile) and "Replace existing weather" (Settings → Online Services) return to **Last Used**, and the last positions you gave those switches are forgotten, so both switches start off until you turn them on again.
 - "Show profile preview in dive list" (Settings → Dive Profile, Mac only) is turned back on.
 - "Fetch weather online" and "Look up species on iNaturalist" (Settings → Online Services) are turned off, so nothing is sent to Open-Meteo or iNaturalist until you turn them on again. "Common names language" returns to **App language**, and "Use iNaturalist common names" and "Use another Creative Commons photo" are turned back on.
 - "Auto-update dive numbers" (Settings → Dive Sequence) is turned off.
@@ -31,7 +33,7 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 
 Resetting preferences does **not** change your notification settings. The main Notifications toggle and the individual reminders for equipment maintenance, certification expiration, insurance expiration, and milestones keep their current values. If you want to change those, adjust them directly in the Notifications section of Settings.
 
-Your data and your iCloud sync preference are also left exactly as they were.
+Your data, your iCloud sync preference and the **BLE Diagnostic Logging** switch (Settings → Bluetooth Import) are also left exactly as they were.
 
 ## Erase all data
 
@@ -47,7 +49,7 @@ Your data and your iCloud sync preference are also left exactly as they were.
 - Gear groups
 - Dive computer sync fingerprints — so the **Known Dive Computers** list on the Bluetooth sync screen is emptied too, and the next sync with each computer downloads its whole history
 
-Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Photo files left behind on this device are deleted as well. Notifications already delivered to your lock screen or Notification Centre are not removed by this — clear those the usual way for your device.
+Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Photo files left behind on this device are deleted as well, including the temporary copies made to open photos in Quick Look. Notifications already delivered to your lock screen or Notification Centre are not removed by this — clear those the usual way for your device.
 
 BlueDive is explicit about the consequences before you confirm:
 
@@ -56,7 +58,7 @@ BlueDive is explicit about the consequences before you confirm:
 
 ### What happens during the erase
 
-1. After you confirm with **Erase All Data**, BlueDive shows "Erasing all data…" while it removes your records. The erase keeps running even if you leave the Data Management screen, and **Backup database** and **Convert photos** are greyed out until it's done.
+1. After you confirm with **Erase All Data**, BlueDive shows "Erasing all data…" while it removes your records. The erase keeps running even if you leave the Data Management screen, and **Backup database**, **Convert photos**, **Repair photos** and **Delete temporary files** are greyed out until it's done.
 2. Once the data is deleted, a completion message appears below the button. It asks you to watch the cloud icon on the main screen and wait for iCloud to finish uploading your deletions before closing the app. If any part of the erase did not fully succeed, the message also says how many errors occurred.
 3. Once the cloud icon confirms the sync is complete, close the app yourself.
 

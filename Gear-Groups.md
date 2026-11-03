@@ -50,7 +50,13 @@ The edit form shows all of your active equipment plus any inactive (retired) gea
 
 ## Using a group on a dive
 
-Open a dive and go to its **Equipment Used** card on the [Overview tab](Dive-Detail-Overview-Tab). Once you have at least one group, the card shows a tray button (accessibility label "Apply Gear Group"). Tap it and choose a group — each one is listed with its item count — to add all of its gear to the dive at once. Items already on the dive are skipped, so nothing is added twice. Every item in the group is added, including any inactive (retired) gear it still contains.
+Open a dive, go to its **Equipment** tab and tap the edit (pencil) button to open **Edit Equipment** (see [Dive Detail — Equipment Tab](Dive-Equipment-Tab)). Once you have at least one group, the **Quick Add** section shows a **From a Gear Group** card:
+
+1. Choose a group from the menu — each one is listed with its item count.
+2. Tap **Apply Gear Group** to add all of its gear to the dive at once.
+3. Tap **Save** to keep the changes, or **Cancel** to drop them.
+
+Items already on the dive are skipped, so nothing is added twice. Every item in the group is added, including any inactive (retired) gear it still contains. To copy the gear of another dive instead, use the **From Another Dive** card in the same section.
 
 ## Deleting a group
 
@@ -62,5 +68,5 @@ Deleting a group is permanent and removes only the group itself. The equipment i
 ## Related pages
 
 - [Equipment & Gear List](Equipment-Gear-List)
-- [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)
+- [Dive Detail — Equipment Tab](Dive-Equipment-Tab)
 - [Gear Service & Maintenance](Gear-Service-and-Maintenance)

@@ -15,7 +15,7 @@ Each trip is named after the location that appears most often among its dives, f
 
 ## Filtering by diver
 
-A **diver filter** is available in the toolbar. Choose a diver to show only that person's trips, or choose **All Divers** to see everyone's.
+A **diver filter** is available in the toolbar (**on Mac**, it is the first button in the bar at the bottom of the sheet). Choose a diver to show only that person's trips, or choose **All Divers** to see everyone's.
 
 When the selected diver has no dives at all, the screen names them directly (for example "No Trips for Anna"), explaining that no trips were found for the selected diver.
 
@@ -66,7 +66,7 @@ A grid of six stats summarizing the whole trip:
 A **🏆 Highlights** section calls out standout dives from the trip:
 
 - **Deepest Dive** — the dive with the greatest maximum depth, with its site and depth.
-- **Longest Dive** — the dive with the greatest duration, with its site and time.
+- **Longest Dive** — the dive with the greatest duration, with its site and time. When the dive computer or the imported file recorded the dive time to the second, the time includes the seconds (for example "1h 08m 34s"), and dives with the same minutes are ranked by their seconds.
 - **Best Dive** — the highest-rated dive, with its site and star rating (shown only when at least one dive is rated).
 
 ### All dives

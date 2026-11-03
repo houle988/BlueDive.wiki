@@ -2,7 +2,7 @@
 
 The filter sheet is available on the Dives tab (titled **Filters & Sort**, since sorting only applies to the Dives tab) and on the Map tab and Statistics dashboard (titled simply **Filters**, with no sort options). The Marine Life and Equipment tabs have filter sheets of their own — see [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist) and [Equipment Gear List](Equipment-Gear-List).
 
-**On Mac:** the sheet uses the extra width — chip rows wrap onto as many lines as needed instead of scrolling sideways, **Depth range** sits beside **Minimum rating**, and the sort options are in two columns. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac:** the sheet uses the extra width — the marine life and rating chips wrap onto as many lines as needed instead of scrolling sideways, **Depth range** sits beside **Minimum rating**, and the sort options are in two columns. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## How to open it
 
@@ -23,25 +23,33 @@ Your chosen sort field and direction are remembered and restored the next time y
 
 ## Filters
 
-Most sections build their chip options from your own logbook, so you only ever see values that actually appear in your data, and a category with no data of that kind is hidden automatically. This applies to Country, Dive type, Gas type, Tags, and Marine life. **Year**, **Depth range**, and **Minimum rating** are always shown regardless of your data, since they're plain numeric/star inputs rather than data-driven chip lists.
+Most filters build their options from your own logbook, so you only ever see values that actually appear in your data, and a filter with no data of that kind is hidden automatically. This applies to Country, Dive type, Tags, Buddies, Gas type, and Marine life. **Year**, **Depth range**, and **Minimum rating** are always shown.
 
-### Include / Exclude filters
+### Year, Country, Dive type, Tags, Buddies and Gas type
 
-Year, Country, Dive type, and Gas type each let you pick a single value from a row of chips. Tap **All** to clear the filter. Once you've selected a specific value, a small **Include / Exclude** switch appears — except Year, which has no **None** chip and always shows the switch once a year is picked. For Country, Dive type, and Gas type, selecting **None** hides the switch again (there's nothing to include/exclude when nothing is selected), and it resets back to **Include**:
+These six filters are rows of a single card, in this order: **Year**, **Country**, **Dive type**, **Tags**, **Buddies**, and **Gas type**. Each row shows the filter's name on the left and its current value on the right; tap or click the value to open a menu of the choices and pick one. The value reads **All** in grey while the filter is not set, and takes the row's colour once you choose something.
 
-- **Include** — show only dives that match the selected value.
-- **Exclude** — hide dives that match the selected value (the selected chip turns orange to signal exclusion).
+Every menu starts with **All**, which clears the filter. Country, Dive type, Tags, Buddies, and Gas type also offer **None**, to find dives where that field is empty (Year has no **None**). The remaining choices are the values found in your logbook.
 
-The individual categories:
+### Include / Exclude
+
+Once you choose a value other than **All** or **None**, an **Include / Exclude** switch appears under its row:
+
+- **Include** — show only dives that match the selected value. This is the default.
+- **Exclude** — hide dives that match the selected value. The row's value then reads "Not …" (for example "Not Egypt") in orange, so you can see at a glance that the filter is reversed.
+
+Choosing **All** or **None** hides the switch again and returns it to **Include**, as does resetting the filters.
+
+The individual filters:
 
 - **Year** — filter by the calendar year a dive took place.
-- **Country** — filter by the country of the dive site. A **None** chip is available to find dives with no country set.
-- **Dive type** — filter by the dive types you've assigned to your dives, such as Reef, Wreck, Cave, or Night. The list is drawn from the types you've actually used. A **None** chip finds dives with no type set. A dive can carry several types, and it matches whenever the selected type is among them.
-- **Gas type** — filter by the breathing gas used on the dive. Every tank counts, not just the first: the options include every gas used in any tank (so a gas used only as a deco or stage gas has its own chip), **Include** keeps dives where any tank uses the selected gas, and **Exclude** keeps dives where no tank uses it. The **None** chip shows dives that have no tanks recorded. Gas names (Air, Nitrox, Trimix, Heliox, Hypoxic) are shown in the app's language.
+- **Country** — filter by the country of the dive site. **None** finds dives with no country set.
+- **Dive type** — filter by the dive types you've assigned to your dives, such as Reef, Wreck, Cave, or Night. The list is drawn from the types you've actually used. **None** finds dives with no type set. A dive can carry several types, and it matches whenever the selected type is among them.
+- **Tags** — separate from Dive type, filter by any tags you've added to your dives. **None** finds dives with no tags. A dive matches whenever the selected tag is among its tags; excluding a tag shows every dive without it, untagged dives included.
+- **Buddies** — filter by the buddies recorded on your dives. The menu lists every buddy name in your logbook, sorted. **None** finds dives with no buddy recorded. A dive with several buddies matches whenever the selected buddy is among them; excluding a buddy shows every dive without that buddy, solo dives included. Names match exactly as entered, apart from spaces before or after them — so "Anna" and "anna" are listed as two buddies.
+- **Gas type** — filter by the breathing gas used on the dive. Every tank counts, not just the first: the options include every gas used in any tank (so a gas used only as a deco or stage gas has its own choice), **Include** keeps dives where any tank uses the selected gas, and **Exclude** keeps dives where no tank uses it. **None** shows dives that have no tanks recorded. Gas names (Air, Nitrox, Trimix, Heliox, Hypoxic) are shown in the app's language.
 
-### Tags
-
-Separate from Dive type, the **Tags** section lets you filter by any tags you've added to your dives. Like Dive type, the list of tags is built dynamically from your own data. Choose a tag to show only dives carrying it, tap **All** to clear the filter, or tap **None** to find dives with no tags. Tags do not offer an Include/Exclude switch.
+With VoiceOver, each row is read once with its current value (for example "Country, Egypt"), and the switch is labelled "Include or exclude".
 
 ### Marine life
 
@@ -84,7 +92,7 @@ The search field on the Dives tab works alongside the filters: a dive must match
 
 ## Diver filter
 
-Separate from the Filters & Sort sheet, a **Diver filter button** appears on every screen that supports it (Dives, Map, Statistics, Trips, Marine Life, Calendar, Documents, Equipment, and Diver Profile) — regardless of how many divers you have logged. On the main tabs (Dives, Map, Equipment, Marine Life, and Documents), it sits at the leading edge of the toolbar, next to the Settings and iCloud sync status buttons. Tap it to switch between viewing **All Divers** or a single specific diver. The list of divers offered is the same everywhere: anyone with a logged dive, a piece of gear, a certification, or an insurance policy on file. When a named diver is selected, the button shows their initials in a colour badge so you can see at a glance whose log you're viewing. The choice is remembered across the app.
+Separate from the Filters & Sort sheet, a **Diver filter button** appears on every screen that supports it (Dives, Map, Statistics, Trips, Marine Life, Calendar, Documents, Equipment, and Diver Profile) — regardless of how many divers you have logged. On the main tabs (Dives, Map, Equipment, Marine Life, and Documents), it sits at the leading edge of the toolbar, next to the Settings and iCloud sync status buttons. **On Mac**, in the Statistics, My Trips, Calendar, Diver Profile and Documents sheets, it is the first button in the bar at the bottom of the sheet. Tap it to switch between viewing **All Divers** or a single specific diver. The list of divers offered is the same everywhere: anyone with a logged dive, a piece of gear, a certification, or an insurance policy on file. When a named diver is selected, the button shows their initials in a colour badge so you can see at a glance whose log you're viewing. The choice is remembered across the app.
 
 If the selected diver has no matching records, most screens name them directly in the empty state — Dives, Statistics, Calendar, Marine Life, Trips, Documents, and Equipment each show their own version (for example "No Dives for Anna," "No Trips for Anna," "No Equipment for Anna"). The two exceptions: the **Map** tab has no special empty state at all — it just shows a map with no pins — and **Diver Profile** shows the diver's name in its header with all-zero stats, but falls back to the generic (non-personalized) "No Certifications for Diver" / "No Insurance for Diver" for those two sections specifically.
 

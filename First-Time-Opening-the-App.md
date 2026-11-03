@@ -6,11 +6,11 @@ These steps are the same on iPhone, iPad and Mac. On iPhone and iPad the notice 
 
 ## Intro Animation
 
-The first time you open BlueDive, and again the first time you open it after each update, a short animated sequence plays before anything else appears. To skip it, tap **Skip** — in the top-right corner on iPhone and iPad, or in the bottom-right corner of the window on Mac. You can replay it anytime from **Settings → About → Intro Animation**.
+The first time you open BlueDive, and again the first time you open a new version of the app (for example after updating from 2.0 to 2.1), a short animated sequence plays before anything else appears. To skip it, tap **Skip** — in the top-right corner on iPhone and iPad, or in the bottom-right corner of the window on Mac. You can replay it anytime from **Settings → About → Intro Animation**.
 
 ## Important Notice (Disclaimer)
 
-After the animation, the first screen you see is titled **Important Notice**, with the subtitle **Please read before continuing**. It also shows the current app version and build number (for example "Version 2.0-45") so you always know which version of the notice you are agreeing to.
+After the animation, the first screen you see is titled **Important Notice**, with the subtitle **Please read before continuing**. It also shows the current app version and build number (for example "Version 2.1-161") so you always know which version of the notice you are agreeing to.
 
 The notice covers three key points:
 
@@ -30,7 +30,7 @@ The **Continue** button stays greyed out and unavailable until the checkbox is t
 
 ### When the notice appears again
 
-The Important Notice appears the first time you open the app, and it reappears whenever you update BlueDive to a new version. This ensures you review the current notice after each update. As long as you stay on the same version, you will not see it again after accepting it once.
+The Important Notice appears the first time you open the app, and it reappears when you update BlueDive to a new version (for example from 2.0 to 2.1). This ensures you review the current notice with each new version. As long as you stay on the same version, you will not see it again after accepting it once — even if you install a newer build of that same version, such as a TestFlight build. A bug-fix update with its own version number (for example 2.1.1) counts as a new version.
 
 You can also review it anytime from **Settings → About → Disclaimer**. When reopened this way, it's just for reference — a close button appears and the sheet can be closed (or swiped away on iPhone and iPad) without ticking the checkbox again.
 
@@ -98,4 +98,4 @@ Answer **Turn On** or **Not Now**. Each question is asked only once, and never w
 
 ## After the Welcome Tour
 
-Once you have accepted the Important Notice, finished or skipped the Welcome Tour, and answered the online services questions, you land on the main app and can start logging dives. The Welcome Tour does not appear again automatically; the intro animation and the Important Notice return only after you update BlueDive. You can replay the Welcome Tour anytime from **Settings → About → Welcome Tour**.
+Once you have accepted the Important Notice, finished or skipped the Welcome Tour, and answered the online services questions, you land on the main app and can start logging dives. The Welcome Tour does not appear again automatically; the intro animation and the Important Notice return only after you update BlueDive to a new version. You can replay the Welcome Tour anytime from **Settings → About → Welcome Tour**.

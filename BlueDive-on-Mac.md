@@ -18,7 +18,7 @@ The five tabs — **Dives**, **Map**, **Equipment**, **Marine Life** and **Docum
 - The tab's own controls (for example **+**, **Filters** and the **…** menu on the Dives tab) are at the right.
 - On the Dives, Equipment and Marine Life tabs, the search field is in the toolbar and is always shown.
 
-The toolbar always shows icons only. Hover over an icon to see what it does.
+The toolbar always shows icons only. Hover over the diver filter, Settings or iCloud button (or a dive's **‹** and **›** buttons) to see what it does.
 
 ## Menu Bar Commands
 
@@ -37,6 +37,8 @@ Screens such as Settings, Statistics, My Trips, the Calendar, your Diver Profile
 - Close a sheet with its **Close** button, or press **Escape**.
 - When a sheet has a confirm button (such as **Save**, **Done** or **Add**), it is shown as the sheet's highlighted default button; press **Return** to use it.
 - When you open a page inside a sheet — for example a topic page in Settings, or a dive opened from Statistics or the Calendar — that page also has a **Close** button, and **Escape** closes the whole sheet. You don't need to go **Back** to the first page before closing.
+- A sheet's other buttons (such as **Filters**, **Export CSV**, **+** or **…**) are in the bar at the bottom of the sheet. In **Statistics**, **My Trips**, the **Calendar**, your **Diver Profile** and the **Documents** sheet opened from it, the **diver filter** is the first button of that bar.
+- A message shown when a sheet has nothing to list (for example **No Dives Match Filters** in Statistics or **No Trips** in My Trips) fills the whole sheet, which keeps its usual size.
 
 ## The Dive List
 
@@ -53,6 +55,8 @@ Above the dive list, BlueDive can show the full profile chart of the selected di
 - **Click** a dive to select it and see its profile. Until a dive is selected, the panel shows **Select a dive to preview its profile**.
 - **Double-click** a dive, or press **Return**, to open it.
 - Use the **↑** and **↓** arrow keys to move through the dives.
+
+When a search, a filter or the diver filter hides the selected dive, the preview is cleared.
 
 The preview is on by default. To turn it off, choose **View → Show Profile Preview** (**⇧⌘P**) or turn off **Settings → Dive Profile → Show profile preview in dive list**. With the preview off, a single click opens the dive, as on iPhone and iPad.
 
@@ -76,15 +80,20 @@ The Equipment, Documents and Marine Life tabs follow the Dives tab: in a wide wi
 Several screens use the extra width of the Mac window to show the same information side by side:
 
 - **Dive details** — the Dive Information, Site Details and Conditions cards use two columns; on the Gas tab the tank and gas cards sit beside the pressure and consumption card, and decompression stops get their own column; the chart controls and legend fit on one line, and the dive chart grows with the window height.
-- **Statistics** — the highlight tiles sit in two rows of three, and Favourite Sites sits beside At a Glance.
+- **Dive details, Equipment tab** — the gear used on the dive is shown in more columns as the window widens.
+- **Statistics** — the 12-Month Trends chips fit on one row, the highlight tiles sit in two rows of three, and Favourite Sites sits beside At a Glance. The Statistics sheet keeps its size even when macOS is set to always show scroll bars.
 - **Calendar** — months are shown side by side instead of one under the other.
 - **Diver Profile** — Next Goals sits beside Most Observed Creatures, and Certifications beside Insurance.
-- **Filters** — the filter chips wrap onto several lines instead of scrolling sideways, Depth range sits beside Rating, and the sort options are in two columns.
+- **Filters** — the marine life and rating chips wrap onto several lines instead of scrolling sideways, Depth range sits beside Minimum rating, and the sort options are in two columns.
 - **Certification and insurance details** — the rows are shown two per line.
 - **My Trips** — trips are shown as a grid of cards, and a trip's main statistics sit beside its Highlights.
 - **Gear service** — Next Maintenance sits beside Usage Statistics, and Recent Dives beside Maintenance & Notes.
 
 In a narrow window, these screens go back to the iPhone and iPad arrangement.
+
+## Dive Details
+
+On every tab of a dive's details, a line under the tab buttons shows the dive's number and site name, with its date and time on the right, so you always know which dive is open. It stays in place while you scroll and switch tabs. In a narrow window, the site name is shortened; the date is always shown in full.
 
 ## Moving Between Dives
 
@@ -92,7 +101,7 @@ On iPhone and iPad you swipe sideways to move to the previous or next dive. On a
 
 ## Photos
 
-On a Mac, the full-size photo viewer also offers **Save As**, which saves a copy of the photo with a standard Mac save panel. See [Dive Photos](Dive-Photos).
+On a Mac, the full-size photo viewer also offers **Save As**, which saves a copy of the photo with a standard Mac save panel. Click the photo to open it in **Quick Look**, in a window you can resize: zoom with a pinch on the trackpad, **⌥**-scroll or **⌘+** / **⌘−**, or choose **Open with Preview**. The Quick Look window shows the photo you are viewing and closes with the photo viewer; Quick Look's own controls follow your Mac's language. See [Dive Photos](Dive-Photos).
 
 ## Map
 

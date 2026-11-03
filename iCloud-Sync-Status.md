@@ -49,7 +49,7 @@ The account row shows the status of the iCloud account on this device. While the
 | Temporarily unavailable | iCloud is momentarily unreachable |
 | Could not determine | BlueDive wasn't able to determine the account status |
 
-If no iCloud account is available, a message suggests signing in through the device's system settings.
+When the status is **No account**, a message below it suggests signing in to iCloud in your device's settings.
 
 ### Export Sync Log
 

@@ -24,13 +24,15 @@ All other fields start empty (or at zero) and are ready for you to fill in durin
 
 Open the newly created dive from your list to reach the [Dive Detail View](Dive-Detail-Overview-Tab). The details are organized into categories, shown as tabs:
 
-- **Overview** — diver, dive number, date and time, dive centre, guide/instructor, captain, boat, entry type, buddies, weight, dive types, rating, tags, and notes. For manually created dives, this tab also lets you enter the **maximum depth**, **average depth**, **duration**, and **dive computer name and serial number**.
+- **Overview** — diver, dive number, date and time, dive centre, guide/instructor, captain, boat, entry type, buddies, weight, dive types, rating, and tags. For manually created dives, this tab also lets you enter the **maximum depth**, **average depth**, **duration**, and **dive computer name and serial number**.
 - **Site Details** — site name, country, location, difficulty, water type, body of water, and GPS coordinates (entry and exit) plus altitude. You can also copy all of a site's information from a previously logged dive.
 - **Conditions** — air temperature, weather, wind, wind direction, water temperatures, surface conditions, current, and visibility. If you use the online weather lookup, the weather, air temperature, and wind can be filled in for you from the dive's GPS coordinates — see [Online Weather](Online-Weather).
 - **Gas** — tank and gas mix information, including oxygen and helium percentages, tank volume, and start/end pressures. You can draw on your saved [Tank Templates](Tank-Templates) if you have them.
+- **Equipment** — the gear you used, picked from your equipment list, a gear group, or another dive. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
 - **Photos** and **Marine Life** — add photos and the critters you saw from their own tabs, using the buttons on their cards. See [Dive Photos](Dive-Photos) and [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist).
+- **Notes** — free-text notes about the dive, optionally formatted as Markdown. See [Dive Detail — Notes Tab](Dive-Notes-Tab).
 
-To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category. Make your changes and tap **Save** to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
+To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category (on the Overview tab, the **Edit Dive** sheet). Make your changes and tap **Save** to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
 
 The depth-over-time profile chart (on the Overview tab) and the raw sample data table (on the **Samples** tab, shown only when **Show Samples tab** is turned on in Settings → Dive Profile) both come from a dive computer and cannot be entered or edited by hand.
 
@@ -45,7 +47,13 @@ Duration is stored in whole minutes: a decimal entry is rounded to the nearest m
 - Numeric fields accept both a period (`.`) and a comma (`,`) as the decimal separator, so you can type numbers the way you normally would.
 - Many fields show a clear (✕) button to quickly empty them.
 - A field you don't change keeps its stored value exactly when you save, even if it is shown rounded — editing one field never rounds the others.
-- Several fields offer autocomplete suggestions drawn from your existing dives — for example diver names, buddies, sites, and dive centres — so repeated entries are faster and stay consistent.
+- Several fields offer autocomplete suggestions drawn from your existing dives — for example diver names, buddies, dive types, tags, sites, and dive centres — so repeated entries are faster and stay consistent. Suggestions are gathered when the edit sheet opens, so a value saved on another device while the sheet is open appears the next time you open it.
+
+### Buddies, dive types and tags
+
+In the **Edit Dive** sheet, **Buddies**, **Dive Type** and **Tags** are lists: type a name in **Add a buddy**, **Add a dive type** or **Add a tag** and tap **Add** (shown in grey and unavailable while the field is empty). As you type, up to five matching names already used in your logbook appear below the field; tap one to add it. Each entry appears as a chip with an ✕ to remove it.
+
+Capitals are ignored when checking for duplicates: if the dive already has "Reef", adding "reef" does nothing, and names already on the dive are not suggested. Names are always stored exactly as typed.
 
 ## Units
 
