@@ -47,7 +47,7 @@ The purchase price is shown rounded to two decimals on the edit screen. If you s
 ## The equipment list
 Items are grouped by category, and you can collapse or expand each category section. Each row shows the item's brand logo or category icon, its name with a status dot (green for active, red for inactive), its weight contribution (when set), the number of dives it has been used on, the diver's name (when set), and a service warning icon when service is due soon or overdue. Tap anywhere on a row to open the item.
 
-**On Mac:** in a wide window, each item fits on one line, with its values in columns under a header row that stays visible while you scroll: **Name**, **Model** (manufacturer and model), **Weight**, **Dives**, **Diver**, and **Next Service** — the next service date, shown in orange within 30 days and in red when service is due. In a narrower window the list goes back to the stacked rows described above. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac, and on iPad in a wide window:** each item fits on one line, with its values in columns under a header row that stays visible while you scroll: **Name**, **Model** (manufacturer and model), **Weight**, **Dives**, **Diver**, and **Next Service** — the next service date, shown in orange within 30 days and in red when service is due. In a narrower window the list goes back to the stacked rows described above. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Finding and filtering gear
 - **Search:** Use the search field to filter by equipment name or category. Categories are matched by their name in the app language as well as in English (for example "Fins" or "Palmes"). On iPhone and iPad the search field is always shown below the navigation bar; on Mac it is in the window toolbar.

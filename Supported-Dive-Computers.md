@@ -1,6 +1,6 @@
 # Supported Dive Computers
 
-BlueDive connects to dive computers over Bluetooth using its own forks of the open-source [libdivecomputer](https://github.com/houle988/libdivecomputer) and [libdc-swift](https://github.com/houle988/libdc-swift) libraries (LGPL-2.1). Support spans a wide range of consumer and technical-diving brands. The same computers are supported on iPhone, iPad and Mac — on a Mac, BlueDive uses its built-in Bluetooth (see [BlueDive on Mac](BlueDive-on-Mac)).
+BlueDive connects to dive computers over Bluetooth with its own Bluetooth engine, built on the open-source [libdivecomputer](https://github.com/libdivecomputer/libdivecomputer) library (LGPL-2.1), which it includes unchanged. Since BlueDive 2.2, this engine replaces the libdc-swift library earlier versions used; your known dive computers, sync bookmarks and downloaded dives carry over as they are, and dives are read as before, apart from the model-specific improvements listed below. Support spans a wide range of consumer and technical-diving brands. The same computers are supported on iPhone, iPad and Mac — on a Mac, BlueDive uses its built-in Bluetooth (see [BlueDive on Mac](BlueDive-on-Mac)).
 
 ## Brands with specific model icons/recognition
 BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the Scubapro Aladin Sport Matrix, the only recognized model without its own artwork, shows the Scubapro brand icon instead):
@@ -30,9 +30,20 @@ BlueDive has explicit model-level recognition for the following computers, showi
 Cressi computers are shown under their real model name in the scanner. Earlier versions of BlueDive showed many Cressi models as a Cressi Cartesio.
 
 ## What is downloaded
-Every computer sends its dive profile. Depending on the model, BlueDive also saves its gases and tank pressures, the maximum and average depth the computer recorded, its dive time to the second, the surface pressure and, on rebreathers, the CCR setpoints — see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer).
+Every computer sends its dive profile. Depending on the model, BlueDive also saves its gases and tank pressures, the maximum and average depth the computer recorded, its dive time to the second, the surface pressure, the time to surface (TTS) and remaining bottom time (RBT) and, on rebreathers, the CCR setpoints — see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer).
 
 Some models send more than others. For example, the Apeks DSX also sends its minimum and maximum temperatures, its decompression model (Bühlmann with gradient factors) and PPO₂ and CNS readings in the profile, and the Aqualung i770R its minimum temperature and water salinity. The Apeks DSX no longer reports salinity, because its value wasn't decoded correctly; DSX dives imported earlier keep the water type they were saved with.
+
+BlueDive 2.2 also includes a newer libdivecomputer, which brings a few improvements for specific models:
+
+- **Apeks DSX** — the helium content of gas mixes is now read correctly. To correct trimix dives downloaded earlier, download them again with [Download All Dives](Importing-Dives-Bluetooth-Sync#download-all-dives).
+- **Aqualung i330R and Apeks DSX** — a failed read of the computer's memory is retried a few times instead of ending the sync.
+- **Mares** (Icon HD family) — a dive whose data the computer reports as unavailable is downloaded with its summary only, instead of ending the download.
+
+## Pairing and serial checks
+
+- The Aqualung i330R and the Apeks DSX ask for a 6-digit PIN code the first time you connect; BlueDive keeps the pairing in your device's Keychain, so you are not asked again. See [Pairing with a PIN code](Importing-Dives-Bluetooth-Sync#pairing-with-a-pin-code).
+- When BlueDive recognizes a computer only by its name or model, it checks the serial number before transferring any dive, so it never downloads from another unit of the same model by mistake. See [Connecting a device the app already knows under a different pairing](Importing-Dives-Bluetooth-Sync#connecting-a-device-the-app-already-knows-under-a-different-pairing).
 
 ## How icons are chosen
 BlueDive picks the best available icon for each computer in three tiers:

@@ -14,6 +14,8 @@ Control which language BlueDive uses and how it looks.
 - **Theme** — choose **System** to follow your device's appearance, or override with **Light** or **Dark**.
 - **Wide species photos** — on by default. Shows species photos in a wider 3:2 format in Marine Life and on species pages. Photos that are taller than they are wide are cropped at the top and bottom. When off, species photos are shown as squares. Your stored images are not changed either way.
 
+- **Main Tabs** — choose the order of the main tabs (Dives, Map, Equipment, Marine Life, Documents) and which ones are shown. Dives always comes first. The new layout applies when you close Settings. See [The Main Screen](The-Main-Screen#choosing-and-ordering-the-tabs).
+
 Switching the language or theme to or from **System** closes the Settings screen so the new choice can be applied. See [Appearance & Language](Appearance-and-Language) for details.
 
 ### Units of Measure
@@ -51,17 +53,22 @@ Keep each diver's dive numbers and surface intervals accurate.
 - **Recalculate surface intervals** — recompute the surface interval for every dive, based on each diver's previous dive in chronological order. This is useful after importing or editing dives out of order. Dives that have no diver name are left unchanged. You are asked to confirm before it runs, and a confirmation appears when it finishes.
 - **Renumber dives** — reassign each diver's dive numbers sequentially in date order, starting at 1. Useful after importing logs from several sources where numbers ended up out of sequence. Dives without a diver name are not affected. You are asked to confirm first, and a confirmation appears when it finishes.
 - **Auto-update dive numbers** — off by default. When on, dive numbers and surface intervals are recalculated automatically whenever you add, delete, move, or change the date of a dive. Importing dives never triggers it, so run the two actions above after an import; when the toggle is off, use them whenever you're ready.
+- **Trips** — how dives are grouped into trips in My Trips and in the PDF logbook's Trip field:
+  - **Maximum days between dives** — 1 to 30 days, 3 by default. A dive joins the trip of the previous dive when it is no more than this number of days after it.
+  - **New trip when the country changes** — off by default. When on, a dive in a different country from the trip's earlier dives starts a new trip; dives without a country never start one.
+
+  Both are kept on each device and are not synced through iCloud. See [Dive Trips](Dive-Trips).
 - **Show database in Finder** — Mac only. Opens the folder containing your database files in Finder.
 
 ### Dive Profile
 Control what the dive profile chart, the dive details and the dive list show.
 - **Hide early-cleared decompression stops** — off by default. Sometimes a dive computer predicts a mandatory decompression stop but clears the obligation before you actually reach that depth. When this is turned on, the orange diamond marker for such a stop is hidden — on the dive profile chart, its tooltip and legend, and in the PDF logbook export. The shaded decompression-ceiling band and the **Deco** chart overlay itself are unaffected; only the mandatory-stop diamonds are filtered. This requires a dive with per-sample decompression data (Bluetooth sync, Garmin FIT, Subsurface XML, or BlueDive XML imports); MacDive and UDDF imports never carry this data.
 - **Show photos on the profile** — on by default. Each photo taken during the dive appears on the profile chart at the moment it was taken, at the depth recorded by your dive computer. Tap a thumbnail to open the photo. See [Dive Photos](Dive-Photos).
-- **Show Samples tab** — off by default. When on, the dive details show a **Samples** tab with the raw data recorded by your dive computer at each sample point. Long dives can take a moment to display in full. See [Dive Detail — Samples Tab](Dive-Samples-Tab).
 - **Search dive notes** — off by default. When on, the dive list search also looks in each dive's notes, ignoring capitals and accents. With a large logbook, search results can take a moment longer to appear. See [The Main Screen](The-Main-Screen).
 - **Format notes as Markdown** — off by default. When on, the dive's [Notes](Dive-Notes-Tab) tab and the PDF logbook show notes with Markdown formatting: headings, bold and italic text, lists, quotes, code blocks and tables. Notes are still saved, searched and exported exactly as you typed them.
 - **Include GPS coordinates when copying a site** — **Off**, **On** or **Last Used** (the default). Sets whether the **Include GPS Coordinates (Entry & Exit)** switch in Edit Site Details is on when the sheet opens. When that switch is on, **Copy from Existing Site** also copies the chosen site's entry and exit GPS coordinates and altitude; when off, the dive keeps its own. **Last Used** starts the switch the way you last left it, and off until you have turned it on once. See [Dive Detail — Site Details Tab](Dive-Site-Details-Tab).
-- **Show profile preview in dive list** — Mac only, on by default. Shows the profile chart of the selected dive above the dive list: click a dive to select it, double-click it or press Return to open it. When off, a click opens the dive. You can also switch it with **View → Show Profile Preview** (**⇧⌘P**). See [BlueDive on Mac](BlueDive-on-Mac).
+- **Show profile preview in dive list** — Mac and iPad, on by default. Shows the profile chart of the selected dive above the dive list; drag the line below the chart to resize it. On Mac, click a dive to select it, and double-click it or press Return to open it; you can also switch the preview with **View → Show Profile Preview** (**⇧⌘P**). On iPad, the preview appears in a wide window: tap a dive to select it, and tap it again to open it. When off, a click or tap opens the dive. See [The Main Screen](The-Main-Screen) and [BlueDive on Mac](BlueDive-on-Mac).
+- **Dive Detail Tabs** — choose the order of the dive detail tabs and which ones are shown, including the **Samples** tab (off by default), which shows the raw data recorded by your dive computer at each sample point; long dives can take a moment to display in full. Overview always comes first. Before BlueDive 2.2 the Samples tab had its own **Show Samples tab** switch on this page. See [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab#choosing-and-ordering-the-tabs) and [Dive Detail — Samples Tab](Dive-Samples-Tab).
 
 ### iCloud
 Manage syncing your dive data across your devices.
@@ -98,7 +105,7 @@ A backup, a photo conversion, a photo repair, an erase and a temporary-files del
 See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 
 ### About
-- **About BlueDive** — version and build number, the BlueDive website and support contact, a link to this documentation, contributors, and acknowledgements (libdivecomputer, LibDC-Swift, Open-Meteo and iNaturalist).
+- **About BlueDive** — version and build number, the BlueDive website and support contact, a link to this documentation, contributors, and acknowledgements (libdivecomputer, Open-Meteo and iNaturalist).
 - **Disclaimer** — review the safety disclaimer shown on first launch.
 - **Welcome Tour** — replay the feature walkthrough shown on first launch (see [First Time Opening the App](First-Time-Opening-the-App)).
 - **Intro Animation** — replay the animation shown the first time you opened BlueDive.

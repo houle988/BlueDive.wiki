@@ -1,6 +1,6 @@
 # BlueDive on Mac
 
-BlueDive is a native Mac app. It uses the same screens, tabs, sheets and settings as BlueDive on iPhone and iPad, so everything described in this manual applies on the Mac as well. Where the Mac window offers more room, some screens arrange the same information side by side or in columns, and a few controls are adapted to the mouse, trackpad and keyboard. This page describes those differences.
+BlueDive is a native Mac app. It uses the same screens, tabs, sheets and settings as BlueDive on iPhone and iPad, so everything described in this manual applies on the Mac as well. Where the Mac window offers more room, some screens arrange the same information side by side or in columns, and a few controls are adapted to the mouse, trackpad and keyboard. This page describes those differences. Since BlueDive 2.2, an iPad in a wide window uses many of the same layouts — the one-line lists, the profile preview above the dive list and the two-column dive details; see [The Main Screen](The-Main-Screen#on-ipad-in-a-wide-window).
 
 ## Requirements
 
@@ -12,7 +12,7 @@ The first time you open BlueDive on a Mac, the main window opens maximized on yo
 
 Closing the window does not quit BlueDive: it keeps running, so click its icon in the Dock or choose **File → New Window** to open the window again. To quit, choose **BlueDive → Quit BlueDive** (**⌘Q**).
 
-The five tabs — **Dives**, **Map**, **Equipment**, **Marine Life** and **Documents** — sit in the centre of the window's toolbar. On every tab:
+The tabs — **Dives**, **Map**, **Equipment**, **Marine Life** and **Documents** — sit in the centre of the window's toolbar. You can reorder them and hide the ones you don't use in **Settings → Appearance & Language → Main Tabs** (see [The Main Screen](The-Main-Screen#choosing-and-ordering-the-tabs)). With several windows open, each one applies a new layout when its own Settings sheet closes; windows you open afterwards use the saved layout. On every tab:
 
 - The **diver filter**, **Settings** and **iCloud** buttons are at the left of the toolbar.
 - The tab's own controls (for example **+**, **Filters** and the **…** menu on the Dives tab) are at the right.
@@ -55,10 +55,11 @@ Above the dive list, BlueDive can show the full profile chart of the selected di
 - **Click** a dive to select it and see its profile. Until a dive is selected, the panel shows **Select a dive to preview its profile**.
 - **Double-click** a dive, or press **Return**, to open it.
 - Use the **↑** and **↓** arrow keys to move through the dives.
+- **Drag the divider** between the chart and the list to give the chart more or less room. BlueDive remembers its position between launches; the chart always keeps room for its controls and legend, and the list keeps a few rows. For VoiceOver, the divider is an adjustable **Preview Height** element.
 
 When a search, a filter or the diver filter hides the selected dive, the preview is cleared.
 
-The preview is on by default. To turn it off, choose **View → Show Profile Preview** (**⇧⌘P**) or turn off **Settings → Dive Profile → Show profile preview in dive list**. With the preview off, a single click opens the dive, as on iPhone and iPad.
+The preview is on by default. To turn it off, choose **View → Show Profile Preview** (**⇧⌘P**) or turn off **Settings → Dive Profile → Show profile preview in dive list**. With the preview off, a single click opens the dive, as on iPhone. Turning the preview off also clears the selected dive.
 
 ### Deleting and moving dives
 
@@ -89,7 +90,7 @@ Several screens use the extra width of the Mac window to show the same informati
 - **My Trips** — trips are shown as a grid of cards, and a trip's main statistics sit beside its Highlights.
 - **Gear service** — Next Maintenance sits beside Usage Statistics, and Recent Dives beside Maintenance & Notes.
 
-In a narrow window, these screens go back to the iPhone and iPad arrangement.
+In a narrow window, these screens go back to the iPhone and iPad arrangement, and the dive chart's buttons fall back to two compact rows instead of being cut off.
 
 ## Dive Details
 
@@ -110,6 +111,8 @@ On the Map tab, the pop-up card for a selected dive or a group of dives is kept 
 ## Saving and Opening Files
 
 Exports, backups, diagnostic logs and fingerprint files are saved with the standard Mac save panel, where you choose the file name and location. Imports use the standard open panel.
+
+A file you open from outside BlueDive — by double-clicking it in Finder, or from Mail or AirDrop — is imported once, in a window that is already open; BlueDive opens a new window only when none is open. With several windows open, the file goes to the first window that handles it, which is not necessarily the front one. See [Importing Dives From a File](Importing-Dives-From-File).
 
 ## Show Database in Finder
 

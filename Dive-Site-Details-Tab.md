@@ -16,7 +16,7 @@ The tab presents a single **Site Details** card. Each row has an icon, a label, 
 - **Coordinates (exit)** — the GPS latitude and longitude of the exit point, shown to six decimal places. This is useful for drift and shore dives where you surface somewhere other than where you entered.
 - **Altitude** — the altitude of the site, shown in feet or metres depending on your unit preference.
 
-**On Mac:** in a wide window, the card's rows are laid out in two columns. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac and on a wide iPad:** the card's rows are laid out in two columns. See [BlueDive on Mac](BlueDive-on-Mac). On iPad, the same layout is used when the dive page is at least 900 points wide and the text size is below the accessibility sizes (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)); iPhone and narrower iPad windows keep one column.
 
 ## The map
 
@@ -80,11 +80,17 @@ A latitude must be between −90 and 90, and a longitude between −180 and 180.
 
 When at least one other dive in your logbook has a site name, the edit sheet starts with a **Copy from Existing Site** section. It lets you pick a site you've already logged and copy its details into the edit sheet in one tap — useful when you revisit a site.
 
-1. Tap the **Search sites…** field — before you type anything, it suggests your 3 most recently dived sites. Start typing to search by site name, location, or country instead; results narrow as you type.
+1. Tap the **Search sites…** field — before you type anything, it suggests the sites you dived near this dive's position (**Nearby**, see below) and your 3 most recently dived sites (**Recent**). Start typing to search by site name, location, or country instead; results narrow as you type.
 2. Toggle **Include GPS Coordinates (Entry & Exit)** to control whether entry and exit coordinates and altitude are also copied. How the switch starts each time the sheet opens is set in **Settings → Dive Profile → Include GPS coordinates when copying a site** (see below).
 3. Tap **Copy Site Information** to fill the edit sheet's fields with the selected site's details, then tap **Save** to keep them.
 
-Fields copied include: site name, country, location, difficulty, water type, and body of water. When the GPS toggle is on, entry and exit coordinates and altitude are also copied. When it is off, the dive keeps its own coordinates and altitude — for example the GPS position recorded by your dive computer.
+Fields copied include: site name, country, location, difficulty, water type, and body of water. When the GPS toggle is on, entry and exit coordinates and altitude are also copied. When it is off, the dive keeps its own coordinates and altitude — for example the GPS position recorded by your dive computer. A copied altitude is converted to this dive's unit (metres or feet) when the two dives were recorded in different units.
+
+#### Nearby sites
+
+When the dive has GPS coordinates (entry, or else exit), the suggestions start with a **Nearby** group: up to 3 sites of your other dives within **200 m** of this dive's position, closest first, each with its distance in your depth unit. Every diver's dives are searched, and a site with the same name as the one already in the **Site Name** field is left out. While no site is selected, a line under the section lists them (for example "Dived nearby: Reef (35 m) and Wall (120 m)"), so you know there are suggestions before you open the field. Sites shown under **Nearby** are not repeated under **Recent**.
+
+Picking a Nearby site turns **Include GPS Coordinates (Entry & Exit)** off, so copying names the dive without replacing its own, more precise coordinates. You can turn the switch back on before copying; picking another site or clearing the field turns it back on by itself. This automatic change is never remembered as your **Last Used** choice — only the times you flip the switch yourself are.
 
 #### How the GPS switch starts
 

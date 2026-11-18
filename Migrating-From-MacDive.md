@@ -11,12 +11,12 @@ The free script **macdive_to_bluedive.py** reads your MacDive database together 
 
 - dives with their gear, tanks, profile samples, events and gas switches;
 - your critters, as species in BlueDive's catalogue (name, species, category, size, notes and picture), with every sighting linked to its species — including critters tagged on photos;
-- the data your dive computer originally downloaded into MacDive, when MacDive kept it: the script decodes it and uses the computer's own profile, dive time, maximum depth, tank pressures, decompression stops and gas switches when they agree with MacDive's values;
+- the data your dive computer originally downloaded into MacDive, when MacDive kept it: the script decodes it and uses the computer's own profile, dive time, maximum depth, tank pressures, decompression stops and gas switches when they agree with MacDive's values. Since BlueDive 2.2, it also adds the time to surface (TTS) and remaining bottom time (RBT) the computer recorded, which MacDive's XML export doesn't carry, so a migrated dive shows them in the Samples tab and the chart's tooltip like a dive downloaded over Bluetooth;
 - gear, gear groups and service history, certifications, or the whole critter catalogue, each as its own file.
 
 Values are copied as stored in MacDive and are never converted. Distance, temperature, pressure and volume units are detected from the XML export's unit setting: **Metric** (metres, °C, bar, litres), **Canadian** (feet, °C, psi, cubic feet) or **Imperial** (feet, °F, psi, cubic feet).
 
-Not carried over: rebreather set-point switches (they are counted in the log), and the seconds of each dive time — dives from the script's file are imported in whole minutes, rounded to the nearest minute. MacDive's own XML export keeps the dive time to the second (see [Importing Dives From a File](Importing-Dives-From-File#dive-time-setpoints-and-surface-pressure)).
+Not carried over: rebreather set-point switches (they are counted in the log), and the seconds of each dive time — dives from the script's file are imported in whole minutes, rounded to the nearest minute. MacDive's own XML export keeps the dive time to the second (see [Importing Dives From a File](Importing-Dives-From-File#dive-time-setpoints-surface-pressure-tts-and-rbt)).
 
 ## Before you start
 
@@ -71,8 +71,9 @@ python3 macdive_to_bluedive.py MacDive.sqlite dives.xml --export dives --weight-
 
 ## Reading the results
 
-- **On screen**, the script ends with a summary: how many dives it matched to the XML export, the reasons any were not matched (for example `no_match` or `depth_mismatch`), how many species it wrote, and any critter pictures it could not find.
+- **On screen**, the script ends with a summary: how many dives it matched to the XML export, how many dives got TTS and RBT from the computer's original data, the reasons any were not matched (for example `no_match` or `depth_mismatch`), how many species it wrote, and any critter pictures it could not find.
 - **For dives**, it also writes a log file next to the output (for example `dives.log`). It describes each dive's sources — which values came from MacDive's database, the XML export or the dive computer's original data — the units used, and any values the computer's data replaced.
+- TTS and RBT come only from the computer's original data. A dive without it, or whose original data doesn't agree with MacDive and so keeps MacDive's own profile, has neither. RBT also needs air integration with gas time remaining turned on in the computer (on Shearwater, **GTR**).
 - A dive the script can't match to the XML export is still converted from the database; it only lacks what the XML export provides, such as MacDive's profile samples (the computer's original data can still provide a profile).
 
 ## Importing the files

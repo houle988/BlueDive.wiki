@@ -16,9 +16,11 @@ BlueDive is organized into five main tabs — along the bottom of the screen on 
 - **Marine Life** — your species catalogue: every species you have seen, with its sightings, photos and details.
 - **Documents** — track your diving certifications and diving insurance.
 
+You can reorder the tabs and hide the ones you don't use in **Settings → Appearance & Language → Main Tabs**; Dives always comes first.
+
 Every tab has the same three buttons at the top left: the **diver filter**, **Settings** and **iCloud sync status**. Your diver profile is reached from the Dives tab.
 
-BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make the most of a wide window — see [BlueDive on Mac](BlueDive-on-Mac).
+BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make the most of a wide window — see [BlueDive on Mac](BlueDive-on-Mac). An iPad in a wide window uses many of the same layouts — see [The Main Screen](The-Main-Screen#on-ipad-in-a-wide-window).
 
 ## Table of Contents
 
@@ -88,7 +90,7 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 
 The very first time you open BlueDive, a brief intro animation plays (you can skip it), followed by two steps that guide you before you reach the logbook:
 
-1. **Disclaimer** — a safety and usage disclaimer is presented full screen (in a sheet on Mac). Read it and accept it to continue. BlueDive is a dive logbook only — not a dive planning tool — and is not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears once after each new app version (for example, 2.0 → 2.1) so you can review any changes.
+1. **Disclaimer** — a safety and usage disclaimer is presented full screen (in a sheet on Mac). Read it and accept it to continue. BlueDive is a dive logbook only — not a dive planning tool — and is not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears once after each new app version (for example, 2.1 → 2.2) so you can review any changes.
 2. **Welcome Tour** — a short, five-page tour introduces what BlueDive can do. After you finish it, you land on the Dives tab and can start logging right away.
 
 Right after the tour, BlueDive asks once whether you want to fetch the weather online for your dives, and then whether you want to look up species on iNaturalist. Both are off unless you choose **Turn On**, and you can change them anytime in Settings → Online Services.
@@ -110,4 +112,4 @@ When your logbook is empty, the screen displays a **Ready?** heading with the me
 
 When the dives currently shown (after any search or filters) come from more than one diver name, the list automatically groups dives by diver, and each group can be collapsed or expanded. This depends on what's currently displayed, not simply how many divers exist in the app overall — see [The Main Screen](The-Main-Screen) for details.
 
-On a Mac, a wide window shows each dive on one line in aligned columns, with an optional profile preview of the selected dive above the list — see [BlueDive on Mac](BlueDive-on-Mac).
+On a Mac, and on an iPad in a wide window, each dive is shown on one line in aligned columns, with an optional profile preview of the selected dive above the list — see [BlueDive on Mac](BlueDive-on-Mac) and [The Main Screen](The-Main-Screen#on-ipad-in-a-wide-window).

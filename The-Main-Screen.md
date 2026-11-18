@@ -2,7 +2,7 @@
 
 The Main Screen of BlueDive is your home base. It shows your logbook of dives and gives you access to nearly everything else in the app through a set of buttons along the top, a search bar, and the tab bar. The tab bar is at the bottom of the screen on iPhone, at the top of the screen on iPad, and in the centre of the window's toolbar on Mac. This section provides an overview of the key components of the Main Screen.
 
-BlueDive has five tabs: **Dives**, **Map**, **Equipment**, **Marine Life** and **Documents**. Every tab shares the same three buttons at the top left — the **diver filter**, **Settings** and **iCloud sync status** — while the buttons at the top right belong to the tab you are on.
+BlueDive has five tabs: **Dives**, **Map**, **Equipment**, **Marine Life** and **Documents**. You can change their order and hide the ones you don't use (see [Choosing and ordering the tabs](#choosing-and-ordering-the-tabs) below). Every tab shares the same three buttons at the top left — the **diver filter**, **Settings** and **iCloud sync status** — while the buttons at the top right belong to the tab you are on.
 
 The _Diver filter button_ is shown on every screen that supports it, at any diver count — including when no divers have been added yet.
 
@@ -29,11 +29,23 @@ The **Main Screen** is made up of the following components: the diver filter, Se
 
 #### Tabs on iPad and other screens ####
 
-On an iPad, the tabs share the top bar with the toolbar buttons. When there isn't enough room for every tab name (for example on a smaller iPad in portrait, or in a language with longer names), BlueDive shows the last tabs as icons only — Documents first, then Marine Life, Equipment and Map as needed — so that the diver filter, Settings and iCloud buttons always stay reachable. The Dives tab always keeps its name.
+On an iPad, the tabs share the top bar with the toolbar buttons. When there isn't enough room for every tab name (for example on a smaller iPad in portrait, or in a language with longer names), BlueDive shows the last tabs in your tab order as icons only (with the default order: Documents first, then Marine Life, Equipment and Map, as needed), so that the diver filter, Settings and iCloud buttons always stay reachable. The Dives tab always keeps its name.
 
 On an iPhone Duo, when iOS moves the tab bar into a strip along the side of the screen, BlueDive keeps every tab's buttons together in one row at the top of the screen, so none of them is hidden in the system's overflow menu.
 
 **On Mac:** the toolbar shows the diver filter, Settings and iCloud buttons at the left and the tab's own buttons at the right, with the tabs in the centre. See [BlueDive on Mac](BlueDive-on-Mac).
+
+#### Choosing and ordering the tabs ####
+
+Open **Settings → Appearance & Language → Main Tabs** to arrange the tabs:
+
+- Each tab has a switch to show or hide it. **Dives** always comes first and is always shown.
+- **On iPhone and iPad**, drag a tab by its handle to move it. **On Mac**, choose a number from the position pop-up at the end of the tab's row.
+- **Restore Default Layout** puts the tabs back in their default order and shows them all again.
+
+The new layout applies when you close Settings: the tab bar is rebuilt once, with a short fade, and each tab returns to its first page. With the default layout, nothing changes. The layout is kept on each device and is not synced through iCloud.
+
+Hiding a tab hides only the tab; its data is kept. A gear, certification, insurance or species file opened while its tab (Equipment, Documents or Marine Life) is hidden is not imported: an alert explains that the tab is hidden and that you can show it again in **Main Tabs**, then open the file again.
 
 ### The Search Bar ###
 
@@ -67,7 +79,16 @@ Each row in the dive list summarizes a single dive at a glance:
 - The **gases** used on the dive appear below the date, each kind of gas once, in tank order (for example "Trimix + Nitrox"). A dive with no tanks recorded shows no gas.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.
 
-Touching a row opens the full details for that dive. Pressing and holding a row and choosing **Delete dive**, or swiping it to the left, lets you delete the dive after confirming; the confirmation reminds you that the dive's marine life sightings and photos are deleted with it, while your equipment is kept.
+Touching anywhere on a row opens the full details for that dive. Pressing and holding a row and choosing **Delete dive**, or swiping it to the left, lets you delete the dive after confirming; the confirmation reminds you that the dive's marine life sightings and photos are deleted with it, while your equipment is kept.
+
+#### On iPad in a wide window ####
+
+When the iPad window is wide — full screen, or a wide Split View or Stage Manager window — and the text size is below the accessibility sizes, the main lists use the same layouts as on Mac:
+
+- **One-line rows** — in the Dives, Equipment, Documents and Marine Life tabs, each item is shown on one line, with its values in aligned columns under column labels that stay pinned above the list as you scroll. The columns are the same as on Mac (see [BlueDive on Mac](BlueDive-on-Mac#columns-and-headers)).
+- **Profile preview** — above the dive list, BlueDive shows the profile chart of the selected dive. **Tap** a dive to select it and see its profile; **tap it again** to open it. The selected dive is highlighted and is the only one showing the **›** chevron. Drag the line below the chart to give it more or less room; its size is remembered. With VoiceOver, a dive row says what activating it does, and offers an **Open Dive** action. The preview is on by default; turn it off in **Settings → Dive Profile → Show profile preview in dive list** to open a dive with a single tap again.
+
+In a narrow window (Slide Over, a narrow Split View or Stage Manager window, or at accessibility text sizes) the iPad keeps the stacked rows and has no preview, so a tap opens the dive. The selected dive is kept while the window is narrow and shown again when you widen it. iPhone always uses the stacked rows.
 
 **On Mac:** in a wide window each dive is shown on one line, with its values in aligned columns under a header that stays visible as you scroll, and the selected dive's profile can be previewed above the list (the preview is cleared when a search, filter or diver filter hides the selected dive). Right-click a row to delete it, or swipe with two fingers on a trackpad. See [BlueDive on Mac](BlueDive-on-Mac).
 

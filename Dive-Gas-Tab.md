@@ -4,7 +4,7 @@ The **Gas** tab covers the breathing gas, cylinders, tank pressures, consumption
 
 Most of this information is populated from your dive computer during a [Bluetooth sync](Importing-Dives-Bluetooth-Sync). Manually-entered dives will have less of it filled in, but you can add and edit tanks yourself.
 
-**On Mac:** in a wide window, the **Tank and Gas Blend** and **Pressure & Consumption** cards sit side by side, and when the dive has deco stops recorded, they appear in their own column beside the algorithm, CNS, and dive type. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac and on a wide iPad:** the **Tank and Gas Blend** and **Pressure & Consumption** cards sit side by side, and when the dive has deco stops recorded, they appear in their own column beside the algorithm, CNS, and dive type. See [BlueDive on Mac](BlueDive-on-Mac). On iPad, the same layout is used when the dive page is at least 900 points wide and the text size is below the accessibility sizes (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)); iPhone and narrower iPad windows keep one column.
 
 ## Tanks
 

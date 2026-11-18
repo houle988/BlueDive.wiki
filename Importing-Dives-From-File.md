@@ -5,7 +5,9 @@ Besides live Bluetooth sync, BlueDive can import a dive log file exported from a
 ## Opening a file directly
 You can open a supported dive file without using the in-app import button. Tap the file anywhere on your device — in the Files app, as a Mail or Messages attachment, or received over AirDrop — and it opens in BlueDive immediately.
 
-**On Mac:** double-click the file in Finder, or Control-click it and choose **Open With → BlueDive**.
+**On Mac:** double-click the file in Finder, or Control-click it and choose **Open With → BlueDive**. The file is imported in the BlueDive window that is already open; a new window opens only when none is open.
+
+If BlueDive is already running on another tab, it switches to the **Dives** tab so you can see the import screen or any error message, then moves on to the right tab for gear, certification, insurance and species files. Each file is imported once, even with several BlueDive windows open on a Mac.
 
 Supported for direct open:
 - **BlueDive dive logs** (`.bluedive`) — tap to import, same **Import Options** sheet as the in-app picker
@@ -13,7 +15,7 @@ Supported for direct open:
 - **UDDF** (`.uddf`) — Universal Dive Data Format
 - **Subsurface** (`.ssrf`) — Subsurface dive log files
 
-Gear, certification, and insurance files exported by BlueDive (`.bluedive`) can also be opened this way — tapping them takes you straight to the Equipment or Documents tab and starts the correct import flow. A species catalogue file opens the Marine Life tab's catalogue import (see [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)), and a sync fingerprint file starts the fingerprint import (see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)).
+Gear, certification, and insurance files exported by BlueDive (`.bluedive`) can also be opened this way — tapping them takes you straight to the Equipment or Documents tab and starts the correct import flow. A species catalogue file opens the Marine Life tab's catalogue import (see [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)), and a sync fingerprint file starts the fingerprint import (see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)). If you have hidden the tab such a file belongs to (Equipment, Documents or Marine Life) in **Settings → Appearance & Language → Main Tabs**, the file is not imported: a message says the tab is hidden and asks you to show it again, then open the file again.
 
 ## Starting an import from within the app
 On the **Dives** tab, tap **+** → **Import**.
@@ -30,12 +32,14 @@ BlueDive auto-detects the file format for you — you do not need to tell it whi
 
 If a file doesn't match any of these, you'll see an "Unrecognised file format" message.
 
-## Dive time, setpoints and surface pressure
+## Dive time, setpoints, surface pressure, TTS and RBT
 These values are imported as the file stores them:
 
 - **Dive time** — MacDive XML, UDDF, Subsurface and Garmin FIT files record the dive time in seconds, and the imported dive keeps it to the second: its **Duration** shows, for example, "1h 08m 34s", while the dive list shows the minutes, rounded to the nearest minute (30 seconds round up). A BlueDive file brings back the seconds only for dives that had a dive time in seconds when they were exported with BlueDive 2.1 or later; its other dives, and every dive in a file from an earlier version, are imported in whole minutes. Because UDDF has only one duration, a dive logged in whole minutes (for example a manual 45-minute dive) comes back from a UDDF export with seconds ("45m 00s") — the same time, written differently. Use a BlueDive file to move dives between BlueDive logbooks exactly as they are.
 - **CCR setpoints** — read from Subsurface (on CCR and PSCR dives), UDDF and BlueDive files, sample by sample. Bailouts to open circuit are followed, so no setpoint is carried into the open-circuit part of the dive. From Subsurface files, BlueDive also reads the PPO₂ the dive computer recorded itself.
 - **Surface pressure** — read from UDDF, Subsurface (from the dive's first dive computer) and BlueDive files, and shown in bar as **Surface Pressure** in the dive's Conditions tab (see [Dive Detail — Conditions Tab](Dive-Conditions-Tab)). A value outside 0.4–1.2 bar isn't imported. MacDive XML and Garmin FIT files carry no surface pressure.
+
+- **Time to surface (TTS) and remaining bottom time (RBT)** — read sample by sample from Garmin FIT (time to surface and air time remaining), Subsurface and BlueDive files; UDDF files carry RBT only, as the format has no time-to-surface value. MacDive XML files carry neither. They appear in the Samples tab and the chart's tooltip (see [Dive Detail — Samples Tab](Dive-Samples-Tab)). In Subsurface files, an RBT of 0 means the computer reported none, so it isn't saved.
 
 Dives imported with an earlier version of BlueDive keep what that version saved; to bring in these values, delete those dives and import the file again.
 

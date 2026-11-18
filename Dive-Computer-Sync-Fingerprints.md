@@ -53,7 +53,7 @@ Setting the fingerprint to a value that no longer matches any dive on the comput
 
 If you want to set the sync bookmark to a particular point in time — so the next sync re-downloads only dives newer than that one — you can copy the fingerprint directly from any dive in your logbook:
 
-1. If the dive screen doesn't show a **Samples** tab, turn on **Show Samples tab** in **Settings → Dive Profile** — the tab is hidden by default (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
+1. If the dive screen doesn't show a **Samples** tab, turn on **Samples** in **Settings → Dive Profile → Dive Detail Tabs** — the tab is hidden by default (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
 2. Open the dive in your logbook.
 3. Tap the **Samples** tab (waveform icon).
 4. The **Fingerprint** section shows the hexadecimal value associated with that dive. Tap the copy button at the top-right of the section to copy it.

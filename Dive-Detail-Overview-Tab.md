@@ -4,7 +4,17 @@ Tapping a dive in your logbook opens its Dive Detail view, organized into tabs. 
 
 ## The tab bar
 
-The tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Equipment**, **Photos**, **Marine Life**, **Notes**, and **Samples**. The **Samples** tab is hidden unless you turn on **Show Samples tab** in **Settings → Dive Profile** (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
+By default, the tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Equipment**, **Photos**, **Marine Life**, **Notes**, and **Samples**. The **Samples** tab is hidden until you turn it on (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
+
+### Choosing and ordering the tabs
+
+In **Settings → Dive Profile → Dive Detail Tabs** you can reorder the tabs and switch off the ones you do not use:
+
+- Each tab has a switch to show or hide it. **Overview** always comes first and is always shown (it is marked **Always shown**).
+- **On iPhone and iPad**, drag a tab by its handle to move it. **On Mac**, choose a number from the position pop-up at the end of the tab's row.
+- **Restore Default Layout** puts the tabs back in their default order, shows every tab again and turns the **Samples** tab off. It is greyed out while the default layout is in use.
+
+The layout is kept on each device and is not synced through iCloud. A dive opened directly on a tab you have hidden (for example **Marine Life**, from a species page) opens on **Overview** instead.
 
 When the tab bar is wider than the screen (typically on iPhone), a translucent arrow appears on each edge that still has hidden tabs, and the tabs beneath it fade out. Tap an arrow to bring the next hidden tab into view — this scrolls the bar without changing the tab you're viewing. Selecting a tab, or opening a dive directly on a later tab (for example **Marine Life**, from a species page), centres that tab in the bar. When every tab fits, as is usual on iPad and Mac, no arrows are shown.
 
@@ -47,7 +57,12 @@ Points where you switched gas are marked along the depth line (labelled **G1**, 
 
 The depth scale always reaches the deeper of the dive's recorded maximum depth and its deepest profile sample, so no part of the profile is ever cut off — even when your dive computer recorded a maximum slightly different from its logged samples. The plot ends on the depth gridline at or just below that deepest point. The time axis covers the longer of the recorded profile and the dive time.
 
-**On Mac:** the chart grows with the window height, and the metric buttons and the legend fit on one line when the window is wide enough.
+**On Mac and on a wide iPad:**
+
+- The metric buttons sit on one row and the legend on one line (its groups separated by "|") when the window is wide enough, falling back to two lines, then to the usual stacked layout. On iPad this applies in a wide window — full screen, or a wide Split View or Stage Manager window — below the accessibility text sizes.
+- The chart grows with the window height: it takes about 45 % of the visible height, between 300 and 600 points, and follows rotation and resizing. On iPad this needs the dive page to be at least 900 points wide (the Mac window's minimum), so iPad mini or an 11-inch iPad in portrait, narrow windows and accessibility text sizes keep the standard 300-point chart.
+
+iPhone keeps the stacked buttons and the 300-point chart.
 
 ### Extra metric overlays
 
@@ -65,6 +80,10 @@ The extra metric is read against the **right-hand axis**. Its values sit on the 
 When the dive has no usable readings for the metric, a standard scale is used instead (for example 0–300 bar for pressure, or 0–100 min for NDL).
 
 The legend beneath the chart always includes the depth line's ascent-rate colour key (Normal/Fast/Dangerous). It also names the extra metric you chose with the range recorded on this dive, lowest to highest — one entry per tank for pressure on a multi-tank dive (**T1 Pressure**, **T2 Pressure**, …) and one entry per O₂ sensor for PPO₂ when the dive has sensor readings — and lists **Gas switch** when the dive has gas changes, the Deco entries described below when Deco is shown, and the setpoint entries on CCR dives. Touch and drag across the chart (or hover on Mac) to see the values at that moment in a tooltip.
+
+When your dive computer recorded them, the tooltip also shows the **time to surface** ("TTS 12 min") and, with **Pressure** selected, the **remaining bottom time** from air integration ("RBT 25 min"). Both are shown exactly as the dive computer reported them, rounded up to the next whole minute, and are never estimated; see [Dive Detail — Samples Tab](Dive-Samples-Tab) for which dives have them.
+
+In a short chart — for example the profile preview above the dive list — the tooltip spreads its rows over several side-by-side columns when one column would be taller than the chart, and it always stays within the chart's width.
 
 ### PPO₂ overlay
 
@@ -160,16 +179,16 @@ This section lists the people and details associated with the dive:
 
 Each entry shows a dash when it hasn't been filled in.
 
-**On Mac:** in a wide window, this card is laid out in two columns.
+**On Mac, and on iPad when the dive page is at least 900 points wide (see above):** this card is laid out in two columns. VoiceOver reads the left column first, then the right one.
 
 ## Equipment and notes have moved
 
 A dive's equipment and its notes each have their own tab:
 
-- **Equipment** (after **Gas**) — the gear used on the dive and its total weight. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
-- **Notes** (after **Marine Life**) — the dive's notes in full, optionally formatted as Markdown. See [Dive Detail — Notes Tab](Dive-Notes-Tab).
+- **Equipment** (after **Gas** by default) — the gear used on the dive and its total weight. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
+- **Notes** (after **Marine Life** by default) — the dive's notes in full, optionally formatted as Markdown. See [Dive Detail — Notes Tab](Dive-Notes-Tab).
 
-Where their cards used to be, at the bottom of the Overview, an **Equipment Has Moved** banner and a **Notes Have Moved** banner point to the new tabs. Tap a banner to open its tab from the top. Tap its **X** to hide it for good on this device; each banner is hidden separately.
+Where their cards used to be, at the bottom of the Overview, an **Equipment Has Moved** banner ("Equipment now has its own tab.") and a **Notes Have Moved** banner ("Notes now have their own tab.") point to the new tabs. Tap a banner to open its tab from the top. Tap its **X** to hide it for good on this device; each banner is hidden separately. A banner is not shown while its tab is hidden in **Dive Detail Tabs**.
 
 ## Photos and marine life
 

@@ -21,7 +21,7 @@ The air conditions come first, then the water conditions. The fields appear on s
 
 A divider separates each row.
 
-**On Mac:** in a wide window, the card is laid out in two columns — the air conditions (Air Temp., Weather, Wind, Wind Direction, Surface Pressure) on the left and the water conditions on the right. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac and on a wide iPad:** the card is laid out in two columns — the air conditions (Air Temp., Weather, Wind, Wind Direction, Surface Pressure) on the left and the water conditions on the right. See [BlueDive on Mac](BlueDive-on-Mac). On iPad, the same layout is used when the dive page is at least 900 points wide and the text size is below the accessibility sizes (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)); iPhone and narrower iPad windows keep one column.
 
 ## Temperatures
 

@@ -1,6 +1,6 @@
 # Appearance & Language
 
-Open **Settings → Appearance & Language** to choose the language BlueDive uses and how it looks. The Language card comes first, followed by the Theme card and the Wide species photos card.
+Open **Settings → Appearance & Language** to choose the language BlueDive uses and how it looks. The Language card comes first, followed by the Theme card, the Wide species photos card and the Main Tabs card.
 
 The **Appearance & Language** row on the main Settings screen shows the language and theme currently in use, for example "Deutsch · Light". When a setting is **System**, the row shows what your device actually uses rather than the word "System". The language is always written in its own language, so you can find the row even if you can't read the language the app is currently shown in.
 
@@ -31,6 +31,9 @@ Your appearance choice also applies to the BlueDive widgets, which update to mat
 
 ## Wide species photos
 **Wide species photos** is on by default. It shows species photos in a wider 3:2 format in the Marine Life list, on species pages and in the Edit Species image preview, instead of small squares. Photos that are taller than they are wide are cropped at the top and bottom, and can look slightly softer on the species page. Turn it off to see the same images as squares again. This is a display option only: your species images are stored exactly as before. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist).
+
+## Main Tabs
+**Main Tabs** opens a page where you choose the order of the main tabs — **Dives**, **Map**, **Equipment**, **Marine Life** and **Documents** — and which ones are shown. **Dives** always comes first and is always shown. On iPhone and iPad, drag a tab by its handle to move it; on Mac, choose its position from the pop-up on its row. **Restore Default Layout** brings back the default order with every tab shown. The new layout applies when you close Settings. See [The Main Screen](The-Main-Screen#choosing-and-ordering-the-tabs).
 
 ## Related pages
 - [Settings Overview](Settings-Overview)

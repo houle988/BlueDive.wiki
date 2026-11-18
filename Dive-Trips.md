@@ -4,14 +4,22 @@ Open this screen from the **more options menu** (three-dot button) in the Dives 
 
 ## How trips are grouped
 
-BlueDive builds trips purely from the timing of your dives:
+BlueDive builds trips from the timing of your dives and, if you choose, their country:
 
-- Your dives are sorted by date, and any run of dives where each dive is **within 7 full days of the previous one** is grouped into a single trip — a gap of 7 days and several hours still counts as within the window, since only whole elapsed days are compared.
-- A gap of **8 or more full days** between two consecutive dives starts a new trip.
+- Your dives are sorted by date, and a dive joins the trip of the previous dive when it starts **no more than 3 days** after it (the default). Only whole elapsed days are compared, so a gap of 3 days and several hours still counts as within the window; a gap of 4 or more full days starts a new trip.
+- The gap is measured between consecutive dives, not from the start of the trip, so regular diving every few days (at home, for example) keeps extending the same trip.
+- When **New trip when the country changes** is on, a dive in a different country from the trip's earlier dives also starts a new trip, even within the gap. Countries are compared as typed, ignoring upper/lower case and surrounding spaces. A dive without a country never starts a new trip, and never lets dives in two different countries share one.
 
-Because grouping is based on time gaps alone, dives at different destinations that fall within the same window are still combined into one trip. Location is used only to give each trip a friendly name — it does not affect how dives are grouped.
+Both rules are set in **Settings → Dive Sequence → Trips**:
 
-Each trip is named after the location that appears most often among its dives, followed by the year of the trip's first dive (for example, **Cozumel 2026**) — a trip that runs over New Year carries the earlier year. Trips are listed with the most recent first.
+- **Maximum days between dives** — from 1 to 30 days (default 3).
+- **New trip when the country changes** — off by default.
+
+My Trips regroups your dives as soon as either setting changes, and the **Trip** field of the PDF logbook follows the same settings (see [Exporting a Dive](Exporting-a-Dive)). The settings are kept on each device and are not synced through iCloud, so set them on each device you use.
+
+Before BlueDive 2.2, the gap was fixed at 7 days and the country was never considered; if you never change the setting, your trips regroup with the new 3-day default.
+
+Each trip is named after the location that appears most often among its dives, followed by the year of the trip's first dive (for example, **Cozumel 2026**) — a trip that runs over New Year carries the earlier year. Empty locations are skipped: when none of the trip's dives has a location, the trip is named after its most common dive site, then its main country, and as a last resort simply **Trip**. When two names are equally common, the one that appears first wins, so a trip keeps the same name from one opening to the next. Trips are listed with the most recent first.
 
 ## Filtering by diver
 
@@ -35,6 +43,7 @@ Every trip card has:
 
 - A **header image**. If any dive in the trip has photos, the cover is the earliest photo of the first dive that has one. Otherwise the card shows a coloured gradient chosen consistently for the trip's most-common dive site (not the trip's title location).
 - The **trip name** and its **date range** overlaid on the header.
+- The trip's **countries** under the dates, each with its flag when the name is a known country (for example "🇪🇬 Egypt"). A trip in several countries shows the two with the most dives, followed by "+N" for the others (for example "🇩🇪 Germany · 🇨🇭 Switzerland +1"). Countries are shown exactly as typed in your dives, so they are not translated. VoiceOver reads every country, without the flags.
 - A row of four quick stats:
   - **Dives** — the number of dives in the trip.
   - **Total** — the combined underwater time.

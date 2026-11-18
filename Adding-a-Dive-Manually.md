@@ -34,7 +34,7 @@ Open the newly created dive from your list to reach the [Dive Detail View](Dive-
 
 To edit any category, select its tab and tap the **pencil** (edit) button. An edit sheet opens with the fields for that category (on the Overview tab, the **Edit Dive** sheet). Make your changes and tap **Save** to apply them, or **Cancel** to discard them. Repeat for as many categories as you need.
 
-The depth-over-time profile chart (on the Overview tab) and the raw sample data table (on the **Samples** tab, shown only when **Show Samples tab** is turned on in Settings → Dive Profile) both come from a dive computer and cannot be entered or edited by hand.
+The depth-over-time profile chart (on the Overview tab) and the raw sample data table (on the **Samples** tab, shown only when it is turned on in Settings → Dive Profile → Dive Detail Tabs) both come from a dive computer and cannot be entered or edited by hand.
 
 ## Depth, duration, and computer fields
 

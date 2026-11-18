@@ -30,7 +30,7 @@ Sightings whose name is not in the catalogue yet (for example sightings imported
 
 Tap a species to open its [species page](#species-pages) in a sheet.
 
-**On Mac:** in a wide window, each species fits on one line with aligned columns (**Name**, **Scientific Name**, **Last Seen**, **Quantities**, **Dives**) and a column header at the top of the list. When the window narrows, the rows switch back to the stacked layout.
+**On Mac, and on iPad in a wide window:** each species fits on one line with aligned columns (**Name**, **Scientific Name**, **Last Seen**, **Quantities**, **Dives**) and a column header at the top of the list. When the window narrows, the rows switch back to the stacked layout.
 
 ### Searching
 

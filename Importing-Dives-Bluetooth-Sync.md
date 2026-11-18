@@ -49,6 +49,16 @@ Sometimes a computer you've synced before shows up as a new, unrecognized device
 
 This keeps your dive history and sync bookmark attached to the right computer even when its Bluetooth identity changes.
 
+Because the match is made on the name or model only, BlueDive checks the computer's serial number as soon as it connects, before any dive is transferred. If another unit of the same model answered — for example a buddy's computer that was also on — nothing is downloaded or stored, and the sync ends with a message that the connected dive computer is not the one you chose and that it reported another serial number. Turn off the other dive computer, then try again. The same check applies when you tap a known computer after reinstalling the app.
+
+## Pairing with a PIN code
+
+Some dive computers, such as the Aqualung i330R and the Apeks DSX, require pairing with a code. When you connect to one for the first time, a **Pair Dive Computer** prompt asks you to enter the 6-digit PIN code shown on the dive computer's screen; tap **Pair** to continue, or **Cancel** to stop. BlueDive keeps the pairing in your device's Keychain, so you are not asked again on the next sync. If the dive computer refuses the connection (for example after a wrong code), the sync ends with "The dive computer refused the connection. Check the PIN code and try again." The prompt closes by itself after 5 minutes without an answer.
+
+## When the dive computer has forgotten the pairing
+
+If you remove the pairing on the dive computer's side (or reset the computer), it no longer accepts your phone, tablet or Mac. BlueDive then shows a message that the dive computer no longer recognizes this device. To fix it, forget the dive computer in your device's Bluetooth settings, turn Bluetooth on the dive computer off and on, then try again.
+
 ## What BlueDive saves from your dive computer
 Along with the profile, gases and tank pressures, each downloaded dive keeps these values as the dive computer recorded them — BlueDive doesn't estimate them:
 
@@ -56,9 +66,10 @@ Along with the profile, gases and tank pressures, each downloaded dive keeps the
 - **Average depth** — the computer's own average where it records one (for example Mares, Cressi, Heinrichs Weikamp OSTC, Seac, Divesoft, Deep Six, McLean, the Aqualung i330R and the Apeks DSX); otherwise it's calculated from the profile. Shearwater computers record no average: for dives in their current log format, the calculated average ends at the computer's dive time, leaving out the samples logged at the surface afterwards.
 - **Duration** — the dive time the computer recorded, to the second when the computer records seconds. The dive's **Duration** card shows it (for example "1h 08m 34s"), and a separate **Profile Time** card shows the length of the recorded profile, which is often a little longer because many computers keep logging for a while at the surface (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)). The dive list shows the duration in minutes, rounded to the nearest minute. When the computer records no dive time, the duration is the length of the profile in whole minutes.
 - **Surface pressure** — the atmospheric pressure at the surface, for the computers that record it (including Shearwater, Suunto EON Steel, Heinrichs Weikamp OSTC, Mares, Divesoft and Cressi). It appears as **Surface Pressure** in bar in the dive's Conditions tab (see [Dive Detail — Conditions Tab](Dive-Conditions-Tab)), and the profile chart's PPO₂, GF99 and Surface GF use it instead of the pressure worked out from the site's altitude. A value outside 0.4–1.2 bar, such as the 0 some computers report when they have none, isn't saved.
+- **Time to surface (TTS) and remaining bottom time (RBT)** — for each profile sample where the computer recorded them, shown in the Samples tab and the chart's tooltip (see [Dive Detail — Samples Tab](Dive-Samples-Tab)). RBT needs air integration with gas time remaining turned on in the computer.
 - **CCR setpoints** — on rebreather dives, the setpoint at each profile sample, shown on the profile chart and in the **SP** column of the Samples tab (see [Dive Detail — Samples Tab](Dive-Samples-Tab)). After a bailout to open circuit, the open-circuit samples carry no setpoint or loop PPO₂. A few computers, such as the Deep Six Excursion, can't report a bailout. Open-circuit dives are unaffected.
 
-Dives downloaded with an earlier version of BlueDive keep the depths and duration that version saved, and have no surface pressure or setpoints; [Download All Dives](#download-all-dives) replaces them with the computer's values.
+Dives downloaded with an earlier version of BlueDive keep the depths and duration that version saved, and have no surface pressure, setpoints, TTS or RBT; [Download All Dives](#download-all-dives) replaces them with the computer's values.
 
 ## Fingerprints — how BlueDive avoids re-downloading everything
 Each synced dive computer has a **fingerprint**: a bookmark of the last dive already downloaded. Normally, only dives newer than the last sync are fetched.
@@ -74,7 +85,7 @@ Because the computer's own values replace the stored ones, re-downloading dives 
 
 - **Depths** — the maximum and average depth become the values the computer recorded (see [What BlueDive saves from your dive computer](#what-bluedive-saves-from-your-dive-computer)), which can differ from the earlier values by a few tenths of a metre.
 - **Duration** — the dive gets the computer's own dive time, with its seconds when the computer records them, and its minutes in the dive list can change by one (for example 70 → 69): many computers keep logging for a while at the surface after their dive time ends.
-- **CCR setpoints and surface pressure** — dives downloaded before BlueDive saved them are filled in.
+- **CCR setpoints, surface pressure, TTS and RBT** — dives downloaded before BlueDive saved them are filled in.
 - **Tanks** — each gas stays on the same air-integrated transmitter as in the first download (Shearwater computers don't say which gas each transmitter was on, so BlueDive matches them from the pressure drops in the profile, as it does on the first download), and tanks for gases without a transmitter, such as a stage without a pod, are kept. Tank volume, working pressure, material and type follow the tank's position: if you reordered the tanks with **Tank Number** when editing a tank, a re-download brings back the computer's order. Dives a previous re-download mixed up are corrected by downloading them again.
 - **Merged dives** — a dive from this computer that you combined with another using [Merge Dives](Merging-Dives) goes back to the computer's original single dive, and a second dive that came from the same computer is downloaded again as a dive of its own.
 
@@ -99,32 +110,34 @@ You can read more about all sync options by tapping the **info** button in the t
 
 ## The sync in progress
 
-The top of the screen shows the current stage with an icon and status text:
+The top of the screen shows the current stage, with its icon before the title and a one-line status below it:
 - **Searching** while scanning for computers.
 - **Connecting** while establishing the link.
 - **Downloading**, with a progress bar and a running count of dives downloaded.
 - **Importing** while saving dives to your logbook.
 
-The **Close** button (✕) in the toolbar is disabled while a sync is actually in flight — during Connecting, Downloading, and Importing — so you can't accidentally interrupt an unsafe teardown, and swiping to dismiss the screen is blocked for the same reason. It's available before a sync starts, once it completes, or after an error; tapping it then stops scanning and closes the whole scanner screen.
+While BlueDive connects to or downloads from the dive computer, a **Cancel Download** button appears in the toolbar (on Mac, in the bar at the bottom of the sheet). Tapping it stops the sync and returns you to the Sync screen: the dives already downloaded in this sync are discarded, nothing is added to your logbook, and the computer's sync bookmark is not moved, so the next sync downloads the same dives again. BlueDive also closes the connection properly, so the dive computer leaves its transfer mode. **Download All Dives** and **Limit Import by Date** are turned back off, as when you leave a search.
+
+The **Close** button (✕) in the toolbar is disabled while a sync is actually in flight — during Connecting, Downloading, and Importing — so you can't accidentally interrupt an unsafe teardown, and swiping to dismiss the screen is blocked for the same reason; use **Cancel Download** to stop a sync. Close is available before a sync starts, once it completes, or after an error; tapping it then stops scanning and closes the whole scanner screen.
 
 To keep the transfer from being interrupted, your iPhone or iPad screen stays awake while a sync is active, and while the weather is being fetched afterwards.
 
 Once the dives have been downloaded, BlueDive asks whether you want to import them, showing how many dives it found. Choose **Import** to add them, or **Cancel** to discard the download.
 
 ## After the download
-BlueDive shows a summary of the sync:
-- how many dives were **imported** (new to your logbook),
-- how many existing dives were **updated** (merged, in Download All Dives mode),
-- how many were **already in your logbook** and skipped unchanged.
+The header at the top shows the result with a one-line summary — for example **3 dives added**, **2 dives updated**, or **5 dives synced** when a sync both added new dives and updated existing ones. If nothing new was added, you'll see **No New Dives**, with how many downloaded dives were already in your logbook, or **Your logbook is up to date** when there were none. When every downloaded dive was older than your date limit, the title is **Older Dives Skipped** instead. Close the screen with the close button in the toolbar.
 
-If there were no new dives, you'll see **No New Dives** and a note that your logbook is up to date.
+Below the header:
+- **Synced Dives** lists each dive the sync added or updated, newest first, with its number, date and time, site, maximum depth and duration, and a **New** or **Updated** badge. The list shows the 50 most recent; a line below it says how many more were synced but are not shown.
+- When the sync had more than one kind of result, a breakdown lists every count: dives **added** (new to your logbook), dives **updated** (merged, in Download All Dives mode), dives **already in logbook** (skipped unchanged), and **older dives not imported** (see [Limit Import by Date](#limit-import-by-date)).
+- Notes about a date limit or an incomplete sync appear under the breakdown.
 
 ### Air temperature and online weather
 A downloaded dive gets an **Air Temp.** only when the dive computer itself measured the temperature at the surface; most computers don't, so the field stays empty rather than showing the water temperature.
 
-When [Online Weather](Online-Weather) is turned on (**Settings → Online Services → Fetch weather online**) and at least one downloaded dive has GPS coordinates and an empty weather field, the summary also asks whether to fetch the weather from Open-Meteo for those dives. Tap **Fetch Weather** to fill in their weather, air temperature, wind and wind direction — only empty fields are filled, so nothing you entered is overwritten — or close the screen to skip it. Nothing is sent to Open-Meteo unless you tap the button. A progress line and then a result (for example **Weather added to 3 of 4 dives.**) appear below the question; closing the screen while it runs stops it and keeps what was already fetched.
+When [Online Weather](Online-Weather) is turned on (**Settings → Online Services → Fetch weather online**) and at least one downloaded dive has GPS coordinates and an empty weather field, the results screen first asks whether to fetch the weather from Open-Meteo for those dives. Tap **Fetch Weather** to fill in their weather, air temperature, wind and wind direction — only empty fields are filled, so nothing you entered is overwritten — or close the screen to skip it. Nothing is sent to Open-Meteo unless you tap the button. A progress line and then a result (for example **Weather added to 3 of 4 dives.**) appear below the question; closing the screen while it runs stops it and keeps what was already fetched.
 
-If something goes wrong while *connecting to* or *downloading from* your dive computer, a **Sync Error** screen explains the problem and lets you **Retry** or **Close**. **Retry** returns you to the main Sync screen rather than automatically reconnecting — tap your dive computer again to start a fresh attempt. It also resets Download All Dives and Limit Import by Date back off, so re-arm either one again if you still want it for the retry. When a diagnostic log was recorded for that sync — that is, when [BLE Diagnostic Logging](#ble-diagnostic-logging) was turned on *before* you connected — this screen also offers **Save Diagnostic Log**, so you can share everything the app exchanged with your dive computer for troubleshooting.
+If something goes wrong while *connecting to* or *downloading from* your dive computer, the header shows **Sync Error** and the screen explains the problem below it and lets you **Retry** or **Close**. **Retry** returns you to the main Sync screen rather than automatically reconnecting — tap your dive computer again to start a fresh attempt. It also resets Download All Dives and Limit Import by Date back off, so re-arm either one again if you still want it for the retry. When a diagnostic log was recorded for that sync — that is, when [BLE Diagnostic Logging](#ble-diagnostic-logging) was turned on *before* you connected — this screen also offers **Save Diagnostic Log**, so you can share everything the app exchanged with your dive computer for troubleshooting.
 
 If the download succeeded but *saving* the dives to your logbook failed, the **Import Dives** confirmation reappears with a note that the previous save failed. Because the downloaded dives are still held for the session, tapping **Import** again retries the save immediately — there's no need to reconnect or download again. **Cancel** discards the downloaded dives.
 

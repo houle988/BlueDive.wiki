@@ -4,7 +4,7 @@ The **Samples** tab (icon: waveform) exposes the raw, time-stamped profile data 
 
 ## Showing the Samples tab
 
-The Samples tab is hidden by default. To show it, turn on **Show Samples tab** in **Settings → Dive Profile** (see [Settings Overview](Settings-Overview)). The setting is kept on each device and is not synced through iCloud. If you turn it off while the Samples tab is open, the dive returns to the Overview tab.
+The Samples tab is hidden by default. To show it, turn on **Samples** in **Settings → Dive Profile → Dive Detail Tabs**, where you can also choose its position among the other tabs (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab#choosing-and-ordering-the-tabs)). Before BlueDive 2.2 this was the **Show Samples tab** switch in **Settings → Dive Profile**; your choice was kept when it moved. The setting is kept on each device and is not synced through iCloud. If you turn it off while the Samples tab is open, the dive returns to the Overview tab.
 
 ## Sections
 
@@ -43,8 +43,17 @@ Unlike the rest of the app, some columns show the values as stored rather than i
 - **NDL** — the remaining no-decompression limit in minutes, or a dash when none was recorded or no limit applies.
 - **Ceiling** — the decompression ceiling depth at that moment, in the same stored distance unit as the Depth column, or a dash when the dive computer doesn't report one.
 - **Stop** — the time still required at the current ceiling, in minutes, or a dash when none is owed.
+- **TTS** — the time to surface reported by the dive computer, in minutes, or a dash where none was reported. This column appears only on dives that have TTS values.
+- **RBT** — the remaining bottom time reported by the dive computer's air integration, in minutes, or a dash where none was reported. This column appears only on dives that have RBT values.
 - **Gas** — the active tank at that moment, shown as a tank label such as **T1** or **T2**, or a dash when unknown or when it doesn't match one of the dive's tanks.
 - **Events** — any events the dive computer flagged at that point, listed together and separated by commas.
+
+TTS and RBT are shown exactly as your dive computer recorded them, never estimated, rounded up to the next whole minute as dive computers show them (a value recorded with seconds keeps its seconds in the logbook). A few things to know:
+
+- They come from Bluetooth downloads and from Garmin FIT, Subsurface, UDDF (RBT only) and BlueDive XML files. MacDive XML files carry neither value, but the [MacDive migration script](Migrating-From-MacDive) can add them from MacDive's raw dive computer data.
+- Dives imported before BlueDive 2.2 have no TTS or RBT until you download them again from the dive computer (for example with a full re-download, see [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync)).
+- A TTS of 0 is not stored: many dive computers report 0 when they don't track TTS. An RBT of 0 is a real reading (no bottom time left).
+- RBT needs air integration with gas time remaining turned on in the dive computer (on Shearwater, **GTR**). It appears only on the samples where the computer reported it, so it can stop partway through a dive — for example during decompression on a Shearwater.
 
 The events that can appear in the **Events** column are:
 - **Ascent** — an ascent-rate warning.

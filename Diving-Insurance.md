@@ -33,7 +33,7 @@ You can also:
 - **Swipe** a policy to the left and tap **Delete**. BlueDive asks you to confirm ("Delete insurance?") before deleting it. On Mac, swipe left on the row with two fingers on a trackpad.
 - Long-press a policy (iPhone and iPad) or right-click it (Mac) to open its context menu: **View Details**, **Edit**, or **Delete** (which asks for the same confirmation).
 
-**On Mac:** in a wide window, each policy fits on one line, with its values in columns under a header row: **Insurer**, **Diver**, **Coverage Type**, **Policy Number**, **Start Date**, **End Date**, and the status dot. When the picker is set to **Insurances**, the header row stays visible at the top while you scroll; in **All**, each insurer section has its own header row. A narrower window goes back to the stacked rows. The insurance details screen shows its fields two per line. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac, and on iPad in a wide window:** each policy fits on one line, with its values in columns under a header row: **Insurer**, **Diver**, **Coverage Type**, **Policy Number**, **Start Date**, **End Date**, and the status dot. When the picker is set to **Insurances**, the header row stays visible at the top while you scroll; in **All**, each insurer section has its own header row. A narrower window goes back to the stacked rows. **On Mac**, the insurance details screen also shows its fields two per line. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Status
 

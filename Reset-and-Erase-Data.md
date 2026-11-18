@@ -21,11 +21,14 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 - Chart line visibility returns to its default set of lines.
 - "Hide early-cleared decompression stops" (Settings → Dive Profile) is turned off.
 - "Show photos on the profile" (Settings → Dive Profile) is turned back on.
-- "Show Samples tab", "Search dive notes" and "Format notes as Markdown" (Settings → Dive Profile) are turned off.
+- "Search dive notes" and "Format notes as Markdown" (Settings → Dive Profile) are turned off.
+- The dive detail tabs (Settings → Dive Profile → Dive Detail Tabs) return to their default order, every tab is shown again and the Samples tab is turned off.
+- The main tabs (Settings → Appearance & Language → Main Tabs) return to their default order and every tab is shown again.
 - "Include GPS coordinates when copying a site" (Settings → Dive Profile) and "Replace existing weather" (Settings → Online Services) return to **Last Used**, and the last positions you gave those switches are forgotten, so both switches start off until you turn them on again.
-- "Show profile preview in dive list" (Settings → Dive Profile, Mac only) is turned back on.
+- "Show profile preview in dive list" (Settings → Dive Profile, Mac and iPad) is turned back on.
 - "Fetch weather online" and "Look up species on iNaturalist" (Settings → Online Services) are turned off, so nothing is sent to Open-Meteo or iNaturalist until you turn them on again. "Common names language" returns to **App language**, and "Use iNaturalist common names" and "Use another Creative Commons photo" are turned back on.
 - "Auto-update dive numbers" (Settings → Dive Sequence) is turned off.
+- The trip settings (Settings → Dive Sequence → Trips) return to their defaults: 3 maximum days between dives, and "New trip when the country changes" off.
 - The dive list's sort order returns to Date, newest first (see [Filtering Dives](Filtering-Dives)).
 - Any active diver filter is cleared, so all divers are shown again.
 
