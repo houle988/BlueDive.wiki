@@ -27,6 +27,9 @@ Tap **Search for Devices** to begin scanning. Discovered computers appear under 
 
 While scanning, the toolbar offers a **Cancel** button and a refresh button to restart the search. If nothing appears, a reminder is shown to make sure your computer is turned on and in Bluetooth transfer mode.
 
+### Reporting your dive computer
+At the bottom of both the known-devices screen and the **Search for Devices** screen, a note asks whether your dive computer works with BlueDive. Its links open the list of supported dive computers on bluedive.app, its form to report your result, and the [Supported Dive Computers](Supported-Dive-Computers) page of this wiki. The website opens in the language you chose in BlueDive. Your report, whether the computer works or not, helps other divers choose theirs.
+
 ## Correcting the detected model
 
 BlueDive tries to identify each discovered computer automatically. If it detects the wrong model, tap the **info** button on the device row (or use the row's **Change Model** context action) to open the model picker.

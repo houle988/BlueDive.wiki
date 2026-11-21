@@ -25,8 +25,11 @@ The toolbar always shows icons only. Hover over the diver filter, Settings or iC
 BlueDive adds these commands to the Mac menu bar:
 
 - **BlueDive → About BlueDive** — opens the About sheet (version, contributors and acknowledgements).
-- **BlueDive → Settings…** (**⌘,**) — opens the same Settings sheet as the gear button in the toolbar, from any tab. It does nothing while another sheet is already open.
+- **BlueDive → Settings…** (**⌘,**) — opens the same Settings sheet as the gear button in the toolbar, from any tab.
 - **View → Show Profile Preview** (**⇧⌘P**) — shows or hides the dive profile preview above the dive list (see below).
+- **Help → BlueDive Help** (**⌘?**) — opens the About sheet, which links to this user manual.
+
+**About BlueDive**, **Settings…** and **BlueDive Help** open their sheet in the BlueDive window in front, even when several windows are open (**File → New Window**). They do nothing while that window already shows a sheet, and are unavailable when no BlueDive window is open.
 
 The menu bar is drawn by macOS, so it is always shown in your Mac's language, even when you choose another language inside BlueDive (see [Language and the menu bar](#language-and-the-menu-bar) below).
 
@@ -130,7 +133,7 @@ The BlueDive widgets are also available on the Mac: add them to your desktop or 
 
 The language you choose in **Settings → Appearance & Language → Language** applies to the whole BlueDive window and to every sheet. Some parts of the screen are drawn by macOS rather than by BlueDive, and they always follow the language the app runs in:
 
-- the menu bar, including BlueDive's own commands (**About BlueDive**, **Settings…**, **Show Profile Preview**);
+- the menu bar, including BlueDive's own commands (**About BlueDive**, **Settings…**, **Show Profile Preview**, **BlueDive Help**);
 - permission prompts;
 - the open and save panels and the share sheet.
 
