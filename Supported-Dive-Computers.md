@@ -2,32 +2,153 @@
 
 BlueDive connects to dive computers over Bluetooth with its own Bluetooth engine, built on the open-source [libdivecomputer](https://github.com/libdivecomputer/libdivecomputer) library (LGPL-2.1), which it includes unchanged. Since BlueDive 2.2, this engine replaces the libdc-swift library earlier versions used; your known dive computers, sync bookmarks and downloaded dives carry over as they are, and dives are read as before, apart from the model-specific improvements listed below. Support spans a wide range of consumer and technical-diving brands. The same computers are supported on iPhone, iPad and Mac — on a Mac, BlueDive uses its built-in Bluetooth (see [BlueDive on Mac](BlueDive-on-Mac)).
 
-## Brands with specific model icons/recognition
-BlueDive has explicit model-level recognition for the following computers, showing the correct model name for each and, for most of them, a dedicated icon too (the Scubapro Aladin Sport Matrix, the only recognized model without its own artwork, shows the Scubapro brand icon instead):
+## Compatibility status
+Every model below can be downloaded over Bluetooth on iPhone, iPad and Mac. The status shows how much real-world testing each one has had:
 
-- **Shearwater**: Perdix, Perdix 2, Perdix 3, Perdix AI, Peregrine, Peregrine TX, Petrel 2, Petrel 3, Teric, Tern, Tern TX, NERD 2
-- **Suunto**: D5, EON Core, EON Steel, EON Steel Black
-- **Scubapro**: G2, G2 Console, G2 HUD, G2 TEK, G3, Aladin A1, Aladin A2, Aladin H Matrix, Aladin Sport Matrix, Luna 2.0, Luna 2.0 AI
-- **Mares**: Genius, Icon HD, Puck 4, Puck Air 2, Puck Lite, Puck Pro, Puck Pro +, Puck Pro EZ, Puck Pro Ultra, Quad, Quad 2, Quad Air, Quad Ci, Sirius, Sirius L, Smart, Smart Air, Smart Apnea
-- **Aqualung**: i200C (incl. 2nd generation), i300C, i330R, i330R Console, i470TC, i550C, i750TC, i770R
-- **Oceanic**: Atom 3.1, Geo 4.0, Geo Air, Pro Plus 4, Pro Plus X, Veo 4.0
-- **Heinrichs Weikamp (HW)**: OSTC 2, OSTC 2 TR, OSTC 3, OSTC 4, OSTC 5, OSTC Nano, OSTC Plus, OSTC Sport, OSTC cR
-- **Cressi**: Cartesio, Donatello, Goa, Leonardo 2.0, Michelangelo, Neon, Nepto, Raffaello
-- **Divesoft**: Freedom, Liberty
-- **Halcyon**: Symbios HUD, Symbios Handset
-- **Ratio**: iX3M 2021 GPS Fancy/Easy/Pro/Deep/Tech+/Reb, iDive 2 Free/Fancy/Easy/Pro/Deep/Tech/Reb, iX3M 2 GPS Gauge/Easy/Pro/Deep/Tech/Reb, iX3M 2 Gauge/Easy/Pro/Deep/Tech+, ATOM
-- **Sherwood**: Beacon, Sage, Wisdom 3, Wisdom 4
-- **Apeks**: DSX
-- **DeepSix / Deep Six**: Excursion
-- **Deepblu**: Cosmiq+
-- **McLean**: Extreme
-- **Seac**: Tablet
-- **Oceans**: S1
-- **Crest**: CR-4
-- **Genesis**: Centauri
-- **Scorpena**: Alpha
+- **Verified** — a diver downloaded dives from this model with BlueDive.
+- **Same protocol** — uses the same download protocol as the verified model named next to it: expected to work, not yet confirmed.
+- **Untested** — supported by the app, but no diver has reported on it yet.
+
+Tested your dive computer? [Report your result](https://github.com/houle988/BlueDive/issues/new?template=dive-computer-report.yml) — it takes two minutes and moves your model closer to Verified. The same list, with search and filters, is on [bluedive.app/computers](https://www.bluedive.app/computers).
+
+<!--
+This table is the single source of the website's dive computer pages (bluedive.app/computers),
+which read it from this wiki. When editing it:
+- keep the computers:start / computers:end markers and the five columns;
+- Model is the name without the brand; Brand + " " + Model must match the app's model name;
+- Status is exactly one of: Verified, Same protocol, Untested;
+- "Same protocol as" (Same protocol rows only) is the full name of a Verified model;
+- Note is empty or one of: Bluelink Pro adapter, Works from 2.2 (the website translates these;
+  a new note needs a translation added to the website first);
+- never add a tester's name, a serial number or dive details.
+-->
+
+<!-- computers:start -->
+
+| Brand | Model | Status | Same protocol as | Note |
+|---|---|---|---|---|
+| Shearwater | Peregrine | Verified |  |  |
+| Shearwater | Peregrine TX | Verified |  |  |
+| Shearwater | Petrel 2 | Verified |  |  |
+| Shearwater | Petrel 3 | Verified |  |  |
+| Shearwater | Perdix | Same protocol | Shearwater Perdix 2 |  |
+| Shearwater | Perdix AI | Same protocol | Shearwater Perdix 2 |  |
+| Shearwater | Perdix 2 | Verified |  |  |
+| Shearwater | Perdix 3 | Verified |  |  |
+| Shearwater | Teric | Same protocol | Shearwater Perdix 2 |  |
+| Shearwater | Tern | Same protocol | Shearwater Perdix 2 |  |
+| Shearwater | Tern TX | Same protocol | Shearwater Perdix 2 |  |
+| Shearwater | NERD 2 | Same protocol | Shearwater Perdix 2 |  |
+| Suunto | EON Steel | Verified |  |  |
+| Suunto | EON Core | Same protocol | Suunto EON Steel |  |
+| Suunto | D5 | Same protocol | Suunto EON Steel |  |
+| Suunto | EON Steel Black | Verified |  |  |
+| Scubapro | G2 | Untested |  |  |
+| Scubapro | G2 TEK | Untested |  |  |
+| Scubapro | G2 Console | Untested |  |  |
+| Scubapro | G2 HUD | Untested |  |  |
+| Scubapro | G3 | Untested |  |  |
+| Scubapro | Aladin A1 | Untested |  |  |
+| Scubapro | Aladin A2 | Untested |  |  |
+| Scubapro | Aladin Sport Matrix | Untested |  |  |
+| Scubapro | Aladin H Matrix | Untested |  |  |
+| Scubapro | Luna 2.0 | Untested |  |  |
+| Scubapro | Luna 2.0 AI | Untested |  |  |
+| Heinrichs Weikamp | OSTC 2 | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC 2 TR | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC 3 | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC 4 | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC 5 | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC cR | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC Nano | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Heinrichs Weikamp | OSTC Plus | Verified |  | Works from 2.2 |
+| Heinrichs Weikamp | OSTC Sport | Same protocol | Heinrichs Weikamp OSTC Plus |  |
+| Oceanic | Geo 4.0 | Same protocol | Aqualung i300C |  |
+| Oceanic | Veo 4.0 | Same protocol | Aqualung i300C |  |
+| Oceanic | Pro Plus X | Untested |  |  |
+| Oceanic | Pro Plus 4 | Untested |  |  |
+| Oceanic | Geo Air | Same protocol | Aqualung i300C |  |
+| Aqualung | i770R | Untested |  |  |
+| Aqualung | i750TC | Untested |  |  |
+| Aqualung | i550C | Same protocol | Aqualung i300C |  |
+| Aqualung | i470TC | Same protocol | Aqualung i300C |  |
+| Aqualung | i300C | Verified |  |  |
+| Aqualung | i200C | Same protocol | Aqualung i300C |  |
+| Aqualung | i200C (v2) | Same protocol | Aqualung i300C |  |
+| Aqualung | i330R | Untested |  |  |
+| Aqualung | i330R Console | Untested |  |  |
+| Sherwood | Wisdom 4 | Same protocol | Aqualung i300C |  |
+| Sherwood | Sage | Untested |  |  |
+| Sherwood | Beacon | Untested |  |  |
+| Apeks | DSX | Untested |  |  |
+| Mares | Puck Pro | Verified |  | Bluelink Pro adapter |
+| Mares | Puck Pro + | Same protocol | Mares Puck Pro |  |
+| Mares | Smart | Same protocol | Mares Puck Pro |  |
+| Mares | Smart Apnea | Same protocol | Mares Puck Pro |  |
+| Mares | Quad | Same protocol | Mares Puck Pro |  |
+| Mares | Quad Air | Same protocol | Mares Puck Pro |  |
+| Mares | Quad Ci | Same protocol | Mares Sirius L |  |
+| Mares | Quad 2 | Same protocol | Mares Sirius L |  |
+| Mares | Smart Air | Same protocol | Mares Puck Pro |  |
+| Mares | Sirius | Same protocol | Mares Sirius L |  |
+| Mares | Sirius L | Verified |  |  |
+| Mares | Puck Air 2 | Same protocol | Mares Sirius L |  |
+| Mares | Genius | Same protocol | Mares Sirius L |  |
+| Mares | Puck 4 | Same protocol | Mares Sirius L |  |
+| Mares | Puck Lite | Same protocol | Mares Sirius L |  |
+| Mares | Puck Pro EZ | Same protocol | Mares Sirius L |  |
+| Mares | Puck Pro Ultra | Same protocol | Mares Sirius L |  |
+| Deep Six | Excursion | Untested |  |  |
+| Crest | CR-4 | Untested |  |  |
+| Genesis | Centauri | Untested |  |  |
+| Scorpena | Alpha | Untested |  |  |
+| Deepblu | Cosmiq+ | Untested |  |  |
+| Oceans | S1 | Untested |  |  |
+| McLean | Extreme | Untested |  |  |
+| Divesoft | Freedom | Untested |  |  |
+| Divesoft | Liberty | Untested |  |  |
+| Cressi | Goa | Untested |  |  |
+| Cressi | Cartesio | Untested |  |  |
+| Cressi | Leonardo 2.0 | Untested |  |  |
+| Cressi | Donatello | Untested |  |  |
+| Cressi | Michelangelo | Untested |  |  |
+| Cressi | Raffaello | Untested |  |  |
+| Cressi | Neon | Untested |  |  |
+| Cressi | Nepto | Untested |  |  |
+| Ratio | iX3M 2021 GPS Fancy | Untested |  |  |
+| Ratio | iX3M 2021 GPS Easy | Untested |  |  |
+| Ratio | iX3M 2021 GPS Pro | Untested |  |  |
+| Ratio | iX3M 2021 GPS Deep | Untested |  |  |
+| Ratio | iX3M 2021 GPS Tech+ | Untested |  |  |
+| Ratio | iX3M 2021 GPS Reb | Untested |  |  |
+| Ratio | iDive 2 Free | Untested |  |  |
+| Ratio | iDive 2 Fancy | Untested |  |  |
+| Ratio | iDive 2 Easy | Untested |  |  |
+| Ratio | iDive 2 Pro | Untested |  |  |
+| Ratio | iDive 2 Deep | Untested |  |  |
+| Ratio | iDive 2 Tech | Untested |  |  |
+| Ratio | iDive 2 Reb | Untested |  |  |
+| Ratio | iX3M 2 GPS Gauge | Untested |  |  |
+| Ratio | iX3M 2 GPS Easy | Untested |  |  |
+| Ratio | iX3M 2 GPS Pro | Untested |  |  |
+| Ratio | iX3M 2 GPS Deep | Untested |  |  |
+| Ratio | iX3M 2 GPS Tech | Untested |  |  |
+| Ratio | iX3M 2 GPS Reb | Untested |  |  |
+| Ratio | ATOM | Untested |  |  |
+| Ratio | iX3M 2 Gauge | Untested |  |  |
+| Ratio | iX3M 2 Easy | Untested |  |  |
+| Ratio | iX3M 2 Pro | Untested |  |  |
+| Ratio | iX3M 2 Deep | Untested |  |  |
+| Ratio | iX3M 2 Tech+ | Untested |  |  |
+| Seac | Tablet | Untested |  |  |
+| Halcyon | Symbios HUD | Untested |  |  |
+| Halcyon | Symbios Handset | Untested |  |  |
+
+<!-- computers:end -->
 
 Cressi computers are shown under their real model name in the scanner. Earlier versions of BlueDive showed many Cressi models as a Cressi Cartesio.
+
+BlueDive also has icons for the Mares Icon HD, the Oceanic Atom 3.1 and the Sherwood Wisdom 3, shown on dives imported from files. These models can't be downloaded over Bluetooth.
 
 ## What is downloaded
 Every computer sends its dive profile. Depending on the model, BlueDive also saves its gases and tank pressures, the maximum and average depth the computer recorded, its dive time to the second, the surface pressure, the time to surface (TTS) and remaining bottom time (RBT) and, on rebreathers, the CCR setpoints — see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer).
