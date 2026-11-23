@@ -16,24 +16,46 @@ The free script **macdive_to_bluedive.py** reads your MacDive database together 
 
 Values are copied as stored in MacDive and are never converted. Distance, temperature, pressure and volume units are detected from the XML export's unit setting: **Metric** (metres, °C, bar, litres), **Canadian** (feet, °C, psi, cubic feet) or **Imperial** (feet, °F, psi, cubic feet).
 
-Not carried over: rebreather set-point switches (they are counted in the log), and the seconds of each dive time — dives from the script's file are imported in whole minutes, rounded to the nearest minute. MacDive's own XML export keeps the dive time to the second (see [Importing Dives From a File](Importing-Dives-From-File#dive-time-setpoints-surface-pressure-tts-and-rbt)).
+Each dive time is carried over to the second: the dive computer's own dive time when its original data agrees with MacDive, otherwise MacDive's. BlueDive keeps the seconds and lists the dive in whole minutes (30 seconds and more round up; see [Importing Dives From a File](Importing-Dives-From-File#dive-time-setpoints-surface-pressure-tts-and-rbt)).
+
+Not carried over: rebreather set-point switches (they are counted in the log).
 
 ## Before you start
 
-- **Quit MacDive** and work on a **copy** of its database file, so MacDive and the script never use the same file at the same time. The script only reads the database, but a copy keeps your MacDive library completely untouched.
+- **Quit MacDive**, so its latest changes are saved to its database and MacDive and the script never use it at the same time. The script opens the database read-only and never changes it; with the command line, you can also work on a **copy** of the database file.
 - **Back up BlueDive** if it already holds dives (**Settings → Data Management → Backup database**, see [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
 - Run the script **on the Mac where you'll import into BlueDive**: dates are written in that Mac's time zone, which is what BlueDive expects.
 
 ## What you need
 
-- A Mac with **Python 3.8** or later (no additional packages are needed). If Terminal answers `python3: command not found`, install Apple's command-line tools with `xcode-select --install`; they include Python.
+- A Mac with **Python 3.8** or later (no additional packages are needed). If Terminal answers `python3: command not found`, or macOS offers to install the command line developer tools, install Apple's command-line tools with `xcode-select --install`; they include Python. This free package doesn't need Xcode or an Apple ID. If the installer says the software isn't available from the Software Update server (mostly on beta versions of macOS), download **Command Line Tools for Xcode** from [developer.apple.com/download/all](https://developer.apple.com/download/all/) instead (sign in with a free Apple ID).
 - Your MacDive database file: the `.sqlite` file of your MacDive library, usually in `~/Library/Application Support/MacDive/`. In Finder, choose **Go → Go to Folder…** and paste that path to find it.
 - For dives: a MacDive XML export of the **same** library (in MacDive, **File → Export → XML**).
 - Optional, for decoding your dive computer's original data: the Xcode command-line tools (`xcode-select --install`) and an internet connection the first time. The script then downloads and builds the decoding library itself and keeps it in `~/Library/Caches/BlueDive/macdive_to_bluedive/`; later runs use that copy, even offline. Without the tools, the conversion still works and simply uses MacDive's values.
 
 Download the script from the [Scripts folder of the BlueDive repository](https://github.com/houle988/BlueDive/tree/main/Scripts). The top of the script, and `python3 macdive_to_bluedive.py --help`, describe every option in detail.
 
-## Quick start
+## Using the wizard (easiest)
+
+In Terminal, run the script without any options: type `python3 ` (with a space), drag the script into the Terminal window, and press Return.
+
+```
+python3 macdive_to_bluedive.py
+```
+
+The wizard asks one question at a time; press Return to accept the suggested answer:
+
+1. **MacDive database** — found by itself in `~/Library/Application Support/MacDive/` and read where it is, read-only (or from a temporary copy, deleted at the end, when SQLite cannot open it read-only — for example when its `-wal` file is missing). If MacDive is open, the wizard asks you to quit it first.
+2. **What to convert** — gear, certifications, the species catalogue and dives (all by default).
+3. **MacDive XML export** (for dives) — the newest exports on your Desktop and in Documents and Downloads are listed (not their subfolders); you can also drag the file into the Terminal window.
+4. **Options** — the weight unit you used in MacDive, what your critters' **Species** field holds and the unit of their sizes. If there is no **Critter Images** folder next to the database, the wizard asks whether to choose the folder of your critter pictures. For dives, two options stay off unless you turn them on: leaving out tanks MacDive stored twice, and, for rebreather divers, matching the computer's cylinders to MacDive's tanks by role and gas (which can give an existing tank the computer's pressures) and adding the ones MacDive didn't keep (see `--drop-duplicate-tanks` and `--import-unmatched-tanks` in [Running it](#running-it)).
+5. **Folder** — a new **BlueDive Migration** folder on your Desktop by default.
+
+Before converting, the wizard shows the same conversion as command lines, which you can keep to run it again or to ask for help. It then writes `Gear.bluedive`, `Certifications.bluedive`, `Species.bluedive` and `Dives.bluedive` (with `Dives.log`) and lists the order in which to import them (see [Importing the files](#importing-the-files)).
+
+macOS may ask whether Terminal may access your Desktop, Documents or Downloads folder: allow it so the wizard can find your export and save the files.
+
+## Quick start (command line)
 
 1. In MacDive, choose **File → Export → XML** and save the export (for example `MacDive-Export.xml`), then quit MacDive.
 2. Copy the MacDive `.sqlite` database file into a working folder (for example a folder named `MacDive Migration` on your Desktop), together with the XML export and the script. If MacDive's **Critter Images** folder sits next to the database, copy it too, or use `--critter-images` (see below).
@@ -64,6 +86,7 @@ python3 macdive_to_bluedive.py MacDive.sqlite dives.xml --export dives --weight-
 | `--weight-unit kg` or `lbs` | The weight unit you used in MacDive (required for dives and gear). It can't be detected from the database; a weight that names its own unit (e.g. "9 kg") keeps it. |
 | `--macdive-xml PATH` | Your MacDive XML export (required for dives). It must come from the same MacDive library. |
 | `--import-unmatched-tanks` | For rebreather divers (off by default): on CCR/SCR dives whose computer marks its cylinders as oxygen or diluent, matches them to MacDive's tanks by role and gas, gives each tank the computer's pressures, and adds the cylinders MacDive never imported (an oxygen cylinder as 100 % O₂). Added cylinders have no size or working pressure, because the computer doesn't record them. |
+| `--drop-duplicate-tanks` | Off by default: leaves out tanks that are exact copies of an earlier tank on the same dive (same MacDive tank, gas, size, working pressure, material and type, neither with a pressure) — rows MacDive stored twice. Tanks with a pressure are always kept. Two real stages of the same tank and gas logged without pressures look the same and would be left out too. |
 | `--critter-species scientific` or `omit` | Whether MacDive's critter **Species** field holds scientific names (default) or group/common names to leave out. |
 | `--critter-size-unit cm` or `in` | The unit of your critters' average size as MacDive shows it (default: cm). |
 | `--critter-images PATH` | MacDive's **Critter Images** folder, if it isn't next to the database file — for example `--critter-images "$HOME/Library/Application Support/MacDive/Critter Images"`. |
@@ -82,6 +105,8 @@ python3 macdive_to_bluedive.py MacDive.sqlite dives.xml --export dives --weight-
 - **Gear** — import it from the Equipment tab (see [Equipment & Gear List](Equipment-Gear-List)).
 - **Certifications** — import it from the Documents tab (see [Certifications](Certifications)).
 - **Species** — needed only for critters that no dive uses: import it with **Marine Life → … → Import Catalogue…**, before or after the dives. A species already in your catalogue is never duplicated or changed.
+
+You can also import every file with **+** → **Import** on the Dives tab (on a Mac, double-clicking a `.bluedive` file works too): gear, certifications and species files are sent to their own tab. If you have hidden that tab (**Settings → Appearance & Language → Main Tabs**), show it again before importing its file.
 
 ## Running it again
 
