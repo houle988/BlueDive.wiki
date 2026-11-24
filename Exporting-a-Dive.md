@@ -55,4 +55,4 @@ When you import a BlueDive file that carries species, the import options include
 ## Related pages
 - [Importing Dives From a File](Importing-Dives-From-File)
 - [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist)
-- [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)

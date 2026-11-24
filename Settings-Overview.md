@@ -92,11 +92,12 @@ Choose whether BlueDive may use two optional online services. Both are off by de
 See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist) for more.
 
 ### Data Management
-Back up, reset, or erase your app data.
+Back up, restore, reset, or erase your app data.
 - **Backup database** — export a compressed backup of your database, including attached photos and profile data. A save sheet (a save panel on Mac) appears so you can choose where to store the file. See [Backing Up Your Data](Data-Backup-iCloud-Sync).
+- **Restore backup** — replace the logbook on this device with a backup. BlueDive checks the backup, asks you to delete BlueDive and its data on your other devices (and in iCloud, with iCloud sync on), then restores it the next time it opens. A prepared restore can be cancelled from the same card, and the logbook a restore replaced can be exported or deleted there. See [Restore a backup](Data-Backup-iCloud-Sync#restore-a-backup).
 - **Convert photos** — converts photos added with earlier versions of BlueDive: each photo gets its own record with a thumbnail and its capture time, and photos taken during a dive appear on its profile. The images are not changed. You are asked to confirm first; with many photos it can take a while, so keep BlueDive open until it finishes. See [Dive Photos](Dive-Photos).
 - **Repair photos** — puts photos that no longer appear on their dive back on it. Photos that can't be put back are listed, and you choose whether to delete them or keep them. See [Backing Up Your Data](Data-Backup-iCloud-Sync#repair-photos).
-- **Delete temporary files** — shows how much space BlueDive's temporary files use and deletes them. These are the copies BlueDive makes to preview, share or save photos and to build backups. Your dives and photos are not affected.
+- **Delete temporary files** — shows how much space BlueDive's temporary files use and deletes them. These are the copies BlueDive makes to preview, share or save photos and to build backups, and the logbook a restore replaced (you are asked to confirm first when there is one). Your current dives and photos are not affected.
 - **Reset preferences** — return your preferences to their default values. Your notification settings, the iCloud sync setting, your dives, gear, and other data are not affected. You are asked to confirm first.
 - **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, watch the cloud icon on the main screen and wait for iCloud to finish uploading the deletion before closing the app yourself.
 
@@ -118,6 +119,6 @@ See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 - [Online Weather](Online-Weather)
 - [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)
 - [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)
-- [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
 - [Resetting Preferences & Erasing Data](Reset-and-Erase-Data)
 - [BlueDive on Mac](BlueDive-on-Mac)

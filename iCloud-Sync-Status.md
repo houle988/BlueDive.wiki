@@ -74,5 +74,5 @@ The same export is also available from **Settings → iCloud → Export Sync Log
 
 ## Related pages
 - [The Main Screen](The-Main-Screen)
-- [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
 - [Settings Overview](Settings-Overview)

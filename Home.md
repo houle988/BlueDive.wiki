@@ -79,7 +79,7 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 - [Units & Preferences](Units-and-Preferences)
 - [Appearance & Language](Appearance-and-Language)
 - [Notifications & Reminders](Notifications-and-Reminders)
-- [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
 - [iCloud Sync Status](iCloud-Sync-Status)
 - [Resetting Preferences & Erasing Data](Reset-and-Erase-Data)
 

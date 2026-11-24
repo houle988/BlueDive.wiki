@@ -125,5 +125,5 @@ Each photo then gets its own thumbnail and its capture time, and photos taken du
 - [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)
 - [Marine Life Log](Marine-Life-Log)
 - [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)
-- [Data Backup & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
 - [Settings Overview](Settings-Overview)

@@ -52,7 +52,7 @@ Your data, your iCloud sync preference and the **BLE Diagnostic Logging** switch
 - Gear groups
 - Dive computer sync fingerprints — so the **Known Dive Computers** list on the Bluetooth sync screen is emptied too, and the next sync with each computer downloads its whole history
 
-Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Photo files left behind on this device are deleted as well, including the temporary copies made to open photos in Quick Look. Notifications already delivered to your lock screen or Notification Centre are not removed by this — clear those the usual way for your device.
+Erasing also cancels every pending (scheduled) notification, removes the app icon badge, clears any active diver filter, resets milestone tracking, and zeroes out the statistics shown in the home screen widgets. Photo files left behind on this device are deleted as well, including the temporary copies made to open photos in Quick Look. A restore prepared but not yet run, and the logbook a previous restore replaced, are deleted too (see [Restore a backup](Data-Backup-iCloud-Sync#restore-a-backup)). Notifications already delivered to your lock screen or Notification Centre are not removed by this — clear those the usual way for your device.
 
 BlueDive is explicit about the consequences before you confirm:
 
@@ -69,4 +69,4 @@ BlueDive is explicit about the consequences before you confirm:
 
 ## Related pages
 
-- [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)

@@ -57,7 +57,7 @@ Deleting a template is permanent and cannot be undone. It does not affect dives 
 - The Tank Templates list, sorted by name, shows each template's full summary description (combined volume, working pressure, material, and format) for quick identification — or a placeholder when no details are set — and, when set, its manufacturer and model on a line of their own (for example "Aqualung / Calypso").
 
 ## Backup and reset
-Tank Templates are included in the Equipment tab's gear export and import, so they travel with the rest of your equipment data, and in **Settings → Data Management → Backup database** (see [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)). **Settings → Data Management → Erase all data** permanently removes all tank templates along with your other data — see [Resetting Preferences & Erasing Data](Reset-and-Erase-Data).
+Tank Templates are included in the Equipment tab's gear export and import, so they travel with the rest of your equipment data, and in **Settings → Data Management → Backup database** (see [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)). **Settings → Data Management → Erase all data** permanently removes all tank templates along with your other data — see [Resetting Preferences & Erasing Data](Reset-and-Erase-Data).
 
 ## Related pages
 - [Equipment & Gear List](Equipment-Gear-List)

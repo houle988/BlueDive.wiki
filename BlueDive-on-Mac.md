@@ -4,7 +4,7 @@ BlueDive is a native Mac app. It uses the same screens, tabs, sheets and setting
 
 ## Requirements
 
-BlueDive for Mac requires **macOS 15.6** or later. With iCloud sync turned on, your logbook stays in sync between your Mac, iPhone and iPad (see [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
+BlueDive for Mac requires **macOS 15.6** or later. With iCloud sync turned on, your logbook stays in sync between your Mac, iPhone and iPad (see [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
 
 ## The Main Window
 
@@ -119,7 +119,13 @@ A file you open from outside BlueDive — by double-clicking it in Finder, or fr
 
 ## Show Database in Finder
 
-On a Mac, **Settings → Dive Sequence** includes **Show database in Finder**, which opens the folder that contains your BlueDive database files. Use it only to look; changing or moving these files can damage your logbook. To keep a copy of your data, use **Settings → Data Management → Backup database** instead (see [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
+On a Mac, **Settings → Dive Sequence** includes **Show database in Finder**, which opens the folder that contains your BlueDive database files. Use it only to look; changing or moving these files can damage your logbook. To keep a copy of your data, use **Settings → Data Management → Backup database** instead, and **Restore backup** to bring it back (see [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
+
+## Restoring a Backup on a Mac
+
+Restoring works as on iPhone and iPad (see [Restore a backup](Data-Backup-iCloud-Sync#restore-a-backup)). When the restore is ready, click **Quit BlueDive** in the sheet, then open BlueDive again: the restore screen appears in the main window.
+
+Moving BlueDive to the Trash does **not** delete its data on a Mac. Before restoring on another device, delete BlueDive's data on each of your Macs with the Terminal commands or Finder steps shown in **How to delete it on your other devices**, in every user account signed in to the same Apple Account.
 
 ## Notifications
 

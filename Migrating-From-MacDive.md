@@ -23,7 +23,7 @@ Not carried over: rebreather set-point switches (they are counted in the log).
 ## Before you start
 
 - **Quit MacDive**, so its latest changes are saved to its database and MacDive and the script never use it at the same time. The script opens the database read-only and never changes it; with the command line, you can also work on a **copy** of the database file.
-- **Back up BlueDive** if it already holds dives (**Settings → Data Management → Backup database**, see [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
+- **Back up BlueDive** if it already holds dives (**Settings → Data Management → Backup database**, see [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
 - Run the script **on the Mac where you'll import into BlueDive**: dates are written in that Mac's time zone, which is what BlueDive expects.
 
 ## What you need
@@ -126,4 +126,4 @@ You can re-run the script and import again, for example after correcting somethi
 - [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist)
 - [Equipment & Gear List](Equipment-Gear-List)
 - [Certifications](Certifications)
-- [Backing Up Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
+- [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)
