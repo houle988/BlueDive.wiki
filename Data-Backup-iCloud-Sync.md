@@ -33,14 +33,14 @@ Keep your backup somewhere safe, such as an external drive or a cloud folder. To
 If BlueDive cannot complete the backup, a **Backup Failed** message explains what went wrong. Common reasons include being unable to locate the database, being unable to take a snapshot of it, not having enough free space (the message tells you about how much is needed — a backup temporarily needs roughly twice the size of your data), being unable to copy the files, or being unable to build or save the archive (for example "Backup failed: could not save the backup file." when the file can't be written where you chose). If this happens, free up some storage space and try again.
 
 ## Restore a backup
-**Settings → Data Management → Restore backup** replaces the logbook on this device with a backup: every dive, photo, piece of equipment and other record comes back exactly as it was when the backup was made. It works on iPhone, iPad and Mac, with backups made by this version of BlueDive and by earlier ones.
+**Settings → Data Management → Restore backup** replaces the logbook on this device with a backup: every dive, photo, piece of equipment and other record comes back exactly as it was when the backup was made. It is available from **BlueDive 2.3** and works on iPhone, iPad and Mac, with backups made by this version of BlueDive and by earlier ones.
 
 A restore happens in two steps. First, BlueDive checks and prepares the backup while you use the app normally. Then you quit and reopen BlueDive, and it restores the backup when it opens, before your logbook is opened. Your logbook is never changed while you prepare, and nothing is replaced until every check has passed.
 
 ### Before you start
-- **Unzip the backup first.** Tap the backup in the Files app (on Mac, double-click it in Finder) to unzip it, then choose the **BlueDive Backup** folder. If you choose the zip file itself, BlueDive shows **Unzip the Backup First**.
+- **Unzip the backup first.** Tap the backup in the Files app (on Mac, double-click it in Finder) to unzip it, then choose the **BlueDive Backup** folder (**BlueDiveBackup-…** for a backup made with BlueDive 1.x). If you choose the zip file itself, BlueDive shows **Unzip the Backup First**.
 - **Delete BlueDive and its data on your other devices.** A device that keeps its old logbook can send it back to iCloud and mix it with the restored one. Turning iCloud sync off on that device is not enough: turning it back on later would merge the old logbook. Tap **How to delete it on your other devices** for the steps:
-  - **iPhone and iPad:** touch and hold BlueDive on the Home Screen, tap **Remove App**, then **Delete App**, and confirm. This deletes its data. **Remove from Home Screen** keeps the app and its data: don't use it.
+  - **iPhone and iPad:** touch and hold BlueDive on the Home Screen, tap **Remove App**, then **Delete App**, and confirm. This deletes its data. **Remove from Home Screen** keeps the app and its data, and so does offloading it (**Offload App**): don't use either.
   - **Mac:** moving BlueDive to the Trash does **not** delete its data. Quit BlueDive, then run the two commands shown in the sheet in Terminal (**Copy Commands** copies them). The first quits BlueDive if it is still running; the second deletes its database folder. The first time, macOS asks whether Terminal may access data from other apps: click **Allow**. Without Terminal, choose **Go → Go to Folder…** in Finder, enter `~/Library/Group Containers/group.app.bluedive.universal/Library`, move its **Application Support** folder to the Trash, then empty the Trash. Do this in every user account on that Mac that is signed in to the same Apple Account.
   - Nothing needs to be deleted on the device where you restore: the restore replaces its logbook.
 - **With iCloud sync on, delete BlueDive's data from iCloud** before reopening BlueDive. BlueDive never deletes it for you; it only checks that iCloud is empty.
@@ -51,11 +51,11 @@ A restore happens in two steps. First, BlueDive checks and prepares the backup w
 
 ### How to restore a backup
 1. Open **Settings → Data Management** and tap **Restore backup**.
-2. Choose the unzipped **BlueDive Backup** folder (or the folder you unzipped the backup into).
+2. Choose the unzipped **BlueDive Backup** folder (**BlueDiveBackup-…** for a backup made with BlueDive 1.x).
 3. BlueDive reads and checks the backup (**Reading the backup…**, then **Checking the backup…**). It copies the backup and makes sure it opens with this version of BlueDive, which can take a while with many photos. The **Backup** section then shows its date, the BlueDive version that made it, and how many dives and photos it holds, and its size. Backups made with earlier versions don't record their date and version.
 4. Under **Before You Start**, turn on **BlueDive and its data are deleted from my other devices.** and, with iCloud sync on, **I will delete BlueDive's data from iCloud before opening BlueDive again.**
 5. Tap **Prepare Restore**. BlueDive shows **Copying the backup…** (the sheet can't be closed meanwhile); when **The restore is ready.** appears, the sheet lists what to do next.
-6. Close BlueDive: on iPhone and iPad, swipe it away in the app switcher; on Mac, click **Quit BlueDive** in the sheet (or choose BlueDive → Quit BlueDive).
+6. Close BlueDive: on iPhone, swipe it away in the app switcher; on iPad, swipe it away in Exposé (swipe up from the bottom edge and hold), or, if BlueDive is open in a window, tap the window controls, then **Close Window**; on Mac, click **Quit BlueDive** in the sheet (or choose BlueDive → Quit BlueDive).
 7. With iCloud sync on, delete BlueDive's data from iCloud now (see above).
 8. Open BlueDive again. It opens on the **Restore Backup** screen instead of your logbook, with the backup's details and a reminder of the steps above. Tap **Restore Now**.
 9. BlueDive shows **Preparing the backup…**, **Checking iCloud…** (with iCloud sync on) and **Replacing the logbook…**. Keep BlueDive open until the restore is complete; on iPhone and iPad, the logbook is only replaced while BlueDive is on screen.
