@@ -14,7 +14,9 @@ Make sure your dive computer is turned on and in Bluetooth transfer mode before 
 When the screen opens it does not scan automatically. Instead it shows your previously synced computers first, so you can reconnect with a single tap.
 
 ### Known Dive Computers
-Any computer you've synced before appears under **Known Dive Computers**, showing its name, serial number, the diver's name (when known), and when it was last synced with a new dive to download (a sync that finds nothing new doesn't update this). Tap a device to connect to it directly. BlueDive first tries to reconnect using the exact Bluetooth pairing it remembers; if that pairing is no longer available, it automatically searches for the device and connects as soon as it appears.
+Any computer you've synced before appears under **Known Dive Computers**, showing its name, serial number, the diver's name (when known), and when it was last synced with a new dive to download (a sync that finds nothing new doesn't update this; for a [backup dive computer](#backup-dive-computers), when its last session ended without a clock error). Tap a device to connect to it directly. BlueDive first tries to reconnect using the exact Bluetooth pairing it remembers; if that pairing is no longer available, it automatically searches for the device and connects as soon as it appears.
+
+To change a computer's model, its sync fingerprint, or whether it is a backup, swipe right on it (on a Mac, swipe right with two fingers on the trackpad) or use its context menu and choose **Edit**. This opens the **Edit Dive Computer** sheet, also reachable from **Settings → Bluetooth Import → Sync Fingerprints** (see [Editing a dive computer](Dive-Computer-Sync-Fingerprints#editing-a-dive-computer)). A computer marked as a backup shows a **Backup** badge (see [Backup dive computers](#backup-dive-computers)).
 
 To remove a computer from this list, swipe left on it (on a Mac, swipe left with two fingers on the trackpad) or use its context menu and choose **Delete**. You'll be asked to confirm. Removing a known computer clears its sync bookmark, so the next sync will re-download all of its dives.
 
@@ -39,6 +41,8 @@ The picker is searchable and grouped by brand. It offers:
 - The full list of supported models, which you can filter with the search field.
 
 Once you choose a model override, the device row shows the corrected model name in the main line, a "Detected: …" subtitle in orange to remind you what was auto-detected, and the info button changes to an orange pencil. Selecting **Auto-detect** again removes the override.
+
+For a computer you have already synced, correct the model in **Edit Dive Computer** instead (swipe right on it under **Known Dive Computers**, or choose **Edit** in its context menu). Its name follows the model you choose, and its dives don't need to be downloaded again.
 
 ## Connecting a device the app already knows under a different pairing
 
@@ -107,9 +111,29 @@ The date defaults to the most recent dive in your logbook (scoped to that dive c
 After the download, the sync summary notes **The sync stopped at the first dive recorded before …** when the cutoff ended the download. If an older-dated dive still arrives among the newer ones (for example after the computer's clock was reset), it is discarded rather than imported; the summary and the Import Dives confirmation then report how many such dives were downloaded but not imported, and which cutoff date was used. If nothing ended up imported or updated and at least one dive was discarded this way, the summary reads **Older Dives Skipped** instead of the usual result.
 
 ## Clock sync
-**Sync device clock** is turned on by default. When enabled, BlueDive sets the computer's internal clock to your device's current time and time zone immediately after a successful sync — useful for keeping dive timestamps accurate without manually adjusting the computer. This only applies to computers that support remote clock setting; on others, the option has no effect and the sync proceeds normally.
+**Sync device clock** is turned on by default. When enabled, BlueDive sets the computer's internal clock to your device's current time and time zone immediately after a successful sync — useful for keeping dive timestamps accurate without manually adjusting the computer. This only applies to computers that support remote clock setting; on others, the option has no effect and the sync proceeds normally. For a [backup dive computer](#backup-dive-computers), setting the clock is all a sync does.
 
-You can read more about all sync options by tapping the **info** button in the toolbar, which opens a **Sync Options** help sheet describing clock sync, Download All Dives, Limit Import by Date, and how to re-download only dives newer than a specific point by overriding the sync fingerprint in **Settings → Bluetooth Import → Sync Fingerprints** (see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)).
+You can read more about all sync options by tapping the **info** button in the toolbar, which opens a **Sync Options** help sheet describing clock sync (and backup dive computers), Download All Dives, Limit Import by Date, and how to re-download only dives newer than a specific point by overriding the sync fingerprint in **Settings → Bluetooth Import → Sync Fingerprints** (see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints)).
+
+## Backup dive computers
+Technical divers often carry a second dive computer that records the same dives as their main one. Its dives would only be duplicates, but its clock still needs to be kept on time. Mark such a computer as a **backup**: BlueDive never downloads its dives, and a sync only sets its clock.
+
+To set one up:
+1. Sync the backup computer once, so it appears under **Known Dive Computers**. If it isn't listed yet, find it with **Search for Devices** and turn on [Limit Import by Date](#limit-import-by-date) so that its whole history (dives your main computer already recorded) isn't downloaded.
+2. Swipe right on it (or use its context menu) and choose **Edit**.
+3. Turn on **Backup Dive Computer** and tap **Save**. The computer now shows a **Backup** badge.
+
+A computer that reports no serial number can't be told apart from other units of its model, so it can't be marked as a backup; the switch is unavailable and says why.
+
+When you then tap the backup computer (or select it under **Search for Devices**):
+- **With Sync device clock on**, BlueDive connects, stops the download (for most models, as soon as the computer has reported its serial number), sets its clock and closes the connection. No dive is added to your logbook and its sync bookmark doesn't change. (A few models, such as the Cressi Goa, the Aqualung i330R and the Apeks DSX, stop at their first dive instead, so the session takes a little longer; that dive is not kept, and their clock can't be set over Bluetooth.) The result screen, titled **Backup Dive Computer**, shows **Clock set on** followed by the computer's name, **This dive computer cannot set its clock over Bluetooth.**, or **The clock could not be set.** (make sure the computer is still in Bluetooth mode and try again), above **No dive was downloaded.** Tap **Back to Dive Computers** to return to the list.
+- **With Sync device clock off**, there is nothing to do: an alert says the computer is a backup whose dives are never downloaded, and no connection is made. If BlueDive doesn't recognize the computer's Bluetooth pairing (for example after reinstalling the app), it connects, recognizes the backup by its serial number, and ends with **Sync device clock is off: nothing was done.** The same alert appears if you choose **Connect** in **Update Bluetooth Pairing?** for a backup computer; the pairing is left unchanged.
+
+After a backup computer's session, **Last synced** moves to the current time, unless setting its clock failed.
+
+To download a backup computer's dives again, turn off **Backup Dive Computer** in **Edit Dive Computer**.
+
+The backup setting is saved with your logbook, synced with iCloud, and included when you [export your fingerprints](Dive-Computer-Sync-Fingerprints#exporting-and-importing-fingerprints); importing such a file marks as backups only the computers it adds, and a computer already stored keeps its own setting. Older versions of BlueDive ignore it and download a backup computer's dives as usual.
 
 ## The sync in progress
 

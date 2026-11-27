@@ -10,7 +10,7 @@ Most of this information is populated from your dive computer during a [Bluetoot
 
 The **Tanks** card is where you choose which cylinder you are viewing and manage how many cylinders the dive used.
 
-- When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total.
+- When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total. It sits between the plus and minus buttons, so a tap meant for one never lands on the other.
 - The **tank picker** menu lets you switch between cylinders. Each entry is labelled with its number and gas mix, for example "Tank 1 — Air" or "Tank 2 — Nitrox 32%".
 - The green **plus** button adds a new tank. A new tank (Air, with no other details yet) is created, selected, and its edit sheet opens so you can fill in its details right away.
 - The red **minus** button removes the tank you are currently viewing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder.
@@ -38,15 +38,15 @@ Each field shows the unit the dive was imported in, which can't be changed. Pres
 
 This card shows the gas mix and physical specifications of the selected cylinder. Tank specifications can be filled in from your saved [Tank Templates](Tank-Templates).
 
-- **Gas Type** — the breathing gas, shown as **Air**, **Nitrox** (with its oxygen percentage, e.g. "Nitrox 32%"), **Trimix** (with oxygen and helium percentages, e.g. "Trimix 21/35"), **Heliox** (when the mix contains only oxygen and helium with no nitrogen, e.g. "Heliox 21/79"), or **Hypoxic** when oxygen is below 21% and no helium is present.
+- **Gas Type** — the breathing gas, shown as **Air**, **Nitrox** (with its oxygen percentage, e.g. "Nitrox 32%"), **Oxygen** (98% oxygen or more, with no helium; a 98% or 99% fill keeps its percentage, e.g. "Oxygen (99%)"), **Trimix** (with oxygen and helium percentages, e.g. "Trimix 21/35"), **Heliox** (when the mix contains only oxygen and helium with no nitrogen, e.g. "Heliox 21/79"), or **Hypoxic** when oxygen is below 21% and no helium is present.
 - **Oxygen (O₂)** — the oxygen percentage of the mix.
 - **Helium (He)** — the helium percentage of the mix.
 - **Nitrogen (N₂)** — the remaining balance of the mix, calculated automatically from the oxygen and helium values.
-- **Tank Volume** — the cylinder's water volume, shown in your preferred unit (litres or cubic feet).
+- **Tank Volume** — the cylinder's water volume, shown in your preferred unit (litres or cubic feet). For a twinset, the volume is per cylinder, followed by the pair's total in parentheses, for example "12.9 L (25.8 L)"; RMV and SAC are calculated from that total, so the SAC is the twinset's own pressure drop per minute at the surface.
 - **Double Tank** — **Yes** when the cylinder is a twin or double configuration, otherwise **No**.
 - **Working Pressure** — the cylinder's rated working pressure, in your preferred pressure unit.
 - **Material** — the cylinder material, such as Steel, Galvanized Steel, Aluminium, or Carbon.
-- **Format** — the cylinder configuration, such as Single tank, Twinset, Sidemount, Pony, Rebreather, or Other.
+- **Format** — the cylinder configuration, one of **Single tank**, **Twinset**, **Sidemount**, **Pony**, **Stage**, **Bailout**, **Drysuit**, **Rebreather (other)**, **Diluent (CCR)**, **O₂ (CCR)**, or **Other**. A **Drysuit** bottle (suit inflation) and the **Diluent (CCR)** and **O₂ (CCR)** cylinders of a closed-circuit rebreather are left out of RMV and SAC, since their gas is not breathed or is breathed again on the loop; a **Bailout** tank (open-circuit gas carried on a rebreather dive) counts like any other. A drysuit bottle still appears on this tab, in the chart legend and in the PDF logbook, but it is not listed among the dive's gases (the dive list, the gas filters, and the Overview's Gas Mix and pressure tiles). Some imports fill in **Diluent (CCR)** and **O₂ (CCR)** when the dive computer or file says which cylinder is which; **Bailout** is never filled in by an import, so set it yourself. A diluent cylinder imported from a Garmin FIT file by an earlier version of BlueDive shows the format **CCR**; it is left out of RMV and SAC too. When the selected tank is left out of RMV and SAC, both show a dash with the note "Drysuit and CCR tanks are not included in RMV/SAC".
 
 Fields that have no data appear as a dash ("—"). When no tank details exist, the gas type defaults to Air with a standard 21% oxygen mix.
 

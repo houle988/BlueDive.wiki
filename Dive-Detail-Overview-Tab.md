@@ -151,7 +151,7 @@ Below the profile is a grid of quick-reference cards covering the key numbers fo
 - **RMV** — respiratory minute volume (your gas consumption rate).
 - **SAC** — surface air consumption rate.
 - **Min Temp** — the lowest water temperature recorded.
-- **Gas Mix** — the gas used, listing each tank when there is more than one (for example, "Air / Nitrox 32%"). Unlike most cards on this page, this one defaults to "Air" rather than a dash when the dive has no tanks recorded at all.
+- **Gas Mix** — the gas used, listing each tank when there is more than one (for example, "Air / Nitrox 32%"). Unlike most cards on this page, this one defaults to "Air" rather than a dash when the dive has no tanks recorded at all. A drysuit inflation bottle is not a breathing gas, so it is left out of this card and of the two pressure cards below (they list the same tanks in the same order); a dive whose only tank is a drysuit bottle shows a dash.
 - **Start Press.** — starting tank pressure, listed per tank when there is more than one.
 - **End Press.** — ending tank pressure, listed per tank when there is more than one.
 - **Weight** — the amount of weight carried.

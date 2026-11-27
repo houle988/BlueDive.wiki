@@ -7,7 +7,7 @@ Tank Templates save you from re-entering the same cylinder specs every time you 
 - **Working pressure** — required
 - **Volume** — optional
 - **Material** — Steel, Galvanized Steel, Aluminium, or Carbon
-- **Format** — Single tank, Twinset, Sidemount, Pony, Rebreather, or Other
+- **Format** — Single tank, Twinset, Sidemount, Pony, Stage, Bailout, Drysuit, Rebreather (other), Diluent (CCR), O₂ (CCR), or Other (see [Dive Detail — Gas Tab](Dive-Gas-Tab#tank-and-gas-blend) for how each format counts in RMV and SAC)
 - **Manufacturer** and **Model** — optional
 
 Material and Format are chosen from fixed dropdown lists rather than typed in, and both can be left unset. Manufacturer and Model are free-text fields.

@@ -76,7 +76,7 @@ Each row in the dive list summarizes a single dive at a glance:
 - A green badge shows the **dive duration**, and an orange badge shows the **surface interval** since the previous dive whenever there is one to display.
 - The **location and country** are shown, with a small location-arrow icon when GPS coordinates are available.
 - The **date and time** of the dive appear below the location.
-- The **gases** used on the dive appear below the date, each kind of gas once, in tank order (for example "Trimix + Nitrox"). A dive with no tanks recorded shows no gas.
+- The **gases** used on the dive appear below the date, each kind of gas once, in tank order (for example "Trimix + Nitrox"). A drysuit inflation bottle is not listed. A dive with no tanks recorded, or only a drysuit bottle, shows no gas.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.
 
 Touching anywhere on a row opens the full details for that dive. Pressing and holding a row and choosing **Delete dive**, or swiping it to the left, lets you delete the dive after confirming; the confirmation reminds you that the dive's marine life sightings and photos are deleted with it, while your equipment is kept.

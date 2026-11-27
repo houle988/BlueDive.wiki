@@ -31,7 +31,7 @@ See [Units & Preferences](Units-and-Preferences) for more.
 ### Bluetooth Import
 Fine-tune how dives imported from a dive computer are handled.
 - **Filter unused tanks** — off by default. Some dive computers report every configured gas slot even when only one was used during the dive. When enabled, these phantom tanks are filtered out. Turn it off if you carry configured-but-unused tanks such as a pony bottle or bailout.
-- **Sync Fingerprints** — view and edit the sync fingerprints your dive computers use to track which dives have already been imported.
+- **Sync Fingerprints** — lists the dive computers you've synced; tap one to open **Edit Dive Computer**, where you can change its model, mark it as a backup dive computer, or edit the sync fingerprint it uses to track which dives have already been imported.
 - **Export Fingerprints** / **Import Fingerprints** — save the fingerprints to a file, or import a file to add the dive computers that are not stored yet (for example on a new device).
 - **BLE Diagnostic Logging** — off by default. Turn it on before connecting to a dive computer and BlueDive records everything it exchanges with the device, so you can troubleshoot a failed or misbehaving sync. It turns off automatically 24 hours after you enable it and records nothing while off — leave it off for normal use.
   - **Save Diagnostic Log** — appears once a log has been recorded and saves the most recent log to a file, the same way you save an XML export (a save panel on Mac). It is also offered on the sync error screen.

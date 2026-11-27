@@ -18,7 +18,7 @@ The dashboard has its own filtering controls in the toolbar, and every statistic
   - Minimum and maximum depth
   - Minimum rating
 
-  Year, country, dive type, tag, buddy and gas type each have an **Include / Exclude** switch, so you can, for example, show every dive *except* a given country, buddy or gas type. The gas filter looks at every tank on a dive, so a deco or stage gas counts too (see [Filtering Dives](Filtering-Dives)). The filter icon itself turns orange whenever at least one filter is in effect (cyan otherwise), with a small orange badge showing how many filters are currently active.
+  Year, country, dive type, tag, buddy and gas type each have an **Include / Exclude** switch, so you can, for example, show every dive *except* a given country, buddy or gas type. The gas filter looks at every tank on a dive, so a deco or stage gas counts too, but not a drysuit inflation bottle (see [Filtering Dives](Filtering-Dives)). The filter icon itself turns orange whenever at least one filter is in effect (cyan otherwise), with a small orange badge showing how many filters are currently active.
 
   The year, country, dive type, tag, buddy, gas and marine life options list only values found in the selected diver's dives. These filters belong to the dashboard alone — they don't affect the Dives tab or the Map — and they are cleared every time you close the dashboard.
 
