@@ -18,7 +18,7 @@ which read it from this wiki. When editing it:
 - Model is the name without the brand; Brand + " " + Model must match the app's model name;
 - Status is exactly one of: Verified, Same protocol, Untested;
 - "Same protocol as" (Same protocol rows only) is the full name of a Verified model;
-- Note is empty or one of: Bluelink Pro adapter, Works from 2.2 (the website translates these;
+- Note is empty or one of: Bluelink Pro adapter, Works from 2.2, Works from 2.3 (the website translates these;
   a new note needs a translation added to the website first);
 - never add a tester's name, a serial number or dive details.
 -->
@@ -141,8 +141,8 @@ which read it from this wiki. When editing it:
 | Ratio | iX3M 2 Deep | Untested |  |  |
 | Ratio | iX3M 2 Tech+ | Untested |  |  |
 | Seac | Tablet | Untested |  |  |
-| Halcyon | Symbios HUD | Untested |  |  |
-| Halcyon | Symbios Handset | Untested |  |  |
+| Halcyon | Symbios HUD | Same protocol | Halcyon Symbios Handset | Works from 2.3 |
+| Halcyon | Symbios Handset | Verified |  | Works from 2.3 |
 
 <!-- computers:end -->
 
@@ -160,6 +160,10 @@ BlueDive 2.2 also includes a newer libdivecomputer, which brings a few improveme
 - **Apeks DSX** — the helium content of gas mixes is now read correctly. To correct trimix dives downloaded earlier, download them again with [Download All Dives](Importing-Dives-Bluetooth-Sync#download-all-dives).
 - **Aqualung i330R and Apeks DSX** — a failed read of the computer's memory is retried a few times instead of ending the sync.
 - **Mares** (Icon HD family) — a dive whose data the computer reports as unavailable is downloaded with its summary only, instead of ending the download.
+
+BlueDive 2.3 adds:
+
+- **Halcyon Symbios** — downloads now work. In earlier versions, the sync ended with a timeout before any dive was downloaded.
 
 ## Pairing and serial checks
 
