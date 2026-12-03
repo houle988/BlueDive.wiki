@@ -8,7 +8,7 @@ This is a full copy of everything the app stores, not a selective export of a fe
 - Dives, including profiles, tank and gas details, and weather
 - Dive photos, with their full-size originals and thumbnails
 - Marine life sightings and the species catalogue, including species pictures
-- Equipment and equipment groups
+- Equipment (with its attachments) and equipment groups
 - Certifications
 - Diving insurance policies
 - Tank templates

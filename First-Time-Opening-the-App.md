@@ -1,6 +1,6 @@
 # First Time Opening the App
 
-When you launch BlueDive for the first time after installing it, a launch animation plays, followed by two screens before you reach the main app: an **Important Notice** (the disclaimer) and a short **Welcome Tour**. BlueDive then asks two quick questions about its optional online services. This page explains what each step does and what to expect.
+When you launch BlueDive for the first time after installing it, a launch animation plays, followed by two screens before you reach the main app: an **Important Notice** (the disclaimer) and a short **Welcome Tour**, which can continue into the **Getting Started** guide to your settings. BlueDive then asks two quick questions about its optional online services. This page explains what each step does and what to expect.
 
 These steps are the same on iPhone, iPad and Mac. On iPhone and iPad the notice and the tour fill the screen; on Mac they open as sheets in the main window.
 
@@ -81,11 +81,31 @@ Controls at the bottom of the screen let you navigate the tour:
 - **Next** advances to the following page.
 - **Back** returns to the previous page (available from the second page onward).
 - **Skip** jumps straight past the tour (available on every page except the last).
-- **Get Started** appears on the final page and takes you into the app.
+- On the final page, **Set Up BlueDive** continues straight into the [Getting Started](#getting-started) guide, and **Start Using BlueDive** takes you into the app with the default settings. When you replay the tour from Settings, the final page shows **Get Started** instead, which closes the tour.
 
 A row of page indicators shows how many pages there are and which one you are currently viewing, and the highlighted indicator moves as you go. On iPhone and iPad you can also swipe sideways between pages; on Mac, use the buttons.
 
-Whether you tap through to **Get Started** or choose **Skip** at any point, the tour is marked as complete and will not appear again the next time you open the app.
+Whichever button you use to finish, or if you choose **Skip** at any point, the tour is marked as complete and will not appear again the next time you open the app.
+
+## Getting Started
+
+**Getting Started** is a step-by-step guide to BlueDive's settings. Each step shows the options of one Settings page, with the same controls as in Settings, what they do and, under each one, its default value. Anything you change takes effect right away and stays changed; you can change it again anytime in Settings.
+
+The guide has eleven steps:
+
+1. **Getting Started** — a short welcome.
+2. **Appearance & Language**
+3. **Units of Measure**
+4. **Online Services** — online weather and iNaturalist species lookups.
+5. **iCloud**
+6. **Notifications**
+7. **Dive Numbers & Trips**
+8. **Dive Profile & Notes**
+9. **Bluetooth Import**
+10. **File Import**
+11. **More in Settings** — where to find the one-off actions (backups, recalculations, updates) and advanced options that are only in Settings.
+
+Move through it with **Next**, **Back** and **Skip**, as in the Welcome Tour; **Done** on the last step closes it. On first launch it opens when you tap **Set Up BlueDive** on the tour's last page. You can open it anytime from **Settings → About → Getting Started**, which closes Settings and opens the guide. If you change the language in its Appearance & Language step, the guide stays on that step.
 
 ## Online Services Questions
 
@@ -94,8 +114,8 @@ Right after the Welcome Tour, BlueDive asks two questions, one after the other. 
 1. **Fetch the weather online for your dives?** — BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. The coordinates and date are sent only when you fetch the weather online. See [Online Weather](Online-Weather).
 2. **Look up species on iNaturalist?** — BlueDive can fill in a species' classification, common names, Wikipedia summary and a Creative Commons photo from iNaturalist. Only the species name is sent. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist).
 
-Answer **Turn On** or **Not Now**. Each question is asked only once, and never when that service is already on. You can change either choice anytime in **Settings → Online Services**. If you update from a version of BlueDive that did not offer these services, the questions appear once on the first launch after updating. They are not asked when BlueDive was opened with a file or from a widget, and they wait until a screen opened from a reminder is closed.
+Answer **Turn On** or **Not Now**. Each question is asked only once, and never when that service is already on. If you reach the Online Services step of [Getting Started](#getting-started), the questions are not asked: you made the choice there. You can change either choice anytime in **Settings → Online Services**. If you update from a version of BlueDive that did not offer these services, the questions appear once on the first launch after updating. They are not asked when BlueDive was opened with a file or from a widget, and they wait until a screen opened from a reminder is closed.
 
 ## After the Welcome Tour
 
-Once you have accepted the Important Notice, finished or skipped the Welcome Tour, and answered the online services questions, you land on the main app and can start logging dives. The Welcome Tour does not appear again automatically; the intro animation and the Important Notice return only after you update BlueDive to a new version. You can replay the Welcome Tour anytime from **Settings → About → Welcome Tour**.
+Once you have accepted the Important Notice, finished or skipped the Welcome Tour (and, if you chose it, the Getting Started guide), and answered the online services questions, you land on the main app and can start logging dives. The Welcome Tour does not appear again automatically; the intro animation and the Important Notice return only after you update BlueDive to a new version. You can replay the Welcome Tour anytime from **Settings → About → Welcome Tour**, and open the guide from **Settings → About → Getting Started**.

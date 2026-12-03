@@ -39,12 +39,14 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 - [Duplicate Detection](Duplicate-Detection)
 - [Merging Dives](Merging-Dives)
 - [Searching & Filtering Dives](Filtering-Dives)
+- [Dive Times & Time Zones](Dive-Times-and-Time-Zones)
 
 ### Dive Details
 - [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)
 - [Dive Detail — Site Details Tab](Dive-Site-Details-Tab)
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Detail — Gas Tab](Dive-Gas-Tab)
+- [Dive Detail — Deco & O₂ Tab](Dive-Deco-O2-Tab)
 - [Dive Detail — Equipment Tab](Dive-Equipment-Tab)
 - [Dive Detail — Notes Tab](Dive-Notes-Tab)
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
@@ -91,11 +93,13 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 The very first time you open BlueDive, a brief intro animation plays (you can skip it), followed by two steps that guide you before you reach the logbook:
 
 1. **Disclaimer** — a safety and usage disclaimer is presented full screen (in a sheet on Mac). Read it and accept it to continue. BlueDive is a dive logbook only — not a dive planning tool — and is not a substitute for proper training, a dive computer, or safe diving practices. The disclaimer reappears once after each new app version (for example, 2.1 → 2.2) so you can review any changes.
-2. **Welcome Tour** — a short, five-page tour introduces what BlueDive can do. After you finish it, you land on the Dives tab and can start logging right away.
+2. **Welcome Tour** — a short, five-page tour introduces what BlueDive can do. Its last page offers two choices:
+   - **Set Up BlueDive** — continues with **Getting Started**, a step-by-step guide through your main preferences (appearance and language, units, online services, iCloud, notifications, dive sequence, dive profile, Bluetooth and file import), using the same controls as Settings. Each step shows the default value, so you can keep it or change it.
+   - **Start Using BlueDive** — closes the tour and keeps the default settings. You land on the Dives tab and can start logging right away.
 
-Right after the tour, BlueDive asks once whether you want to fetch the weather online for your dives, and then whether you want to look up species on iNaturalist. Both are off unless you choose **Turn On**, and you can change them anytime in Settings → Online Services.
+Unless Getting Started has shown you its Online Services step, BlueDive then asks once whether you want to fetch the weather online for your dives, and then whether you want to look up species on iNaturalist. Both are off unless you choose **Turn On**, and you can change them anytime in Settings → Online Services.
 
-Once these steps are complete, they do not appear again on normal launches; only the intro animation and the disclaimer return, once, after each new app version. You can replay the disclaimer, the tour and the intro animation afterward from Settings → About.
+Once these steps are complete, they do not appear again on normal launches; only the intro animation and the disclaimer return, once, after each new app version. You can replay the disclaimer, the tour, Getting Started and the intro animation afterward from Settings → About.
 
 ## The Main Screen
 

@@ -44,6 +44,8 @@ A summary then lists the photos **Imported**, **Updated**, **Moved from another 
 
 The camera clock correction never changes a photo's recorded capture time: it is kept separately and only shifts where the photo appears on the profile.
 
+When you record a dive's import time zone, or run **Review Older Dive Times**, BlueDive may ask **Move the photos with the dive?**: **Move Photos with the Dive** adjusts the photos' camera clock correction so they stay at their place on the profile. See [Dive Times & Time Zones](Dive-Times-and-Time-Zones).
+
 ## Photos already in BlueDive (re-importing)
 
 If you re-import photos — for example after editing and re-exporting them from Lightroom or another editor — BlueDive recognizes them instead of creating duplicates:

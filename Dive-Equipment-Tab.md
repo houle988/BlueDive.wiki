@@ -1,6 +1,6 @@
 # Dive Detail — Equipment Tab
 
-The **Equipment** tab (wrench icon, purple) shows the gear you used on a dive. It sits after the **Gas** tab in the dive's tab bar. Equipment used to be a card on the Overview tab; an **Equipment Has Moved** banner there points to this tab until you dismiss it (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)).
+The **Equipment** tab (wrench icon, purple) shows the gear you used on a dive. It sits after the **Deco & O₂** tab in the dive's tab bar (by default). Equipment used to be a card on the Overview tab; an **Equipment Has Moved** banner there points to this tab until you dismiss it (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)).
 
 The gear itself — names, categories, weights, service dates — is managed in the main **Equipment** tab (see [Equipment & Gear List](Equipment-Gear-List)). This tab only shows which of those items you used on this dive.
 

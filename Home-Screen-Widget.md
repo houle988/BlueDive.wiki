@@ -17,7 +17,7 @@ BlueDive includes four widgets, so you can start a new dive or check your stats 
   - **Total Time** — the total time spent underwater, shown in hours and minutes.
   - **Longest** — the duration of your single longest dive.
   - **Deepest** — your maximum recorded depth.
-  - **Days Since** — the number of days since your most recent dive.
+  - **Days Since** — the number of days since your most recent dive, counted from that dive's date as your dive computer recorded it.
 
   When there are no dives yet for the selected diver, each statistic shows a dash ("—") until data is available.
 

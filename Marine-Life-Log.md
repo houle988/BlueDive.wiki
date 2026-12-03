@@ -34,6 +34,8 @@ Each sighting is recorded with an approximate quantity rather than an exact head
 
 The quantity menu shows each range on one line (for example "Few · 2 to 10"). If a sighting was imported with an exact count, choosing its current range again keeps that count.
 
+On iPhone and iPad, when you search for a species in **Marine Life Seen**, **Link to Species** or **Change Species** (and in a photo's **Species on This Photo**), the search field moves to the top of the sheet when there are rows to show, so the results, **Recently Seen** and the **Add "…" to the catalogue** row stay visible above the keyboard.
+
 ## Linking and changing species
 
 Tap a sighting in the Marine Life Seen sheet (or a card not in the catalogue) to open **Link to Species** or **Change Species**. The sheet shows the current species (or the name the sighting was **Recorded As**), its **Quantity**, and a search field that starts from the recorded name.

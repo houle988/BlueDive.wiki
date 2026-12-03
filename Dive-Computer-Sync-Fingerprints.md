@@ -99,6 +99,8 @@ In the same **Bluetooth Import** settings section, a **Filter unused tanks** tog
 
 Leave it off if you genuinely carry configured-but-unused tanks, like a pony bottle or bailout cylinder, that you want reflected in the import.
 
+Changing this setting between two downloads of the same dives (with [Download All Dives](Importing-Dives-Bluetooth-Sync#download-all-dives)) keeps each gas's tank details — volume, working pressure, material and format — with that gas, on computers without transmitters such as the Aqualung i300C. A gas the filter adds back comes as a new tank without details, and a gas it drops loses its tank.
+
 ## Related pages
 
 - [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync)

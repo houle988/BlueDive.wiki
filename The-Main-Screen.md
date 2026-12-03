@@ -75,7 +75,7 @@ Each row in the dive list summarizes a single dive at a glance:
 - The **site name** is shown as the row's title.
 - A green badge shows the **dive duration**, and an orange badge shows the **surface interval** since the previous dive whenever there is one to display.
 - The **location and country** are shown, with a small location-arrow icon when GPS coordinates are available.
-- The **date and time** of the dive appear below the location.
+- The **date and time** of the dive appear below the location, as your dive computer recorded them. A small orange clock after the time means BlueDive doesn't know the time zone the dive was imported in (a dive saved in BlueDive before version 2.3, or imported from a file without one); see [Dive Times & Time Zones](Dive-Times-and-Time-Zones).
 - The **gases** used on the dive appear below the date, each kind of gas once, in tank order (for example "Trimix + Nitrox"). A drysuit inflation bottle is not listed. A dive with no tanks recorded, or only a drysuit bottle, shows no gas.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.
 

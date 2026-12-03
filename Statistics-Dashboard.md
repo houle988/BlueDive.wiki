@@ -33,7 +33,7 @@ A grid of six lifetime totals summarizing your logbook (or the filtered subset):
 - **Dives** — the total number of dives.
 - **Total Time** — combined bottom time across all dives.
 - **Sites** — the number of distinct dive sites you've visited. Site names that differ only in capitals or extra spaces ("Blue Hole" and "blue hole ") count as one site, and dives without a site name are not counted. Diver Profile and the trip details count sites the same way.
-- **Consecutive Days** — your longest streak of consecutive days spent diving.
+- **Consecutive Days** — your longest streak of consecutive days spent diving. Days, months and years count each dive on the date your dive computer recorded, wherever you view your logbook (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
 - **Countries** — the number of distinct countries where you've dived.
 - **Air Consumed** — the total volume of air consumed across all dives, shown in your preferred volume unit.
 
@@ -43,15 +43,20 @@ If you have no dives yet, a friendly empty state appears in place of the dashboa
 
 A bar chart showing how many dives you logged in each of your six most recent months that contain dives (months with no dives are skipped rather than shown as empty bars), with the count displayed above each bar. This gives you a quick sense of how active you've been recently. When there's nothing to plot, the section shows **"No dive data to display"**
 
-### 12-Month Trends
+### Trends
 
-A chart with one point per month showing how one measure of your diving changes from month to month. Choose the measure with the chips above the chart: **RMV**, **SAC**, **Duration**, **Max Depth**, **Average Depth**, or **Water Temperature**. BlueDive remembers the last one you chose. A chip is dimmed and can't be chosen when no dive in the period has a value for it.
+A chart showing how one measure of your diving changes over time. Choose the period with the **Weeks | Months | Years** picker: the card's title follows it (**12-Week Trends**, **12-Month Trends** or **12-Year Trends**), with one point per week, month or year. BlueDive remembers the period you chose; **Months** is the default. Choose the measure with the chips above the chart: **RMV**, **SAC**, **Duration**, **Max Depth**, **Average Depth**, or **Water Temperature**. BlueDive remembers the last one you chose. A chip is dimmed and can't be chosen when no dive in the period has a value for it.
 
-- **Period**: when a year is selected in the dashboard's filters, the chart shows January to December of that year; otherwise (including when a year is excluded), it shows the last 12 months, up to the current month. The months covered are shown at the top right of the card. The diver filter and all the other filters apply, just as for the rest of the dashboard.
-- **Monthly averages**: each point is the average of that month's dives — for example, a Max Depth point is the average of the month's maximum depths, not the deepest dive of the month. Dives without a value for the chosen measure (or with a depth, duration, RMV or SAC of 0) are left out of the average, and months without any value have no point.
-- **Details**: touch and drag across the chart (or hover over it on Mac) to see the month, its average and the number of dives it is based on.
+- **Period**:
+  - **Months**: when a year is selected in the dashboard's filters, the chart shows January to December of that year; otherwise (including when a year is excluded), it shows the last 12 months, up to the current month.
+  - **Weeks**: the 12 weeks ending with the week of the latest dive shown, never after the current week. Weeks start on the first day of the week of your region.
+  - **Years**: the 12 years ending with the year of the latest dive shown, never after the current year. Years isn't offered while a year is selected in the filters: the chart then shows that year's months until you clear the year filter.
+
+  The period covered is shown at the top right of the card (below the title when both don't fit on one line). The diver filter and all the other filters apply, just as for the rest of the dashboard.
+- **Averages**: each point is the average of that week's, month's or year's dives — for example, a Max Depth point is the average of the month's maximum depths, not the deepest dive of the month. Dives without a value for the chosen measure (or with a depth, duration, RMV or SAC of 0) are left out of the average, and periods without any value have no point. A dive counts in the week, month or year of its date as your dive computer recorded it (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
+- **Details**: touch and drag across the chart (or hover over it on Mac) to see the week, month or year, its average and the number of dives it is based on.
 - **Scale**: the axis uses round steps that fit the values, and depth starts at 0.
-- **RMV**: as in the RMV tile, an asterisk (*) note appears when a month's average includes dives imported in units other than bar and litres.
+- **RMV**: as in the RMV tile, an asterisk (*) note appears when a point's average includes dives imported in units other than bar and litres.
 
 When there are no dives in the period, the card shows **"No dives in this period."**; when the dives in the period have no value for the chosen measure, it shows **"No values for this metric in this period."**
 
@@ -88,6 +93,8 @@ With a large logbook, the RMV and SAC tiles may show a spinner for a moment afte
 
 The standard metric for comparing gas consumption across dives with different depths and tanks. It is shown in your pressure unit per minute (for example bar/min or psi/min). As with RMV, this section shows your average along with your **best** (lowest) and **worst** (highest) dives. Tap either to open the associated dive.
 
+For a twinset, SAC is calculated with the volume of the pair, as RMV is: for example, a twinset of 2 × 12 L breathed from 200 to 100 bar in 40 minutes at 20 m gives 0.83 bar/min. Before BlueDive 2.3, twinset dives showed twice their real SAC.
+
 ### Favourite Sites
 
 Your five most-dived sites, ranked from most to least, each with its location, country, and a dive count. Sites are grouped the same way as the **Sites** count, and each is shown with its most used spelling. Tap any site to open a list of every dive you logged there (within the current filter), and from that list you can open any individual dive. If no sites have been recorded, the section shows **"No sites recorded"**
@@ -98,7 +105,7 @@ A single **Species Seen** card showing the total number of distinct marine life 
 
 ## Exporting to CSV
 
-Tap the **Export CSV** button (the share icon) in the toolbar to save the dives the dashboard is showing — with the diver filter and all filters applied — as a CSV file you can open in a spreadsheet such as Numbers or Excel. The file is named **BlueDive-Statistics-** followed by today's date.
+Tap the **Export CSV** button (the share icon) in the toolbar to save the dives the dashboard is showing — with the diver filter and all filters applied — as a CSV file you can open in a spreadsheet such as Numbers or Excel. The file is named **BlueDive-Statistics-** followed by today's date (for example `BlueDive-Statistics-2026-12-03.csv`), always written in the Gregorian calendar with Western digits, whatever your region's calendar.
 
 The file has one row per dive, oldest first, with these columns:
 
@@ -116,13 +123,13 @@ The file has one row per dive, oldest first, with these columns:
 - **SAC** — in your pressure unit per minute.
 - **RMV Estimated** — **Yes** when the RMV was calculated from units other than bar and litres (the dives marked with an asterisk in the app), otherwise **No**.
 
-The column titles are in the app's language and include the units (for example "Max Depth (m)"). Values the dive does not have are left empty, never estimated. So that every spreadsheet reads the file the same way, whatever your region: the file is UTF-8 and comma-separated, numbers always use "." as the decimal separator with no thousands separator, and dates are written as year-month-day and 24-hour time (for example "2026-10-27 10:15"), in your local time. A site, location, country or diver name starting with "=", "+", "-" or "@" gets a leading apostrophe in the file, so a spreadsheet doesn't treat it as a formula; the dive itself is not changed.
+The column titles are in the app's language and include the units (for example "Max Depth (m)"). Values the dive does not have are left empty, never estimated. So that every spreadsheet reads the file the same way, whatever your region: the file is UTF-8 and comma-separated, numbers always use "." as the decimal separator with no thousands separator, and dates are written as year-month-day and 24-hour time (for example "2026-10-27 10:15"), as the dive computer recorded them (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)). A site, location, country or diver name starting with "=", "+", "-" or "@" gets a leading apostrophe in the file, so a spreadsheet doesn't treat it as a formula; the dive itself is not changed.
 
 For a large logbook, a progress card shows how many dives have been exported, with a **Cancel** button. Closing the dashboard also cancels the export. If the file can't be saved, an **Export Failed** message appears. **On Mac**, you choose where to save the file first, then it is written; on iPhone and iPad, the file is prepared first, then you choose where to save it.
 
 ## On Mac
 
-In a wide window, the dashboard uses the extra width: Bottom Time, Surface Interval, and Depth sit in one row, with Temperature, RMV, and SAC in the next; **Favourite Sites** sits beside **At a Glance**; the Recent Activity chart grows with the window; and the 12-Month Trends chips fit on one row. When the window is narrow, the iPhone/iPad layout is used instead. The diver filter, **Export CSV** and filter buttons are in the bar at the bottom of the dashboard. A dive you open from the dashboard has a close button, so you can close the dashboard without going back first. See [BlueDive on Mac](BlueDive-on-Mac).
+In a wide window, the dashboard uses the extra width: Bottom Time, Surface Interval, and Depth sit in one row, with Temperature, RMV, and SAC in the next; **Favourite Sites** sits beside **At a Glance**; the Recent Activity chart grows with the window; and the Trends chips fit on one row. When the window is narrow, the iPhone/iPad layout is used instead. The diver filter, **Export CSV** and filter buttons are in the bar at the bottom of the dashboard. A dive you open from the dashboard has a close button, so you can close the dashboard without going back first. See [BlueDive on Mac](BlueDive-on-Mac).
 
 ## Tips
 

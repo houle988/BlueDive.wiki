@@ -38,6 +38,7 @@ If a gear item was previously tracked with a single free-text maintenance note (
 - **Total Cost** — the sum of all record costs, shown once at least one record has a cost entered.
 - **Usage statistics** — total dives and total submerged time logged with the item. These reflect the item's entire history and are not reset when you log a service.
 - **Recent dives** — the five most recent dives the item was used on, each with its site, date, maximum depth, and duration (in the same "0h 42m" format as the dive list).
+- **Attachments** — receipts, warranty cards, service reports and other files kept with the item, in a card at the bottom of its screen. See [Equipment & Gear List](Equipment-Gear-List).
 
 **On Mac:** the item's screen pairs its sections side by side — the Next Maintenance gauge beside Usage Statistics, and Recent dives beside Maintenance & Notes. Gear with no next service date shows the **No Maintenance Scheduled** card and Usage Statistics one above the other at full width, and gear not yet used on any dive shows Maintenance & Notes at full width. See [BlueDive on Mac](BlueDive-on-Mac).
 

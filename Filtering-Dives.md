@@ -42,7 +42,7 @@ Choosing **All** or **None** hides the switch again and returns it to **Include*
 
 The individual filters:
 
-- **Year** — filter by the calendar year a dive took place.
+- **Year** — filter by the calendar year a dive took place, from its date as your dive computer recorded it (so a dive on New Year's Eve stays in its year wherever you view your logbook; see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
 - **Country** — filter by the country of the dive site. **None** finds dives with no country set.
 - **Dive type** — filter by the dive types you've assigned to your dives, such as Reef, Wreck, Cave, or Night. The list is drawn from the types you've actually used. **None** finds dives with no type set. A dive can carry several types, and it matches whenever the selected type is among them.
 - **Tags** — separate from Dive type, filter by any tags you've added to your dives. **None** finds dives with no tags. A dive matches whenever the selected tag is among its tags; excluding a tag shows every dive without it, untagged dives included.

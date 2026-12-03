@@ -2,7 +2,7 @@
 
 The **Settings** screen is where BlueDive's app-wide preferences live, separate from per-dive or per-gear data. Open it with the gear button at the top left of any tab to change how information is displayed, manage reminders, choose online services, back up your data, and control iCloud sync. Close the screen at any time using the **Close** button.
 
-Settings is organized into dedicated pages — **Appearance & Language**, **Units of Measure**, **Bluetooth Import**, **Notifications**, **Dive Sequence**, **Dive Profile**, **iCloud**, **Online Services**, and **Data Management** — each with a card-based layout, followed by an **About** section. Tap a page to open it, and use the back button to return. The **Appearance & Language** row shows the language and theme currently in use (for example "English · Dark"), and the **Units of Measure** row shows your depth, pressure and temperature units (for example "m · bar · °C").
+Settings is organized into dedicated pages — **Appearance & Language**, **Units of Measure**, **Bluetooth Import**, **File Import**, **Notifications**, **Dive Sequence**, **Dive Profile**, **iCloud**, **Online Services**, and **Data Management** — each with a card-based layout, followed by an **About** section. Tap a page to open it, and use the back button to return. The **Appearance & Language** row shows the language and theme currently in use (for example "English · Dark"), and the **Units of Measure** row shows your depth, pressure and temperature units (for example "m · bar · °C").
 
 **On Mac:** you can also open Settings from the menu bar with **BlueDive → Settings…** (**⌘,**). Every Settings page has its own close button, and **Escape** closes Settings from any page. See [BlueDive on Mac](BlueDive-on-Mac).
 
@@ -39,6 +39,10 @@ Fine-tune how dives imported from a dive computer are handled.
 
 See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more.
 
+### File Import
+How dives imported from a file are numbered.
+- **Continue numbering from my logbook** — **Off**, **On** or **Last Used** (the default). Sets whether the **Continue Numbering** switch is on when you import a MacDive XML, UDDF, Subsurface or Garmin FIT file. When on, the imported dives are numbered after the diver's highest dive number, in date order; when off, they keep the numbers in the file. **Last Used** keeps the choice you made for your last import, and starts on. A dive is numbered with its diver: the diver named in the file, else the diver of its dive computer in Equipment; a dive with neither is numbered with the dives without a diver. Dives older than the logbook's newest dive are numbered after it too. BlueDive XML files always keep their numbers. See [Importing Dives From a File](Importing-Dives-From-File).
+
 ### Notifications
 Turn reminders on or off with the **Notifications** switch (off by default; the first time you turn it on, your device asks for permission). When **Notifications** is enabled, additional options appear:
 - **Equipment maintenance** — reminders when gear is due for servicing (on by default).
@@ -56,8 +60,9 @@ Keep each diver's dive numbers and surface intervals accurate.
 - **Trips** — how dives are grouped into trips in My Trips and in the PDF logbook's Trip field:
   - **Maximum days between dives** — 1 to 30 days, 3 by default. A dive joins the trip of the previous dive when it is no more than this number of days after it.
   - **New trip when the country changes** — off by default. When on, a dive in a different country from the trip's earlier dives starts a new trip; dives without a country never start one.
+  - **Minimum dives per trip** — 1 to 10, 1 by default. A group with fewer dives than this is not shown as a trip.
 
-  Both are kept on each device and are not synced through iCloud. See [Dive Trips](Dive-Trips).
+  All three are kept on each device and are not synced through iCloud. See [Dive Trips](Dive-Trips).
 - **Show database in Finder** — Mac only. Opens the folder containing your database files in Finder.
 
 ### Dive Profile
@@ -79,7 +84,7 @@ Manage syncing your dive data across your devices.
 Changes to the iCloud sync setting take effect after you restart the app. If sync is enabled but no iCloud account is available, BlueDive stores your data locally until you sign in and shows a warning to that effect. See [iCloud Sync](Data-Backup-iCloud-Sync) for more.
 
 ### Online Services
-Choose whether BlueDive may use two optional online services. Both are off by default; BlueDive asks about each one once, after the Welcome Tour (see [First Time Opening the App](First-Time-Opening-the-App)).
+Choose whether BlueDive may use two optional online services. Both are off by default; BlueDive asks about each one once, after the Welcome Tour, unless the Getting Started guide has already shown its Online Services step (see [First Time Opening the App](First-Time-Opening-the-App)).
 - **Fetch weather online** — off by default. BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. The coordinates and date are sent only when you fetch the weather online.
 - **Replace existing weather** — **Off**, **On** or **Last Used** (the default). Sets whether the **Replace existing weather** switch in Edit Conditions is on when the sheet opens. When that switch is on, **Fetch Weather** replaces the values already in the fields, including the air temperature; when off, it fills only empty fields. **Last Used** starts the switch the way you last left it, and off until you have turned it on once. Greyed out while **Fetch weather online** is off. See [Online Weather](Online-Weather).
 - **Update Weather for All Dives** — fetches the weather online for every dive with GPS coordinates, for example after importing your logbook. Available only while **Fetch weather online** is on. See [Online Weather](Online-Weather).
@@ -97,11 +102,12 @@ Back up, restore, reset, or erase your app data.
 - **Restore backup** — replace the logbook on this device with a backup. BlueDive checks the backup, asks you to delete BlueDive and its data on your other devices (and in iCloud, with iCloud sync on), then restores it the next time it opens. A prepared restore can be cancelled from the same card, and the logbook a restore replaced can be exported or deleted there. See [Restore a backup](Data-Backup-iCloud-Sync#restore-a-backup).
 - **Convert photos** — converts photos added with earlier versions of BlueDive: each photo gets its own record with a thumbnail and its capture time, and photos taken during a dive appear on its profile. The images are not changed. You are asked to confirm first; with many photos it can take a while, so keep BlueDive open until it finishes. See [Dive Photos](Dive-Photos).
 - **Repair photos** — puts photos that no longer appear on their dive back on it. Photos that can't be put back are listed, and you choose whether to delete them or keep them. See [Backing Up Your Data](Data-Backup-iCloud-Sync#repair-photos).
+- **Review Older Dive Times** — gives dives saved before BlueDive recorded time zones the zone they were imported in, so their time shows the same on every device. Nothing changes until you review the proposals and confirm them. See [Dive Times & Time Zones](Dive-Times-and-Time-Zones).
 - **Delete temporary files** — shows how much space BlueDive's temporary files use and deletes them. These are the copies BlueDive makes to preview, share or save photos and to build backups, and the logbook a restore replaced (you are asked to confirm first when there is one). Your current dives and photos are not affected.
 - **Reset preferences** — return your preferences to their default values. Your notification settings, the iCloud sync setting, your dives, gear, and other data are not affected. You are asked to confirm first.
 - **Erase all data** — permanently delete all your data from this device and iCloud. This cannot be undone. After you confirm, watch the cloud icon on the main screen and wait for iCloud to finish uploading the deletion before closing the app yourself.
 
-A backup, a photo conversion, a photo repair, an erase and a temporary-files deletion can't run at the same time; the other buttons are unavailable while one of them is running. A photo conversion or an erase keeps running if you close the Data Management page, while a backup in progress is cancelled.
+A backup (including **Export Replaced Logbook**), a photo conversion, a photo repair, an erase and a temporary-files deletion can't run at the same time; the other buttons, **Restore backup** included, are unavailable while one of them is running. A photo conversion or an erase keeps running if you close the Data Management page, while a backup in progress is cancelled.
 
 See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 
@@ -109,6 +115,7 @@ See [Resetting Preferences & Erasing Data](Reset-and-Erase-Data) for more.
 - **About BlueDive** — version and build number, the BlueDive website and support contact, a link to this documentation, contributors, and acknowledgements (libdivecomputer, Open-Meteo and iNaturalist).
 - **Disclaimer** — review the safety disclaimer shown on first launch.
 - **Welcome Tour** — replay the feature walkthrough shown on first launch (see [First Time Opening the App](First-Time-Opening-the-App)).
+- **Getting Started** — a step-by-step guide through the preferences of Settings, with the same controls and each option's default. Settings closes and the guide opens in the main window (see [First Time Opening the App](First-Time-Opening-the-App#getting-started)).
 - **Intro Animation** — replay the animation shown the first time you opened BlueDive.
 
 ## Related pages

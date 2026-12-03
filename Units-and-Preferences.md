@@ -6,7 +6,7 @@ BlueDive lets you tailor how your dive data is displayed and how the app looks a
 
 You can set your preferred **display** unit independently for each measurement type. Each one has its own segmented control in Settings:
 
-- **Depth** — metres or feet, shown in capitals on the control (**M** / **FT**)
+- **Depth** — metres or feet, shown in capitals on the control (**M** / **FT**). It also sets the unit of altitude and of the tide height on the Conditions tab.
 - **Tank pressure** — bar, psi, or Pa (pascals)
 - **Temperature** — Celsius (°C), Fahrenheit (°F), or Kelvin (K)
 - **Tank volume** — litres (L) or cubic feet (ft³)
@@ -20,7 +20,7 @@ Your selections apply everywhere data is shown in the app, on iPhone, iPad and M
 
 ### How units interact with imported and synced dives
 
-Changing your preferred display units does **not** alter the underlying data. Every dive keeps its raw values in the unit it was originally recorded or imported in (see [Adding a Dive Manually](Adding-a-Dive-Manually#units)). BlueDive converts and displays each dive using your current preference, so you can freely mix metric and imperial dive computers, imports, and manual entries in one logbook without any data loss or double-conversion.
+Changing your preferred display units does **not** alter the underlying data. Every dive keeps its raw values in the unit it was originally recorded or imported in (see [Adding a Dive Manually](Adding-a-Dive-Manually#units)). BlueDive converts and displays each dive using your current preference, so you can freely mix metric and imperial dive computers, imports, and manual entries in one logbook without any data loss or double-conversion. In edit sheets, values such as temperatures and the tide height are entered in the unit the dive was imported in, shown beside the field.
 
 ## Appearance & Language
 

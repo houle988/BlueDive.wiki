@@ -83,7 +83,7 @@ The Equipment, Documents and Marine Life tabs follow the Dives tab: in a wide wi
 
 Several screens use the extra width of the Mac window to show the same information side by side:
 
-- **Dive details** — the Dive Information, Site Details and Conditions cards use two columns; on the Gas tab the tank and gas cards sit beside the pressure and consumption card, and decompression stops get their own column; the chart controls and legend fit on one line, and the dive chart grows with the window height.
+- **Dive details** — the Dive Information, Site Details and Conditions cards use two columns; on the Gas tab the tank and gas cards sit beside the pressure and consumption card; on the Deco & O₂ tab decompression stops get their own column and the CNS and OTU gauges sit side by side; the chart controls and legend fit on one line, and the dive chart grows with the window height.
 - **Dive details, Equipment tab** — the gear used on the dive is shown in more columns as the window widens.
 - **Statistics** — the 12-Month Trends chips fit on one row, the highlight tiles sit in two rows of three, and Favourite Sites sits beside At a Glance. The Statistics sheet keeps its size even when macOS is set to always show scroll bars.
 - **Calendar** — months are shown side by side instead of one under the other.

@@ -41,7 +41,20 @@ A few points to know:
 - Otherwise standard Markdown rules apply: a line followed directly by `---` becomes a heading, and a numbered list continues across a blank line.
 - HTML is shown as typed, not interpreted.
 - A table too wide for the screen scrolls sideways.
+- A line such as ```` ```ls``` was the command ```` is not taken for a code block: only a fence on its own line starts one.
 - VoiceOver reads each list item with its marker (for example "Bullet, Green turtle" or "1., Descend").
+
+### The format bar
+
+When **Format notes as Markdown** is on, the **Edit Notes** sheet also helps you write Markdown (with the setting off, it is the plain editor):
+
+- **Format bar** — buttons for **Bold**, **Italic**, **Strikethrough**, **Inline Code**, **Web Link**, a **Heading** menu (**Heading 1** to **Heading 3**), **Bulleted List**, **Numbered List**, **Quote**, **Code Block**, **Table** and **Horizontal Rule**. Each button adds the Markdown markers to the word at the cursor or to every selected line, after a line's list, heading or quote marker. Pressing it again removes them.
+- **Edit / Preview** — switch to **Preview** to see the note as the Notes tab will show it, then back to **Edit** to keep typing.
+- **Markdown Syntax** — the **?** button at the end of the bar opens a reference of what to type and how it looks, for every style.
+- **Lists** — pressing Return on a bullet, numbered or quoted line starts the next item; on an empty item, it steps back one level (or ends the list).
+- **Undo** — every button and automatic list marker can be undone and redone (on iPhone and iPad with ⌘Z, a shake or the keyboard's undo button).
+
+The bar only edits the text you see: your notes are still saved as plain text. On iPhone and iPad, when the keyboard is closed, the first tap on a format button brings the editor back; tap again to apply it. **Strikethrough** and **Inline Code** do nothing when a `~` or `` ` `` already touches the text (for example `~20 m`), so they never start a code block by accident.
 
 ## Searching notes
 

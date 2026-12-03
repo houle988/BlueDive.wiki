@@ -18,7 +18,7 @@ These totals, like the rest of the tab, follow the diver selected with the diver
 
 ### The species list
 
-Each row shows the species' image (or a fish symbol), its name, its scientific name, the number of dives you saw it on and the month you last saw it, and a summary of the quantities you recorded (for example "3× Abundant · 1× Few"). A badge on the trailing side repeats the dive count.
+Each row shows the species' image (or a fish symbol), its name, its scientific name, the number of dives you saw it on and the month you last saw it (the month of that dive's date as your dive computer recorded it), and a summary of the quantities you recorded (for example "3× Abundant · 1× Few"). A badge on the trailing side repeats the dive count.
 
 Species are ordered so the ones you've seen on the most dives come first. When two species were seen on the same number of dives, the one with more sightings ranks higher, and ties beyond that are broken alphabetically.
 
@@ -142,7 +142,7 @@ Species can also be created from a dive's **Marine Life Seen** sheet, from **Add
 
 ## iNaturalist
 
-iNaturalist lookups are **off by default**. BlueDive asks once whether to turn them on ("Look up species on iNaturalist?"), and you can change it at any time in **Settings → Online Services → Look up species on iNaturalist**. When a species is created, edited or looked up, only the species name is sent to iNaturalist. When common names are fetched for species already linked, only the species' iNaturalist number and the language are sent.
+iNaturalist lookups are **off by default**. BlueDive asks once whether to turn them on ("Look up species on iNaturalist?"), and you can change it at any time in **Settings → Online Services → Look up species on iNaturalist**. When a species is created, edited or looked up, only the species name is sent to iNaturalist. When common names are fetched for species already linked, only the species' iNaturalist number and the language are sent. Requests identify only the app and its version ("BlueDive/<version>" with the project's address), with no user or device information.
 
 A species linked to iNaturalist receives:
 

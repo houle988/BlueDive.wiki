@@ -1,10 +1,12 @@
 # Dive Detail — Gas Tab
 
-The **Gas** tab covers the breathing gas, cylinders, tank pressures, consumption rates, and decompression data for a dive. It is organized into four cards: **Tanks**, **Tank and Gas Blend**, **Pressure & Consumption**, and **Decompression & Algorithm**.
+The **Gas** tab covers the breathing gas, cylinders, tank pressures and consumption rates for a dive. It is organized into three cards: **Tanks**, **Tank and Gas Blend**, and **Pressure & Consumption**, with a **Tank Tools…** button above them when the dive has more than one tank.
+
+Decompression data and oxygen exposure (CNS and OTU) have moved to their own tab, [Deco & O₂](Dive-Deco-O2-Tab). Until you dismiss it, a **Deco & O₂ Have Moved** banner at the bottom of the Gas tab says so: tap it to open the new tab, or tap its **X** to hide it for good. The banner is not shown when the Deco & O₂ tab is hidden in **Settings → Dive Profile → Dive Detail Tabs**.
 
 Most of this information is populated from your dive computer during a [Bluetooth sync](Importing-Dives-Bluetooth-Sync). Manually-entered dives will have less of it filled in, but you can add and edit tanks yourself.
 
-**On Mac and on a wide iPad:** the **Tank and Gas Blend** and **Pressure & Consumption** cards sit side by side, and when the dive has deco stops recorded, they appear in their own column beside the algorithm, CNS, and dive type. See [BlueDive on Mac](BlueDive-on-Mac). On iPad, the same layout is used when the dive page is at least 900 points wide and the text size is below the accessibility sizes (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)); iPhone and narrower iPad windows keep one column.
+**On Mac and on a wide iPad:** the **Tank and Gas Blend** and **Pressure & Consumption** cards sit side by side. See [BlueDive on Mac](BlueDive-on-Mac). On iPad, the same layout is used when the dive page is at least 900 points wide and the text size is below the accessibility sizes (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab)); iPhone and narrower iPad windows keep one column.
 
 ## Tanks
 
@@ -13,21 +15,26 @@ The **Tanks** card is where you choose which cylinder you are viewing and manage
 - When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total. It sits between the plus and minus buttons, so a tap meant for one never lands on the other.
 - The **tank picker** menu lets you switch between cylinders. Each entry is labelled with its number and gas mix, for example "Tank 1 — Air" or "Tank 2 — Nitrox 32%".
 - The green **plus** button adds a new tank. A new tank (Air, with no other details yet) is created, selected, and its edit sheet opens so you can fill in its details right away.
-- The red **minus** button removes the tank you are currently viewing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder.
+- The red **minus** button removes the tank you are currently viewing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder. A **Remove Tank?** confirmation names the tank first: its pressure readings in the dive profile are deleted with it, and the parts of the dive breathed from it are calculated with another tank's gas. The other tanks keep their own readings, and the tank that takes the removed one's place (or the last tank, when you removed the last one) is selected.
 
 All of the cards below update to reflect the tank currently selected here.
 
-### Changing a tank's slot number
+### Tank Tools
 
-If a tank was assigned to the wrong position after import, you can reassign it — this only applies once the dive has more than one tank, since there's nothing to reorder with just one. Select the tank in the tank picker, then tap the pencil (edit) button to open its edit sheet, where a **Tank Slot** section appears with a **Tank Number** picker to move it to a different slot. The **Update Samples** toggle (on by default) automatically remaps tank pressures and the active-gas assignments in the dive profile to match the new order — leave it on unless you want to move the tank label without touching the profile data.
+When a dive has more than one tank, tap **Tank Tools…** above the Tanks card to fix tanks that were imported in the wrong order or with each other's readings:
+
+- **Move Tank** — choose the tank and its **New Position**. With **Move All Tank Data** on, the tank moves with all its data: details, pressure readings and gas switches. With it off, only the tank's details move (gas, volume, start and end pressures…); the pressure readings and gas switches stay at their positions. BlueDive asks you to confirm with **Move Tank?**.
+- **Swap Pressure Readings** — choose two tanks (**With**) and tap **Swap Readings**. Only the pressure readings and the start and end pressures are exchanged; each tank keeps its gas. BlueDive asks you to confirm with **Swap Pressure Readings?**.
 
 ### The tank edit sheet
 
 Select a tank and tap the pencil button to edit it. The sheet has these sections:
 
-- **Tank Slot** — only on dives with more than one tank (see above).
 - **Copy from Tank Template** — only when you have saved [Tank Templates](Tank-Templates): choose a **Template**, then tap **Copy Tank Information** to fill in the tank's details from it.
-- **Gas blend** — the **Gas Type** (worked out automatically), **Oxygen (O₂)** and **Helium (He)**.
+- **Gas blend** — the **Gas Type**, **Oxygen (O₂)** and **Helium (He)**:
+  - Type the oxygen and helium percentages, or use the steppers beside them. Each field has a clear button. Only whole numbers are accepted: O₂ from 1 to 100%, He from 0 to 99%, and the two together no more than 100%. While a value breaks a limit, a note under the section says which one ("Enter a whole O₂ percentage from 1 to 100%.", "Enter a whole He percentage from 0 to 99%." or "O₂ and He together cannot exceed 100%.") and **Save** is disabled.
+  - The **Gas Type** menu picks a standard mix and fills in both fields: **Air**, **Nitrox 32%**, **Nitrox 36%**, **Nitrox 50%**, **Oxygen**, **Trimix 21/35**, **Trimix 18/45**, **Trimix 15/55** and **Trimix 10/70**. Any other mix you type is listed first, under its own name, and the menu shows a dash while the fields don't hold a valid mix.
+  - A percentage you don't change keeps its stored value exactly (an imported 32.5% shown as 33% stays 32.5%).
 - **Tank** — the volume, the **Service pressure** (shown as **Working Pressure** on the tab), the material and the format. The service pressure is needed only for tanks imported in cubic feet, to convert their capacity for RMV and SAC.
 - **Pressure** — the start and end pressures.
 - **Usage Time** — optional **Usage Start** and **Usage End** times, for more accurate RMV/SAC calculation.
@@ -68,20 +75,9 @@ Outside those two multi-tank cases (for example, a single-tank dive that simply 
 
 When RMV is calculated from a dive that was not recorded natively in bar and litres, an explanatory footnote with an asterisk (*) appears — only RMV carries this footnote, SAC and other values don't. The wording depends on your current pressure display preference: with **PSI** selected, it names the stored units and notes that the working pressure was used to convert cubic feet to litres; with **bar** or **Pa** selected, it names the stored units and notes that RMV is only natively available in bar and litres.
 
-## Decompression & Algorithm
+## Decompression & oxygen exposure
 
-This card summarizes the decompression model and oxygen exposure for the dive.
-
-- **Algorithm** — the decompression model reported by the dive computer, such as "Bühlmann ZH-L16C" or "VPM-B". Shows a dash when none was recorded.
-- **GF Low** and **GF High** — the gradient factors, shown as percentages. These are read automatically from the algorithm description (for example, "ZHL-16C GF 40/85" yields a GF Low of 40% and a GF High of 85%) and only appear when the description contains gradient factor values.
-- **CNS O₂ Toxicity** — your cumulative central-nervous-system oxygen exposure, shown as a percentage with a progress bar and a status label: **Safe** (under 50%), **Moderate** (50–75%), **High** (75% up to but not including 100%), or **Critical** (100% or more). Shows a dash when not recorded.
-- **Dive Type** — a decompression indicator derived from the dive data. It reads **"With mandatory deco stops"** when the dive required decompression, or **"No-deco (NDL)"** when the dive stayed within no-decompression limits.
-- **Deco Stops** — a table of decompression stops, shown only when the dive required mandatory stops, with one row per stop under three column headings:
-  - **Depth** — the stop depth in your preferred depth unit.
-  - **Duration** — how long the stop lasted.
-  - **Type** — the kind of stop: **Safety Stop**, **Deco Stop**, **Deep Stop**, or **NDL**.
-
-  When the table doesn't fit (for example on a narrow iPhone at a large text size), each stop is shown instead as its own row with the labels repeated. VoiceOver reads each stop as a single item.
+The algorithm, gradient factors, dive type, deco stops, and the CNS and OTU are on the [Deco & O₂ tab](Dive-Deco-O2-Tab).
 
 ## Phantom tanks
 
@@ -89,6 +85,7 @@ Some dive computer brands report every gas slot configured on the computer, not 
 
 ## Related pages
 
+- [Dive Detail — Deco & O₂ Tab](Dive-Deco-O2-Tab)
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
 - [Tank Templates](Tank-Templates)
 - [Importing Dives — Bluetooth Sync](Importing-Dives-Bluetooth-Sync)

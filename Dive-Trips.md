@@ -10,26 +10,27 @@ BlueDive builds trips from the timing of your dives and, if you choose, their co
 - The gap is measured between consecutive dives, not from the start of the trip, so regular diving every few days (at home, for example) keeps extending the same trip.
 - When **New trip when the country changes** is on, a dive in a different country from the trip's earlier dives also starts a new trip, even within the gap. Countries are compared as typed, ignoring upper/lower case and surrounding spaces. A dive without a country never starts a new trip, and never lets dives in two different countries share one.
 
-Both rules are set in **Settings → Dive Sequence → Trips**:
+These rules are set in **Settings → Dive Sequence → Trips**:
 
 - **Maximum days between dives** — from 1 to 30 days (default 3).
 - **New trip when the country changes** — off by default.
+- **Minimum dives per trip** — from 1 to 10 (default 1). Once your dives are grouped, a group with fewer dives than this is not shown as a trip, so single local dives, for example, no longer appear as trips. The minimum never changes how dives are grouped: a group is shown whole or not at all. With the default of 1, every group is a trip.
 
-My Trips regroups your dives as soon as either setting changes, and the **Trip** field of the PDF logbook follows the same settings (see [Exporting a Dive](Exporting-a-Dive)). The settings are kept on each device and are not synced through iCloud, so set them on each device you use.
+My Trips regroups your dives as soon as any of these settings changes, and the **Trip** field of the PDF logbook follows the same settings (see [Exporting a Dive](Exporting-a-Dive)); it shows **—** for a dive whose group has fewer dives than the minimum. The settings are kept on each device and are not synced through iCloud, so set them on each device you use.
 
 Before BlueDive 2.2, the gap was fixed at 7 days and the country was never considered; if you never change the setting, your trips regroup with the new 3-day default.
 
-Each trip is named after the location that appears most often among its dives, followed by the year of the trip's first dive (for example, **Cozumel 2026**) — a trip that runs over New Year carries the earlier year. Empty locations are skipped: when none of the trip's dives has a location, the trip is named after its most common dive site, then its main country, and as a last resort simply **Trip**. When two names are equally common, the one that appears first wins, so a trip keeps the same name from one opening to the next. Trips are listed with the most recent first.
+Each trip is named after the location that appears most often among its dives, followed by the year of the trip's first dive, from the date its dive computer recorded (for example, **Cozumel 2026**) — a trip that runs over New Year carries the earlier year. Empty locations are skipped: when none of the trip's dives has a location, the trip is named after its most common dive site, then its main country, and as a last resort simply **Trip**. When two names are equally common, the one that appears first wins, so a trip keeps the same name from one opening to the next. Trips are listed with the most recent first.
 
 ## Filtering by diver
 
 A **diver filter** is available in the toolbar (**on Mac**, it is the first button in the bar at the bottom of the sheet). Choose a diver to show only that person's trips, or choose **All Divers** to see everyone's.
 
-When the selected diver has no dives at all, the screen names them directly (for example "No Trips for Anna"), explaining that no trips were found for the selected diver.
+When the selected diver has no dives at all, the screen names them directly (for example "No Trips for Anna"), explaining that no trips were found for the selected diver. When the diver has dives but every group has fewer dives than the minimum, the screen says so (for example "No trip has at least 3 dives.") and tells you where to change the minimum.
 
 ## The trips overview
 
-At the top of the screen, a summary banner shows totals across all the trips currently displayed:
+At the top of the screen, a summary banner shows totals across all the trips currently displayed (dives in groups below the minimum are not counted):
 
 - **Trips** — the number of trips.
 - **Destinations** — the number of distinct locations.

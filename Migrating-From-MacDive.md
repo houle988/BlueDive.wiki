@@ -20,11 +20,25 @@ Each dive time is carried over to the second: the dive computer's own dive time 
 
 Not carried over: rebreather set-point switches (they are counted in the log).
 
+### Dive times and time zones
+
+Since BlueDive 2.3, the script reads the time zone MacDive saved with each dive and writes it into the BlueDive file, so BlueDive shows each dive at the same time and on the same day as MacDive, wherever you open your logbook, and each dive keeps the summer or winter time it was logged with (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
+
+- A dive whose MacDive time zone is a fixed offset (such as `GMT+0200`), or a name your Mac's time zone list doesn't know, keeps that offset.
+- A dive MacDive saved without a time zone, or with one the script can't read (or whose offset isn't a whole quarter hour within ±14 hours), uses your Mac's time zone, as before.
+- Many dives MacDive downloaded from Shearwater computers carry the time zone "GMT"; they keep that moment, so BlueDive shows them at the time MacDive does.
+
+Dives you migrated with an earlier version of the script aren't changed. To give them a time zone, use **Settings → Data Management → Review Older Dive Times** with your MacDive XML export (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
+
+### The dive computer reader
+
+To decode your dive computer's original data, the script uses the same reader built into BlueDive for Bluetooth downloads (its copy of libdivecomputer), so migrated dives are read exactly like dives downloaded from your computer. The first time you run an updated script, it downloads and prepares the reader, which needs an internet connection, and replaces the copy it kept from an earlier version; it downloads it again whenever BlueDive's copy is updated on GitHub (run from a BlueDive checkout, it uses that checkout's copy instead, without a download). If you're offline on that first run, your dives are still migrated, with their profiles taken from the MacDive XML export instead of the computer's original data; run the script again once you're online to get it.
+
 ## Before you start
 
 - **Quit MacDive**, so its latest changes are saved to its database and MacDive and the script never use it at the same time. The script opens the database read-only and never changes it; with the command line, you can also work on a **copy** of the database file.
 - **Back up BlueDive** if it already holds dives (**Settings → Data Management → Backup database**, see [Backing Up & Restoring Your Data & iCloud Sync](Data-Backup-iCloud-Sync)).
-- Run the script **on the Mac where you'll import into BlueDive**: dates are written in that Mac's time zone, which is what BlueDive expects.
+- If you logged dives in other time zones (trips abroad), migrate with the script rather than with MacDive's XML export: the export carries no time zone, so dives from another time zone would end up out of order, with wrong surface intervals (see [Dive times and time zones](#dive-times-and-time-zones) above).
 
 ## What you need
 

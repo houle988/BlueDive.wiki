@@ -4,7 +4,7 @@ Tapping a dive in your logbook opens its Dive Detail view, organized into tabs. 
 
 ## The tab bar
 
-By default, the tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Equipment**, **Photos**, **Marine Life**, **Notes**, and **Samples**. The **Samples** tab is hidden until you turn it on (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
+By default, the tabs appear in this order: **Overview**, **Site Details**, **Conditions**, **Gas**, **Deco & O₂** (see [Dive Detail — Deco & O₂ Tab](Dive-Deco-O2-Tab)), **Equipment**, **Photos**, **Marine Life**, **Notes**, and **Samples**. The **Samples** tab is hidden until you turn it on (see [Dive Detail — Samples Tab](Dive-Samples-Tab)).
 
 ### Choosing and ordering the tabs
 
@@ -27,7 +27,9 @@ Where the dive's **date and time** appear depends on the space available:
 - **iPhone** (in any orientation) and **iPad in a narrow Split View** — the date is shown centred in the navigation bar at the top of the screen, so the line under the tabs gives its whole width to the site name. On small iPhones at the largest text sizes, the date falls back to a short numeric form (for example "9/18/26, 9:44 AM").
 - **iPad (full screen) and Mac** — the date is on the right of the same line as the dive number and site name.
 
-The date follows the language you chose in **Settings → Appearance & Language → Language**.
+The date follows the language you chose in **Settings → Appearance & Language → Language**. It is the time your dive computer recorded, read in the time zone the dive was imported in, so it shows the same on every device and wherever you are (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
+
+When BlueDive doesn't know that time zone (a dive saved in BlueDive before version 2.3, or imported from a file without one), an orange clock and **Time zone missing** appear under the dive number and site name. Tap it to open the **Edit Dive** sheet, where the **Import Time Zone** row records it (see [Import Time Zone](#import-time-zone) below). The line goes away once the zone is recorded.
 
 ## Moving between dives
 
@@ -185,7 +187,7 @@ Each entry shows a dash when it hasn't been filled in.
 
 A dive's equipment and its notes each have their own tab:
 
-- **Equipment** (after **Gas** by default) — the gear used on the dive and its total weight. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
+- **Equipment** (after **Deco & O₂** by default) — the gear used on the dive and its total weight. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
 - **Notes** (after **Marine Life** by default) — the dive's notes in full, optionally formatted as Markdown. See [Dive Detail — Notes Tab](Dive-Notes-Tab).
 
 Where their cards used to be, at the bottom of the Overview, an **Equipment Has Moved** banner ("Equipment now has its own tab.") and a **Notes Have Moved** banner ("Notes now have their own tab.") point to the new tabs. Tap a banner to open its tab from the top. Tap its **X** to hide it for good on this device; each banner is hidden separately. A banner is not shown while its tab is hidden in **Dive Detail Tabs**.
@@ -205,11 +207,13 @@ Use the pencil button at the top of the view to open the **Edit Dive** sheet for
 
 ### Editing the date and time
 
-The dive's date and start time can be changed directly from the Overview edit sheet:
-
-The picker shows hours and minutes. Any seconds recorded by your dive computer are kept exactly as they were — they are never discarded when you save.
+The dive's date and start time can be changed directly from the Overview edit sheet. The picker shows hours and minutes, as your dive computer recorded them (read in the dive's import time zone). Any seconds recorded by your dive computer are kept exactly as they were — they are never discarded when you save.
 
 Changing the date or time updates the dive's position in your logbook order. The Statistics dashboard, Calendar heatmap, and Dive Trips view all refresh to reflect the new date as soon as you save.
+
+### Import Time Zone
+
+Under **Date & Time**, the **Import Time Zone** row shows the time zone the dive was imported in (the zone of the device that downloaded or imported it, not necessarily the dive site's). Once recorded, it is read-only: it is what lets the time read back correctly anywhere. When it shows **Not recorded**, tap it to choose **At the Dive Site**, **Keep the Time Shown** or **Somewhere Else**. When the dive has photos that would move on its profile, saving asks whether to move them with the dive. To give all your older dives their zone at once, use **Settings → Data Management → Review Older Dive Times**. See [Dive Times & Time Zones](Dive-Times-and-Time-Zones#import-time-zone-in-the-dive-editor).
 
 When you save a date, time, or diver-name change, BlueDive recalculates surface intervals (and dive numbers) for all dives by the affected diver(s) so they stay accurate — provided **Auto-update dive numbers** is turned on in Settings → Dive Sequence. (Changing the diver name re-sequences both the diver the dive left and the one it joined.) With that setting off, trigger a recalculation yourself from that page whenever you're ready — see [Settings Overview](Settings-Overview).
 
@@ -218,9 +222,11 @@ When you save a date, time, or diver-name change, BlueDive recalculates surface 
 - [Dive Detail — Site Details Tab](Dive-Site-Details-Tab)
 - [Dive Detail — Conditions Tab](Dive-Conditions-Tab)
 - [Dive Detail — Gas Tab](Dive-Gas-Tab)
+- [Dive Detail — Deco & O₂ Tab](Dive-Deco-O2-Tab)
 - [Dive Detail — Equipment Tab](Dive-Equipment-Tab)
 - [Dive Detail — Notes Tab](Dive-Notes-Tab)
 - [Dive Detail — Samples Tab](Dive-Samples-Tab)
+- [Dive Times & Time Zones](Dive-Times-and-Time-Zones)
 - [Dive Photos](Dive-Photos)
 - [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist)
 - [Exporting a Dive](Exporting-a-Dive)

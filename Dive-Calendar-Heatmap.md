@@ -26,6 +26,8 @@ Each day is a cell showing the day number. Days with no dives appear plain. Days
 - Two dives on the day show a light cyan.
 - Three or more dives on the day show a full cyan.
 
+Each dive is placed on the day of its date as your dive computer recorded it, so it stays on that day wherever you view your logbook (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)). Streaks count those days too.
+
 Inside each dive day, small markers indicate how many dives were logged: one to four dots for one to four dives, and a single solid bar for five or more dives.
 
 **Today** is always outlined with a cyan ring so you can find the current date at a glance.

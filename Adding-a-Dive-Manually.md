@@ -16,6 +16,7 @@ Once you tap **Add**, BlueDive creates the new dive and it appears immediately i
 
 - **Dive number** is set to one higher than the highest number already in that diver's own logbook. Each diver in your logbook maintains their own independent dive number sequence. If **Auto-update dive numbers** is turned on in Settings → Dive Sequence, creating the dive also immediately re-sequences that diver's dive numbers in date order in the background, in case the new dive's date doesn't simply slot in at the end.
 - **Diver** is taken from the name you entered in the New Dive Date sheet. If you leave it blank, the dive is created with no diver name — you can assign one later from the dive's detail screen.
+- **Time zone** — the dive records your device's current time zone, so its start time reads back the same on any device and in any time zone. It appears read-only in the **Import Time Zone** row of the **Edit Dive** sheet. See [Dive Times & Time Zones](Dive-Times-and-Time-Zones).
 - **Surface interval** is calculated automatically from the gap between this dive's start time and the end of that same diver's most recent earlier dive — dives by other divers are never used for this calculation. It is not something you enter by hand — if you later change the date and time (or diver name) via the Overview edit sheet, BlueDive recalculates surface intervals for the affected diver(s), provided **Auto-update dive numbers** is turned on in Settings → Dive Sequence.
 
 All other fields start empty (or at zero) and are ready for you to fill in during Step 2.
@@ -26,8 +27,9 @@ Open the newly created dive from your list to reach the [Dive Detail View](Dive-
 
 - **Overview** — diver, dive number, date and time, dive centre, guide/instructor, captain, boat, entry type, buddies, weight, dive types, rating, and tags. For manually created dives, this tab also lets you enter the **maximum depth**, **average depth**, **duration**, and **dive computer name and serial number**.
 - **Site Details** — site name, country, location, difficulty, water type, body of water, and GPS coordinates (entry and exit) plus altitude. You can also copy all of a site's information from a previously logged dive.
-- **Conditions** — air temperature, weather, wind, wind direction, water temperatures, surface conditions, current, and visibility. If you use the online weather lookup, the weather, air temperature, and wind can be filled in for you from the dive's GPS coordinates — see [Online Weather](Online-Weather).
-- **Gas** — tank and gas mix information, including oxygen and helium percentages, tank volume, and start/end pressures. You can draw on your saved [Tank Templates](Tank-Templates) if you have them.
+- **Conditions** — air temperature, weather, wind, wind direction, water temperatures, surface conditions, current, visibility, and the **Tide Height** and **Tide State** from your local tide table. If you use the online weather lookup, the weather, air temperature, and wind can be filled in for you from the dive's GPS coordinates — see [Online Weather](Online-Weather).
+- **Gas** — tank and gas mix information, including the oxygen and helium percentages (typed in, or picked from the **Gas Type** menu of standard mixes), tank volume, and start/end pressures. You can draw on your saved [Tank Templates](Tank-Templates) if you have them.
+- **Deco & O₂** — the decompression data your dive computer recorded, and the CNS and OTU oxygen exposure calculated from the dive's profile, so a manual dive without a profile mostly shows dashes here. See [Dive Detail — Deco & O₂ Tab](Dive-Deco-O2-Tab).
 - **Equipment** — the gear you used, picked from your equipment list, a gear group, or another dive. See [Dive Detail — Equipment Tab](Dive-Equipment-Tab).
 - **Photos** and **Marine Life** — add photos and the critters you saw from their own tabs, using the buttons on their cards. See [Dive Photos](Dive-Photos) and [Species Catalogue and iNaturalist](Species-Catalogue-and-iNaturalist).
 - **Notes** — free-text notes about the dive, optionally formatted as Markdown. See [Dive Detail — Notes Tab](Dive-Notes-Tab).
@@ -68,5 +70,7 @@ The new dive behaves like any other entry in your logbook. It can be edited agai
 - [Importing Dives via Bluetooth Sync](Importing-Dives-Bluetooth-Sync)
 - [Importing Dives From a File](Importing-Dives-From-File)
 - [Tank Templates](Tank-Templates)
+- [Dive Detail — Deco & O₂ Tab](Dive-Deco-O2-Tab)
+- [Dive Times & Time Zones](Dive-Times-and-Time-Zones)
 - [Merging Dives](Merging-Dives)
 - [Filtering Dives](Filtering-Dives)

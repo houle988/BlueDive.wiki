@@ -164,6 +164,16 @@ BlueDive 2.2 also includes a newer libdivecomputer, which brings a few improveme
 BlueDive 2.3 adds:
 
 - **Halcyon Symbios** — downloads now work. In earlier versions, the sync ended with a timeout before any dive was downloaded.
+- **Heinrichs Weikamp OSTC** models built on the Telit (Stollmann) Bluetooth module — BlueDive now performs the handshake this module needs before it sends any data; in earlier versions, the first request of a download got no reply. OSTCs on the other Bluetooth module, such as the OSTC Plus verified with BlueDive 2.2, connect exactly as before. This hasn't been confirmed with a Telit-based OSTC yet: if you have one, please [report your result](https://github.com/houle988/BlueDive/issues/new?template=dive-computer-report.yml).
+- **Shearwater rebreathers** — the oxygen transmitter's tank is stored as Oxygen, diluent transmitters get the diluent mixes, and each bailout gas gets a tank of its own (see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer)).
+- **Computers that already have a Bluetooth connection** to your iPhone, iPad or Mac (for example through the manufacturer's app) are now listed by **Search for Devices**.
+
+It also updates libdivecomputer again:
+
+- **Oceanic Geo Air** — gas mixes are now read correctly.
+- **Oceanic Atom 2** models without trimix — an O₂ of 20% is read as air (21%), as on the Aqualung i330R.
+
+To correct dives downloaded earlier from these two models, download them again with [Download All Dives](Importing-Dives-Bluetooth-Sync#download-all-dives); your tank details are kept.
 
 ## Pairing and serial checks
 

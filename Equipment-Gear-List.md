@@ -44,6 +44,16 @@ The add and edit screens let you set the **next service due** date. The **last s
 
 The purchase price is shown rounded to two decimals on the edit screen. If you save without changing it, the stored price is kept exactly as it was.
 
+## Attachments
+Each piece of equipment has an **Attachments** card on its page, to keep the files that matter with it: a receipt, a warranty card, a service or inspection report, notes on a modification, or photos of the gear. Attachments sync through iCloud and are included in database backups.
+
+- **Adding** — tap the **+** button on the card and choose **Apple Photos** or **Import from Files** (images and PDF files). In the **Attachment** sheet, give it a title (optional: an attachment without one is listed under its file name, else its category), a category (**Photo**, **Receipt**, **Warranty**, **Service / Inspection Report**, **Modification** or **Other**), a date and a note, then tap **Save**. The **File** section shows the file's **Name** and **Size**.
+- **Opening** — tap an attachment to open it in Quick Look. Its **⋯** menu offers **Open**, **Edit** and **Delete** (BlueDive asks you to confirm before deleting).
+- **Files are kept as they are**: BlueDive stores the file unchanged and only makes a small thumbnail for the list. A thumbnail synced from another device may show a placeholder for a moment.
+- **Limits** — each file can be up to 25 MB; a larger one is refused (**File Too Large**). The same file can't be attached twice to the same equipment (**Already Attached**). A file from iCloud Drive that has not finished downloading can be added again once it has.
+
+BlueDive is not a document manager: attach only the files that matter for each piece of equipment, since large files can slow down iCloud sync. Attachments are not included in the gear export file (see [Import & export](#import--export)); the database backup keeps them.
+
 ## The equipment list
 Items are grouped by category, and you can collapse or expand each category section. Each row shows the item's brand logo or category icon, its name with a status dot (green for active, red for inactive), its weight contribution (when set), the number of dives it has been used on, the diver's name (when set), and a service warning icon when service is due soon or overdue. Tap anywhere on a row to open the item.
 
@@ -85,7 +95,7 @@ There are two ways to delete an item:
 - **Swipe** the item to the left and tap **Delete**. BlueDive asks you to confirm before the item is deleted. On Mac, swipe left on the row with two fingers on a trackpad.
 - Choose **Delete** from the item's [context menu](#item-context-menu). This asks you to confirm first, which makes it the easy way to delete with a mouse.
 
-Deleting an item also cancels any scheduled maintenance reminder for it.
+Deleting an item also cancels any scheduled maintenance reminder for it. When the item has [attachments](#attachments), the confirmation says they will be deleted too.
 
 ## Import & export
 The overflow menu (the "…" button in the toolbar) includes options to export and import your gear.
