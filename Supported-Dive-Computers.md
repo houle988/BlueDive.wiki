@@ -43,17 +43,17 @@ which read it from this wiki. When editing it:
 | Suunto | EON Core | Same protocol | Suunto EON Steel |  |
 | Suunto | D5 | Same protocol | Suunto EON Steel |  |
 | Suunto | EON Steel Black | Verified |  |  |
-| Scubapro | G2 | Untested |  |  |
-| Scubapro | G2 TEK | Untested |  |  |
-| Scubapro | G2 Console | Untested |  |  |
-| Scubapro | G2 HUD | Untested |  |  |
-| Scubapro | G3 | Untested |  |  |
-| Scubapro | Aladin A1 | Untested |  |  |
-| Scubapro | Aladin A2 | Untested |  |  |
-| Scubapro | Aladin Sport Matrix | Untested |  |  |
-| Scubapro | Aladin H Matrix | Untested |  |  |
-| Scubapro | Luna 2.0 | Untested |  |  |
-| Scubapro | Luna 2.0 AI | Untested |  |  |
+| Scubapro | G2 | Verified |  |  |
+| Scubapro | G2 TEK | Same protocol | Scubapro G2 |  |
+| Scubapro | G2 Console | Same protocol | Scubapro G2 |  |
+| Scubapro | G2 HUD | Same protocol | Scubapro G2 |  |
+| Scubapro | G3 | Same protocol | Scubapro G2 |  |
+| Scubapro | Aladin A1 | Same protocol | Scubapro G2 |  |
+| Scubapro | Aladin A2 | Same protocol | Scubapro G2 |  |
+| Scubapro | Aladin Sport Matrix | Same protocol | Scubapro G2 |  |
+| Scubapro | Aladin H Matrix | Same protocol | Scubapro G2 |  |
+| Scubapro | Luna 2.0 | Same protocol | Scubapro G2 |  |
+| Scubapro | Luna 2.0 AI | Same protocol | Scubapro G2 |  |
 | Heinrichs Weikamp | OSTC 2 | Same protocol | Heinrichs Weikamp OSTC Plus |  |
 | Heinrichs Weikamp | OSTC 2 TR | Same protocol | Heinrichs Weikamp OSTC Plus |  |
 | Heinrichs Weikamp | OSTC 3 | Same protocol | Heinrichs Weikamp OSTC Plus |  |
