@@ -205,8 +205,9 @@ Several families of dive computers report every configured gas slot as a separat
 - Deepblu Cosmiq+
 - Oceans S1
 - McLean Extreme
+- Halcyon Symbios Handset (its gas table always holds 8 gases, enabled or not)
 
-Shearwater, Suunto, Scubapro/Uwatec, Mares, Divesoft, DiveSystem/Ratio, Seac, and Halcyon computers are not affected — their dives already report only the tanks that were actually used.
+Shearwater, Suunto, Scubapro/Uwatec, Mares, Divesoft, DiveSystem/Ratio, and Seac computers are not affected — their dives already report only the tanks that were actually used.
 
 BlueDive can filter these phantom tanks out, but the filter is turned off by default, so all configured gas slots are imported unless you opt in. To turn it on, enable **Settings → Bluetooth Import → Filter unused tanks** — it applies to every sync going forward, taking effect only when you're actually syncing an affected computer. Leaving it off is useful if you carried a configured-but-unused tank, such as a pony bottle or bailout cylinder, and want every gas slot imported. See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more on controlling this setting.
 

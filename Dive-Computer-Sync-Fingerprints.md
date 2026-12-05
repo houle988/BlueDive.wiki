@@ -92,7 +92,7 @@ Removing a device deletes its stored fingerprint, so the next time you sync that
 
 ## Filter unused (phantom) tanks
 
-In the same **Bluetooth Import** settings section, a **Filter unused tanks** toggle addresses a known quirk with several dive computer brands: **Aqualung, Apeks, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Crest, Genesis, Scorpena, Deepblu, Oceans, and McLean** report *all* configured gas slots on the computer, even if only one was actually used on a given dive.
+In the same **Bluetooth Import** settings section, a **Filter unused tanks** toggle addresses a known quirk with several dive computer brands: **Aqualung, Apeks, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Crest, Genesis, Scorpena, Deepblu, Oceans, McLean, and Halcyon** report *all* configured gas slots on the computer, even if only one was actually used on a given dive.
 
 - **Disabled** (the default): every gas slot the computer reports is imported as-is.
 - **Enabled**: phantom/unused tanks are filtered out, so only gas mixes actually used during the dive are imported.
