@@ -24,7 +24,7 @@ The **Main Screen** is made up of the following components: the diver filter, Se
 1. **Documents**: touching this tab switches the primary view to your **Documents** screen, which contains your certifications (grouped by organization) and your diving insurance records.
 1. **Add (+) menu**: touching this button opens a short menu for adding new dives. It offers **Add a dive (Manual)** to create a dive by hand, **Add a dive (Bluetooth)** to download dives from a connected dive computer, and **Import** to load dives from a BlueDive, MacDive, or Subsurface XML file, a UDDF file, or a Garmin FIT file. Once you have at least one dive, it also offers **Import Photos** to add photos to your dives (see [Dive Photos](Dive-Photos)).
 1. **Filters**: touching this button opens the filter and sort options for the list of dives. The button turns orange whenever one or more filters are active, or the sort order is changed from the default (Date, newest first); a small badge additionally shows the number of active filters (sort alone doesn't add to that count).
-1. **More options menu**: touching this button (shown as three dots) opens a menu of additional actions. It always includes **Profile** to view and edit your diver profile, and three overview and reporting features: **Stats** for statistics and summary reports, **My Trips** for grouping your dives into trips, and **Calendar** for a heat-map view of when you have dived. Once you have at least one dive, it also offers **Export All Dives to XML** and **Export All Dives to UDDF**. Once you have two or more dives, it also offers **Merge Dives** to combine two dives into one.
+1. **More options menu**: touching this button (shown as three dots) opens a menu of additional actions. It always includes **Profile** to view and edit your diver profile, and three overview and reporting features: **Stats** for statistics and summary reports, **My Trips** for grouping your dives into trips, and **Calendar** for a heat-map view of when you have dived. Once you have at least one dive, it also offers **Export All Dives to XML** and **Export All Dives to UDDF**. Once you have two or more dives, a last group below the exports offers **Merge Dives** to combine two dives into one (see [Merging Dives](Merging-Dives)) and **Edit Multiple Dives** to change the same fields on several dives at once (see [Edit Multiple Dives](Edit-Multiple-Dives)).
 1. **Primary Area**: the main portion of the screen. It shows the list of dives when the **Dives** tab is selected, the world map with dive locations marked when **Map** is selected, the list of entered equipment when **Equipment** is selected, your species catalogue when **Marine Life** is selected, and your certifications and insurance records when **Documents** is selected.
 
 #### Tabs on iPad and other screens ####
@@ -49,7 +49,7 @@ Hiding a tab hides only the tab; its data is kept. A gear, certification, insura
 
 ### The Search Bar ###
 
-At the top of the dive list is a search bar, which is always shown (on Mac it is in the window's toolbar). As you type, the list narrows to only the dives that match your text. The search looks across many parts of each dive at once, so a single term can match a site name, a location, a buddy, a diver name, a country, a dive type, a tag, or a dive number. This makes it easy to find a dive even when you only remember one detail about it, such as a buddy's name or the country you were diving in.
+At the top of the dive list is a search bar, which is always shown (on Mac it is in the window's toolbar). As you type, the list narrows to only the dives that match your text. The search looks across many parts of each dive at once, so a single term can match a site name, a location, a buddy, a diver name, a country, a dive type, a tag, or a dive number. A dive number can be typed as plain digits or as the list shows it, with a "#" or your region's thousands separator (for example "#1,234" or "1 234"). This makes it easy to find a dive even when you only remember one detail about it, such as a buddy's name or the country you were diving in.
 
 #### Searching dive notes ####
 
@@ -61,7 +61,7 @@ If a diver filter is the *only* reason the list is empty — no search text, no 
 
 ### Filters and Sorting ###
 
-The **Filters** button opens a panel where you can narrow the dive list and choose how it is sorted. You can filter by year, country, dive type, tag, buddy, gas type, marine life, depth range (a minimum, a maximum, or both), and minimum star rating. Year, country, dive type, tag, buddy, and gas type are each a row with a menu showing the current choice. When filtering by marine life you can choose to match dives that include **any** of the selected species or **all** of them. Each of the single-choice filters can also be switched from **Include** to **Exclude**, so you can just as easily show every dive *except* a chosen year, country, dive type, tag, buddy, or gas type.
+The **Filters** button opens a panel where you can narrow the dive list and choose how it is sorted. You can filter by date (a year of your logbook, or any range of days), country, dive type, tag, buddy, gas type, marine life, depth range (a minimum, a maximum, or both), and minimum star rating. Date, country, dive type, tag, buddy, and gas type are each a row with a menu showing the current choice. When filtering by marine life you can choose to match dives that include **any** of the selected species or **all** of them. Country, dive type, tag, buddy, and gas type can also be switched from **Include** to **Exclude**, so you can just as easily show every dive *except* a chosen country, dive type, tag, buddy, or gas type.
 
 You can sort the list by date, depth, duration, or dive number, each in either direction — tap a sort option to select it, tap it again to reverse the order. Your chosen sort is remembered between launches. See [Filtering Dives](Filtering-Dives) for details. Changing the sort order away from the default also turns the Filters button orange, giving you an at-a-glance reminder that you are not looking at your logbook in its default order — though sort alone doesn't add to the button's filter-count badge.
 
@@ -69,7 +69,7 @@ You can sort the list by date, depth, duration, or dive number, each in either d
 
 Each row in the dive list summarizes a single dive at a glance:
 
-- The **dive number** appears at the top left, along with a flag representing the dive's country.
+- The **dive number** appears at the top left, along with a flag representing the dive's country. Numbers from 1,000 use your region's thousands separator (for example "#1,234", "#1 234" or "#1.234"), as on the dive page and in the PDF logbook.
 - A **fish icon** appears beneath the flag when the dive has marine life sightings recorded.
 - A **camera icon** appears beneath the flag when the dive has photos attached.
 - The **site name** is shown as the row's title.
@@ -79,7 +79,7 @@ Each row in the dive list summarizes a single dive at a glance:
 - The **gases** used on the dive appear below the date, each kind of gas once, in tank order (for example "Trimix + Nitrox"). A drysuit inflation bottle is not listed. A dive with no tanks recorded, or only a drysuit bottle, shows no gas.
 - The **maximum depth** is shown at the right side of the row, in your preferred units.
 
-Touching anywhere on a row opens the full details for that dive. Pressing and holding a row and choosing **Delete dive**, or swiping it to the left, lets you delete the dive after confirming; the confirmation reminds you that the dive's marine life sightings and photos are deleted with it, while your equipment is kept.
+Touching anywhere on a row opens the full details for that dive. Swiping a row to the left, or choosing **Delete dive** in its context menu (see [Dive Options](#dive-options) below), lets you delete the dive after confirming; the confirmation reminds you that the dive's marine life sightings and photos are deleted with it, while your equipment is kept.
 
 #### On iPad in a wide window ####
 
@@ -90,9 +90,25 @@ When the iPad window is wide — full screen, or a wide Split View or Stage Mana
 
 In a narrow window (Slide Over, a narrow Split View or Stage Manager window, or at accessibility text sizes) the iPad keeps the stacked rows and has no preview, so a tap opens the dive. The selected dive is kept while the window is narrow and shown again when you widen it. iPhone always uses the stacked rows.
 
-**On Mac:** in a wide window each dive is shown on one line, with its values in aligned columns under a header that stays visible as you scroll, and the selected dive's profile can be previewed above the list (the preview is cleared when a search, filter or diver filter hides the selected dive). Right-click a row to delete it, or swipe with two fingers on a trackpad. See [BlueDive on Mac](BlueDive-on-Mac).
+**On Mac:** in a wide window each dive is shown on one line, with its values in aligned columns under a header that stays visible as you scroll, and the selected dive's profile can be previewed above the list (the preview is cleared when a search, filter or diver filter hides the selected dive). Right-click a row for its actions (see [Dive Options](#dive-options) below), or swipe with two fingers on a trackpad. See [BlueDive on Mac](BlueDive-on-Mac).
 
-Swiping a row to the **right** reveals a blue **Move** action. Tapping it opens a **Move dive** sheet where you can reassign the dive to a different diver — pick an existing diver, type a new name, or choose **No diver** to leave it unassigned (the **Move** button stays disabled until you pick a different diver). If **Auto-update dive numbers** is turned on in Settings → Dive Sequence, BlueDive then recalculates surface intervals and dive numbers for both the diver the dive left and the diver it joined, so both logbooks stay accurate; with that setting off, the dive is simply reassigned.
+#### Dive Options ####
+
+Swiping a row to the **right** reveals an **Options** action; tap it, or swipe all the way, to open the dive's **Options** sheet. On iPhone it opens at half height (pull it up for more room); on Mac it is sized to its content. It shows:
+
+- **The dive** at the top, as the Merge Dives and Edit Multiple Dives lists show it (flag, dive number, site, place, start and duration), with a close button.
+- **Edit** — a menu of the dive's editors: **Overview**, **Site Details**, **Conditions**, **Equipment** and **Notes**. Choosing one opens that editor without opening the dive.
+- **Move** — reassign the dive to another diver (see below).
+- **Delete** — delete the dive after confirming.
+- **Merge with…** — opens [Merge Dives](Merging-Dives) with this dive already chosen as the first dive.
+- **Edit Multiple Dives** — opens [Edit Multiple Dives](Edit-Multiple-Dives) with this dive already selected.
+- **Export to BlueDive XML**, **Export to UDDF** and **Export to PDF** — export this dive, as from the dive page (see [Exporting a Dive](Exporting-a-Dive)).
+
+**Merge with…** and **Edit Multiple Dives** are offered once you have two or more dives.
+
+Pressing and holding a row (right-clicking it on Mac) opens a context menu with the same actions: **Edit Dive** (a submenu of the same editors), **Move to Diver**, **Merge with…**, **Edit Multiple Dives**, **Export** (a submenu with the three formats) and, last, **Delete dive**.
+
+**Move** (or **Move to Diver**) opens a **Move dive** sheet where you can reassign the dive to a different diver — pick an existing diver, type a new name, or choose **No diver** to leave it unassigned (the **Move** button stays disabled until you pick a different diver). If **Auto-update dive numbers** is turned on in Settings → Dive Sequence, BlueDive then recalculates surface intervals and dive numbers for both the diver the dive left and the diver it joined, so both logbooks stay accurate; with that setting off, the dive is simply reassigned.
 
 ### Dives Grouped by Diver ###
 

@@ -40,11 +40,12 @@ Unlike the rest of the app, some columns show the values as stored rather than i
 - **PPO₂** — the oxygen partial pressure in bar, or a dash when none was recorded. For dives with per-sensor PPO₂ data from a CCR rebreather, individual O₂ cell columns appear alongside the composite value — labelled **S1**, **S2**, **S3**, and so on — each colour-coded by its oxygen partial pressure level.
 - **SP** — the CCR setpoint in effect at that moment, in bar. This column appears only on dives whose dive computer recorded a setpoint, and shows a dash where no setpoint applies, for example during an open-circuit bailout.
 - **CNS** — the oxygen toxicity (CNS) percentage at that moment, as reported by the dive computer, or a dash when none was recorded. The dive's CNS, calculated by BlueDive from the profile, is shown on the [Deco & O₂ tab](Dive-Deco-O2-Tab).
-- **NDL** — the remaining no-decompression limit in minutes, or a dash when none was recorded or no limit applies.
+- **NDL** — the remaining no-decompression limit in minutes, or a dash when none was recorded or no limit applies. A dive whose NDL is 0 on every sample shows those zeros here as stored, but the chart treats it as having no NDL.
 - **Ceiling** — the decompression ceiling depth at that moment, in the same stored distance unit as the Depth column, or a dash when the dive computer doesn't report one.
 - **Stop** — the time still required at the current ceiling, in minutes, or a dash when none is owed.
 - **TTS** — the time to surface reported by the dive computer, in minutes, or a dash where none was reported. This column appears only on dives that have TTS values.
 - **RBT** — the remaining bottom time reported by the dive computer's air integration, in minutes, or a dash where none was reported. This column appears only on dives that have RBT values.
+- **HR** — the heart rate reported by the dive computer, in beats per minute, or a dash where none was reported. This column appears only on dives that have a heart rate; see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab#heart-rate).
 - **Gas** — the active tank at that moment, shown as a tank label such as **T1** or **T2**, or a dash when unknown or when it doesn't match one of the dive's tanks.
 - **Events** — any events the dive computer flagged at that point, listed together and separated by commas.
 

@@ -64,10 +64,11 @@ When a search, a filter or the diver filter hides the selected dive, the preview
 
 The preview is on by default. To turn it off, choose **View → Show Profile Preview** (**⇧⌘P**) or turn off **Settings → Dive Profile → Show profile preview in dive list**. With the preview off, a single click opens the dive, as on iPhone. Turning the preview off also clears the selected dive.
 
-### Deleting and moving dives
+### Deleting, moving and other dive actions
 
-- **Right-click** a dive and choose **Delete dive**, or swipe left on it with two fingers on a trackpad. You are asked to confirm before the dive is deleted.
-- Swipe right with two fingers to reveal **Move**, which lets you reassign the dive to a different diver.
+- **Right-click** a dive for its actions: **Edit Dive** (a submenu of the dive's editors), **Move to Diver**, **Merge with…** and **Edit Multiple Dives** (with two or more dives), **Export** (a submenu: BlueDive XML, UDDF or PDF) and, last, **Delete dive**. You are asked to confirm before the dive is deleted.
+- Swipe left on a dive with two fingers on a trackpad to delete it. You are asked to confirm first.
+- Swipe right with two fingers to reveal **Options**, or swipe all the way to open it: the dive's **Options** sheet, sized to its content, with the same actions (see [The Main Screen](The-Main-Screen#dive-options)). Close it with its **×** button or **Escape**.
 
 Swipe-to-delete with two fingers also works in the other lists (Equipment, Documents, Marine Life, tank templates, gear groups and the Bluetooth known devices). In the Equipment list you can also right-click an item for **View Details**, **Edit Equipment** and **Delete**. In Equipment, both a swipe and **Delete** in the right-click menu ask you to confirm first.
 
@@ -85,7 +86,7 @@ Several screens use the extra width of the Mac window to show the same informati
 
 - **Dive details** — the Dive Information, Site Details and Conditions cards use two columns; on the Gas tab the tank and gas cards sit beside the pressure and consumption card; on the Deco & O₂ tab decompression stops get their own column and the CNS and OTU gauges sit side by side; the chart controls and legend fit on one line, and the dive chart grows with the window height.
 - **Dive details, Equipment tab** — the gear used on the dive is shown in more columns as the window widens.
-- **Statistics** — the 12-Month Trends chips fit on one row, the highlight tiles sit in two rows of three, and Favourite Sites sits beside At a Glance. The Statistics sheet keeps its size even when macOS is set to always show scroll bars.
+- **Statistics** — the Trends chips sit on one row when there is room, the highlight tiles sit in two rows of three, and Most Visited Sites sits beside At a Glance. The Statistics sheet keeps its size even when macOS is set to always show scroll bars.
 - **Calendar** — months are shown side by side instead of one under the other.
 - **Diver Profile** — Next Goals sits beside Most Observed Creatures, and Certifications beside Insurance.
 - **Filters** — the marine life and rating chips wrap onto several lines instead of scrolling sideways, Depth range sits beside Minimum rating, and the sort options are in two columns.

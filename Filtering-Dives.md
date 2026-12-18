@@ -23,17 +23,29 @@ Your chosen sort field and direction are remembered and restored the next time y
 
 ## Filters
 
-Most filters build their options from your own logbook, so you only ever see values that actually appear in your data, and a filter with no data of that kind is hidden automatically. This applies to Country, Dive type, Tags, Buddies, Gas type, and Marine life. **Year**, **Depth range**, and **Minimum rating** are always shown.
+Most filters build their options from your own logbook, so you only ever see values that actually appear in your data, and a filter with no data of that kind is hidden automatically. This applies to Country, Dive type, Tags, Buddies, Gas type, and Marine life. **Date**, **Depth range**, and **Minimum rating** are always shown.
 
-### Year, Country, Dive type, Tags, Buddies and Gas type
+### Date, Country, Dive type, Tags, Buddies and Gas type
 
-These six filters are rows of a single card, in this order: **Year**, **Country**, **Dive type**, **Tags**, **Buddies**, and **Gas type**. Each row shows the filter's name on the left and its current value on the right; tap or click the value to open a menu of the choices and pick one. The value reads **All** in grey while the filter is not set, and takes the row's colour once you choose something.
+These six filters are rows of a single card, in this order: **Date**, **Country**, **Dive type**, **Tags**, **Buddies**, and **Gas type**. Each row shows the filter's name on the left and its current value on the right; tap or click the value to open a menu of the choices and pick one. The value reads **All** in grey while the filter is not set, and takes the row's colour once you choose something.
 
-Every menu starts with **All**, which clears the filter. Country, Dive type, Tags, Buddies, and Gas type also offer **None**, to find dives where that field is empty (Year has no **None**). The remaining choices are the values found in your logbook.
+Every menu starts with **All**, which clears the filter. Country, Dive type, Tags, Buddies, and Gas type also offer **None**, to find dives where that field is empty. The remaining choices are the values found in your logbook.
+
+### Date
+
+The **Date** row narrows the dives to a range of days — a season, a trip, a course, or the time before or after a change of gear. Its menu offers:
+
+- **All** — no date limit.
+- **Custom** — a range of your own. If no range is set yet, it starts from the first day of the current year to today.
+- **A year** — every year of your logbook, newest first. Picking a year fills the range with its first and last days.
+
+Once a range is set, a **From** row and a **To** row appear under the Date row, each with a date picker and a clear button. Clearing one end leaves it open, shown as **Any** — for example, a **From** day with **To** left at **Any** means "from this day on". Tap **Any** to set that end again (From starts at the first day of the current year, To at today). From can never fall after To. Clearing both ends returns the filter to **All**.
+
+Editing either day of a year turns the menu to **Custom**, unless the range is again exactly one whole year. Dives match by the day your dive computer recorded them, wherever you view your logbook, and both the From and To days are included (see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)). Like the other filters, the date range is not saved: each session starts at **All** (see [Which filters are kept](#which-filters-are-kept)). The Date filter has no Include/Exclude switch.
 
 ### Include / Exclude
 
-Once you choose a value other than **All** or **None**, an **Include / Exclude** switch appears under its row:
+Once you choose a value other than **All** or **None** in the Country, Dive type, Tags, Buddies or Gas type menu, an **Include / Exclude** switch appears under its row:
 
 - **Include** — show only dives that match the selected value. This is the default.
 - **Exclude** — hide dives that match the selected value. The row's value then reads "Not …" (for example "Not Egypt") in orange, so you can see at a glance that the filter is reversed.
@@ -42,7 +54,6 @@ Choosing **All** or **None** hides the switch again and returns it to **Include*
 
 The individual filters:
 
-- **Year** — filter by the calendar year a dive took place, from its date as your dive computer recorded it (so a dive on New Year's Eve stays in its year wherever you view your logbook; see [Dive Times & Time Zones](Dive-Times-and-Time-Zones)).
 - **Country** — filter by the country of the dive site. **None** finds dives with no country set.
 - **Dive type** — filter by the dive types you've assigned to your dives, such as Reef, Wreck, Cave, or Night. The list is drawn from the types you've actually used. **None** finds dives with no type set. A dive can carry several types, and it matches whenever the selected type is among them.
 - **Tags** — separate from Dive type, filter by any tags you've added to your dives. **None** finds dives with no tags. A dive matches whenever the selected tag is among its tags; excluding a tag shows every dive without it, untagged dives included.
@@ -88,7 +99,7 @@ Unlike the sort order, filters are not saved:
 
 ## Searching
 
-The search field on the Dives tab works alongside the filters: a dive must match both. See [The Main Screen](The-Main-Screen) for what the search looks at. To have the search also look in each dive's notes, turn on **Search dive notes** in **Settings → Dive Profile** (off by default). Notes are matched ignoring capitals and accents — for example "epave" finds "Épave" in a note — while the other search fields still match accents exactly. While the setting is on, the search field's placeholder also lists "notes"; with a large logbook, results can take a moment longer to appear.
+The search field on the Dives tab works alongside the filters: a dive must match both. See [The Main Screen](The-Main-Screen) for what the search looks at. A dive number can be typed as plain digits or as it is shown, with a "#" or your region's thousands separator (for example "#1,234" or "1 234"); part of a number also matches ("12" also finds dive 125), but "12.5" does not find dive 125. To have the search also look in each dive's notes, turn on **Search dive notes** in **Settings → Dive Profile** (off by default). Notes are matched ignoring capitals and accents — for example "epave" finds "Épave" in a note — while the other search fields still match accents exactly. While the setting is on, the search field's placeholder also lists "notes"; with a large logbook, results can take a moment longer to appear.
 
 ## Diver filter
 
@@ -102,3 +113,4 @@ On the Dives tab, when the diver filter is the only reason the list is empty (no
 
 - [Dive Logbook](The-Main-Screen)
 - [Statistics Dashboard](Statistics-Dashboard)
+- [Edit Multiple Dives](Edit-Multiple-Dives)

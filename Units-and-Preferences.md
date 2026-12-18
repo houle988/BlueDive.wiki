@@ -50,6 +50,8 @@ Choose how BlueDive looks:
 
 As with Language, switching to or from **System** closes the Settings window so the new appearance can be applied. Switching directly between Light and Dark takes effect immediately.
 
+The page also has **Wide species photos** and **Group by Category** (how the Marine Life tab shows its species) and **Main Tabs**; see [Appearance & Language](Appearance-and-Language).
+
 ## Resetting preferences
 
 If you want to start over, the **Data Management** section includes a **Reset preferences** option. This returns every setting on this page to its default values:

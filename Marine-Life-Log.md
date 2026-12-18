@@ -62,7 +62,7 @@ Species can also be linked to individual photos, from the photos' keywords or by
 
 ## Where your sightings are used
 
-- **Marine Life tab and species pages** — your catalogue, with encounters, photos, a distribution map and notes for each species. See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist).
+- **Marine Life tab and species pages** — your catalogue, with encounters, photos, a distribution map and notes for each species. The tab can show its species in one section per category (**Filters & Display → Group by Category**). See [Species Catalogue & iNaturalist](Species-Catalogue-and-iNaturalist#grouping-by-category).
 - **Dive filters** — the **Marine life** section of the filter sheet. See [Filtering Dives](Filtering-Dives).
 - **Statistics and Diver Profile** — species counts, species goals and **Most Observed Creatures** count a linked sighting as its catalogue species, so two spellings linked to the same species are counted once. Note that **Most Observed Creatures** on the [Diver Profile](Diver-Profile) ranks species by total sightings, while the Marine Life tab ranks them by the number of distinct dives.
 

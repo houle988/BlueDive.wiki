@@ -151,7 +151,7 @@ Cressi computers are shown under their real model name in the scanner. Earlier v
 BlueDive also has icons for the Mares Icon HD, the Oceanic Atom 3.1 and the Sherwood Wisdom 3, shown on dives imported from files. These models can't be downloaded over Bluetooth.
 
 ## What is downloaded
-Every computer sends its dive profile. Depending on the model, BlueDive also saves its gases and tank pressures, the maximum and average depth the computer recorded, its dive time to the second, the surface pressure, the time to surface (TTS) and remaining bottom time (RBT) and, on rebreathers, the CCR setpoints — see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer).
+Every computer sends its dive profile. Depending on the model, BlueDive also saves its gases and tank pressures, the maximum and average depth the computer recorded, its dive time to the second, the surface pressure, the time to surface (TTS) and remaining bottom time (RBT), the heart rate and, on rebreathers, the CCR setpoints — see [What BlueDive saves from your dive computer](Importing-Dives-Bluetooth-Sync#what-bluedive-saves-from-your-dive-computer).
 
 Some models send more than others. For example, the Apeks DSX also sends its minimum and maximum temperatures, its decompression model (Bühlmann with gradient factors) and PPO₂ and CNS readings in the profile, and the Aqualung i770R its minimum temperature and water salinity. The Apeks DSX no longer reports salinity, because its value wasn't decoded correctly; DSX dives imported earlier keep the water type they were saved with.
 
@@ -175,10 +175,27 @@ It also updates libdivecomputer again:
 
 To correct dives downloaded earlier from these two models, download them again with [Download All Dives](Importing-Dives-Bluetooth-Sync#download-all-dives); your tank details are kept.
 
+BlueDive 2.4 updates libdivecomputer again and brings these changes:
+
+- **Halcyon Symbios** — only the gases enabled on the computer are downloaded (on older firmware that doesn't record which gases are enabled, the gases used during the dive), instead of all 8 slots of its gas table, and diluents are no longer listed on open-circuit dives. On rebreather dives, a tank on a diluent gets the **Diluent (CCR)** format and is left out of RMV/SAC. The rebreather's oxygen supply is always stored as pure oxygen, so a real 100% O₂ bottle you carry (deco or bailout) keeps its own tank. A dive during which a gas was edited on the computer no longer fails to download. **Filter unused tanks** no longer applies to the Symbios. To correct Symbios dives downloaded earlier, download them again with [Download All Dives](Importing-Dives-Bluetooth-Sync#download-all-dives); your tank details are kept.
+- **Shearwater Perdix 3, Tern and Tern TX** — **Sync device clock** also sets the computer's time zone (UTC offset) and daylight saving time, as on the Teric.
+- **Suunto EON Steel, EON Steel Black, EON Core and D5** — profile samples now have the computer's time to surface (TTS) wherever it recorded one, and no NDL is recorded while a stop is under way. Safety stops and deep stops are still marked in the Samples tab's **Events** column. A Bluetooth read that starts in the middle of a data frame gets back in step instead of failing (also on the Divesoft Freedom); this hasn't been confirmed with a computer yet.
+- **Deep Six Excursion, Crest CR-4, Genesis Centauri, Scorpena Alpha and Oceans S1** — safety stops are now marked in the Samples tab's **Events** column.
+- **Ratio computers** (iX3M, iDive 2 and ATOM) with firmware 4.0.38 or later — the average depth is the one the computer recorded, instead of one calculated from the profile. On the **Ratio iDive 2** models, the minimum and maximum temperatures are the computer's own (in whole degrees Celsius). A re-download replaces the values stored earlier.
+- **Heart rate** — when your dive computer records a heart rate (for example a Scubapro G2 with a heart rate belt), it is saved with each sample where the computer reported it (see [Dive Detail — Overview Tab](Dive-Detail-Overview-Tab#heart-rate)).
+
 ## Pairing and serial checks
 
 - The Aqualung i330R and the Apeks DSX ask for a 6-digit PIN code the first time you connect; BlueDive keeps the pairing in your device's Keychain, so you are not asked again. See [Pairing with a PIN code](Importing-Dives-Bluetooth-Sync#pairing-with-a-pin-code).
 - When BlueDive recognizes a computer only by its name or model, it checks the serial number before transferring any dive, so it never downloads from another unit of the same model by mistake. See [Connecting a device the app already knows under a different pairing](Importing-Dives-Bluetooth-Sync#connecting-a-device-the-app-already-knows-under-a-different-pairing).
+
+## Models that share a model number
+
+Some models share their model number with another model of their family and can't be told apart over Bluetooth, for example the Shearwater **Tern** and **Tern TX**, and the Scubapro **G2** and **G2 Console**: BlueDive detects the first of each pair. If you own a Tern TX or a G2 Console, choose its model once — in **Search for Devices** (the device row's **info** button or **Change Model**) or in **Edit Dive Computer** — and BlueDive names your dives after it from then on (see [Correcting the detected model](Importing-Dives-Bluetooth-Sync#correcting-the-detected-model)). Dives downloaded earlier keep their name until you download them again.
+
+## Serial numbers
+
+BlueDive shows each dive computer's serial number the way the computer and its maker's app show it: in decimal for Oceanic, Aqualung, Sherwood and Apeks (6 digits), Scubapro, Halcyon and the Suunto EON Steel family. Other brands, including Shearwater, show it as before. This applies to dives downloaded over Bluetooth and to the dive computers on the Sync screen; dives imported from a file keep the serial number written in the file.
 
 ## How icons are chosen
 BlueDive picks the best available icon for each computer in three tiers:
@@ -205,9 +222,8 @@ Several families of dive computers report every configured gas slot as a separat
 - Deepblu Cosmiq+
 - Oceans S1
 - McLean Extreme
-- Halcyon Symbios Handset (its gas table always holds 8 gases, enabled or not)
 
-Shearwater, Suunto, Scubapro/Uwatec, Mares, Divesoft, DiveSystem/Ratio, and Seac computers are not affected — their dives already report only the tanks that were actually used.
+Shearwater, Suunto, Scubapro/Uwatec, Mares, Divesoft, DiveSystem/Ratio and Seac computers are not affected — their dives already report only the tanks that were actually used. Since BlueDive 2.4, the Halcyon Symbios isn't affected either: it reports only the gases enabled on the computer, so an enabled gas you didn't breathe (a deco or bailout gas) is still imported.
 
 BlueDive can filter these phantom tanks out, but the filter is turned off by default, so all configured gas slots are imported unless you opt in. To turn it on, enable **Settings → Bluetooth Import → Filter unused tanks** — it applies to every sync going forward, taking effect only when you're actually syncing an affected computer. Leaving it off is useful if you carried a configured-but-unused tank, such as a pony bottle or bailout cylinder, and want every gas slot imported. See [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints) for more on controlling this setting.
 

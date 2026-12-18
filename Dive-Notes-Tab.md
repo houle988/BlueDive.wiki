@@ -14,7 +14,7 @@ When **Format notes as Markdown** is turned on (see below), the notes are shown 
 
 Tap the **pencil** (edit) button to open the **Edit Notes** sheet, a full-height text editor under the same brown **Notes** heading. Tap **Save** to keep your changes or **Cancel** to discard them. Spaces and blank lines at the very beginning and end of the notes are removed when you save; everything in between is kept as you typed it.
 
-Notes are edited only from this tab — the Overview tab's **Edit Dive** sheet no longer has a Notes field.
+Notes are edited in this sheet only — the Overview tab's **Edit Dive** sheet no longer has a Notes field. Since BlueDive 2.4, you can also open **Edit Notes** from the dive list without opening the dive: swipe right on a dive, tap **Options**, then **Edit** → **Notes**, or use the dive's context menu (**Edit Dive** → **Notes**).
 
 ## Formatting notes with Markdown
 

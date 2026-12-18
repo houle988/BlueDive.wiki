@@ -4,7 +4,7 @@ BlueDive shows each dive at the time your dive computer (or the imported file) r
 
 ## How it works
 
-When a dive is downloaded or imported, BlueDive records its **import time zone**: the time zone its time was read in. With it, the dive's time reads back the same in any time zone and on any device, and the dive stays on its own calendar day (in the Calendar, Statistics, Trends and the year filters).
+When a dive is downloaded or imported, BlueDive records its **import time zone**: the time zone its time was read in. With it, the dive's time reads back the same in any time zone and on any device, and the dive stays on its own calendar day (in the Calendar, Statistics, Trends and the Date filter).
 
 The import time zone is the zone of the device that downloaded or imported the dive, not necessarily the dive site's. A dive downloaded at home after a trip records your home zone, and that is correct: it is the zone the dive computer's time was read in.
 

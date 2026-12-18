@@ -38,6 +38,7 @@ BlueDive on Mac uses the same screens as on iPhone and iPad, arranged to make th
 - [Migrating From MacDive](Migrating-From-MacDive)
 - [Duplicate Detection](Duplicate-Detection)
 - [Merging Dives](Merging-Dives)
+- [Edit Multiple Dives](Edit-Multiple-Dives)
 - [Searching & Filtering Dives](Filtering-Dives)
 - [Dive Times & Time Zones](Dive-Times-and-Time-Zones)
 
@@ -107,10 +108,11 @@ The Dives tab is the home base for your logbook. From here you can:
 
 - **Add a dive** — tap the plus button to add a dive manually, sync from a Bluetooth dive computer, or import from a file. Once you have dives, the same menu also lets you import photos.
 - **Search** — use the search field to find dives by site, location, buddy, diver name, country, dive type, tag, or dive number. You can also include dive notes in the search with Settings → Dive Profile → **Search dive notes**.
-- **Filter and sort** — tap the filter button to narrow your dives by year, country, dive type, tag, buddy, gas type, depth range, rating, or marine life — the single-choice filters can include or exclude their value — and to choose how the list is sorted. A badge shows how many filters are active.
-- **Open the more options menu** — tap the three-dot button to reach your diver Profile, the Statistics dashboard, My Trips, the Calendar heatmap, export options, and merge.
+- **Filter and sort** — tap the filter button to narrow your dives by date (a year or any range of days), country, dive type, tag, buddy, gas type, depth range, rating, or marine life — country, dive type, tag, buddy and gas type can include or exclude their value — and to choose how the list is sorted. A badge shows how many filters are active.
+- **Open the more options menu** — tap the three-dot button to reach your diver Profile, the Statistics dashboard, My Trips, the Calendar heatmap, export options, Merge Dives and Edit Multiple Dives.
 - **Filter by diver, open Settings, and check iCloud sync** — the diver filter, the gear icon (Settings) and the cloud icon (iCloud sync status) are at the top left of every tab. The cloud icon always shows the current sync state at a glance (including a grey slashed cloud when sync is turned off); tap it to open the iCloud Sync Status sheet.
-- **Export and merge** — export all dives to XML or UDDF, or merge two dives from the three-dot menu.
+- **Export, merge and edit several dives** — export all dives to XML or UDDF, merge two dives, or change the same fields on several dives at once from the three-dot menu.
+- **Act on one dive** — swipe a dive to the right for its **Options** (edit, move, delete, merge, export), or press and hold it (right-click on Mac) for the same actions.
 
 When your logbook is empty, the screen displays a **Ready?** heading with the message **Waiting for importing data…** — add a dive manually, sync from a dive computer, or import a file to get started. On iPhone and iPad, pull down on the dive list to refresh and trigger an iCloud sync.
 

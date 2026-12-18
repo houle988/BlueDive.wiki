@@ -17,6 +17,7 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 - Appearance returns to **System**.
 - Language returns to **System**.
 - "Wide species photos" (Settings → Appearance & Language) is turned back on.
+- "Group by Category" (Settings → Appearance & Language) returns to **Last Used**, and the last choice you made in the Marine Life tab is forgotten, so the tab starts ungrouped until you turn grouping on again.
 - The "Filter unused tanks" Bluetooth import option is turned off.
 - Chart line visibility returns to its default set of lines.
 - "Hide early-cleared decompression stops" (Settings → Dive Profile) is turned off.
@@ -25,10 +26,12 @@ Choosing **Reset preferences** shows a confirmation before anything changes:
 - The dive detail tabs (Settings → Dive Profile → Dive Detail Tabs) return to their default order, every tab is shown again and the Samples tab is turned off.
 - The main tabs (Settings → Appearance & Language → Main Tabs) return to their default order and every tab is shown again.
 - "Include GPS coordinates when copying a site" (Settings → Dive Profile) and "Replace existing weather" (Settings → Online Services) return to **Last Used**, and the last positions you gave those switches are forgotten, so both switches start off until you turn them on again.
+- "Use the template's gas mix" (Settings → Dive Profile) returns to **Last Used**, and the last choice you made in Edit Gas is forgotten, so the template's mix starts off until you choose it again. The **O₂ tolerance** and **He tolerance** return to ±2 and ±5 points.
 - "Show profile preview in dive list" (Settings → Dive Profile, Mac and iPad) is turned back on.
 - "Fetch weather online" and "Look up species on iNaturalist" (Settings → Online Services) are turned off, so nothing is sent to Open-Meteo or iNaturalist until you turn them on again. "Common names language" returns to **App language**, and "Use iNaturalist common names" and "Use another Creative Commons photo" are turned back on.
 - "Auto-update dive numbers" (Settings → Dive Sequence) is turned off.
 - The trip settings (Settings → Dive Sequence → Trips) return to their defaults: 3 maximum days between dives, "New trip when the country changes" off, and 1 minimum dive per trip.
+- "Maximum surface interval" (Settings → Dive Sequence → Statistics) returns to 0 (no limit).
 - "Continue numbering from my logbook" (Settings → File Import) returns to **Last Used**, and the choice you made for your last import is forgotten, so the Continue Numbering switch starts on again.
 - The dive list's sort order returns to Date, newest first (see [Filtering Dives](Filtering-Dives)).
 - Any active diver filter is cleared, so all divers are shown again.

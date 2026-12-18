@@ -10,12 +10,15 @@ Most of this information is populated from your dive computer during a [Bluetoot
 
 ## Tanks
 
-The **Tanks** card is where you choose which cylinder you are viewing and manage how many cylinders the dive used.
+The **Tanks** card is where you choose which cylinder you are viewing.
 
-- When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total. It sits between the plus and minus buttons, so a tap meant for one never lands on the other.
-- The **tank picker** menu lets you switch between cylinders. Each entry is labelled with its number and gas mix, for example "Tank 1 — Air" or "Tank 2 — Nitrox 32%".
-- The green **plus** button adds a new tank. A new tank (Air, with no other details yet) is created, selected, and its edit sheet opens so you can fill in its details right away.
-- The red **minus** button removes the tank you are currently viewing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder. A **Remove Tank?** confirmation names the tank first: its pressure readings in the dive profile are deleted with it, and the parts of the dive breathed from it are calculated with another tank's gas. The other tanks keep their own readings, and the tank that takes the removed one's place (or the last tank, when you removed the last one) is selected.
+- When a dive uses more than one cylinder, a count indicator (for example, "1 / 3") shows which tank you are currently viewing out of the total.
+- The **Tank** menu lets you switch between cylinders. Each entry is labelled with its number and gas mix, for example "Tank 1 — Air" or "Tank 2 — Nitrox 32%".
+- A dive without any tank shows an **Add Tank** button instead of the menu: it opens the edit sheet on a new tank (Air, with no other details yet), which is added to the dive when you tap **Save**.
+
+Tanks are added and removed in the edit sheet (see [The Edit Gas sheet](#the-edit-gas-sheet)).
+
+**On Mac and on a wide iPad:** the card's title, the count indicator and the **Tank** menu (or **Add Tank**) sit on one line. iPhone and narrower windows keep them stacked.
 
 All of the cards below update to reflect the tank currently selected here.
 
@@ -26,11 +29,15 @@ When a dive has more than one tank, tap **Tank Tools…** above the Tanks card t
 - **Move Tank** — choose the tank and its **New Position**. With **Move All Tank Data** on, the tank moves with all its data: details, pressure readings and gas switches. With it off, only the tank's details move (gas, volume, start and end pressures…); the pressure readings and gas switches stay at their positions. BlueDive asks you to confirm with **Move Tank?**.
 - **Swap Pressure Readings** — choose two tanks (**With**) and tap **Swap Readings**. Only the pressure readings and the start and end pressures are exchanged; each tank keeps its gas. BlueDive asks you to confirm with **Swap Pressure Readings?**.
 
-### The tank edit sheet
+### The Edit Gas sheet
 
-Select a tank and tap the pencil button to edit it. The sheet has these sections:
+Tap the pencil button to open **Edit Gas**. It edits every tank of the dive in one sheet, starting with the tank selected on the tab. It has these sections:
 
-- **Copy from Tank Template** — only when you have saved [Tank Templates](Tank-Templates): choose a **Template**, then tap **Copy Tank Information** to fill in the tank's details from it.
+- At the top, the same **Tank** menu as the Tanks card, to switch to another tank while editing. Each tank keeps its edits when you switch, and the Gas tab follows the tank you pick. A tank whose typed mix cannot be saved is marked with a warning symbol and "(invalid gas mix)" in the menu, so you can find it. Below the menu:
+  - **Add Tank** — adds a new tank (Air, with no other details yet) after the others and selects it.
+  - **Apply Tank Templates…** — fills several tanks at once from your [Tank Templates](Tank-Templates), and adds new tanks from them (see [Apply Tank Templates](#apply-tank-templates)). While you have no tank template, this row is **Create Tank Template…** instead: it opens the new-template form, with its **Diver** field starting with the dive's diver; once you have saved a template, the **Copy from Tank Template** section appears.
+  - **Remove Tank** — removes the tank you are currently editing. It appears only when the dive has more than one tank, so you can never remove the last remaining cylinder. A **Remove Tank?** confirmation names the tank first: when you save, its pressure readings in the dive profile are deleted with it, and the parts of the dive breathed from it are calculated with another tank's gas. A tank added in this sheet is removed without asking while you have entered nothing for it; otherwise the confirmation says that what you entered for it is discarded.
+- **Copy from Tank Template** — only when you have saved [Tank Templates](Tank-Templates): choose a **Template**, then tap **Copy Tank Information** to fill in the tank's details from it, with the same rules as Apply Tank Templates (see below). When the template has a gas mix that differs from the tank's, an **Also copy gas mix** switch (named with the template's mix, for example "Also copy gas mix (Nitrox 32%)") also copies that mix. How the switch starts is set in **Settings → Dive Profile → Use the template's gas mix**; for a new tank you have not filled in yet, it starts on. After copying, the section's footer names the template applied.
 - **Gas blend** — the **Gas Type**, **Oxygen (O₂)** and **Helium (He)**:
   - Type the oxygen and helium percentages, or use the steppers beside them. Each field has a clear button. Only whole numbers are accepted: O₂ from 1 to 100%, He from 0 to 99%, and the two together no more than 100%. While a value breaks a limit, a note under the section says which one ("Enter a whole O₂ percentage from 1 to 100%.", "Enter a whole He percentage from 0 to 99%." or "O₂ and He together cannot exceed 100%.") and **Save** is disabled.
   - The **Gas Type** menu picks a standard mix and fills in both fields: **Air**, **Nitrox 32%**, **Nitrox 36%**, **Nitrox 50%**, **Oxygen**, **Trimix 21/35**, **Trimix 18/45**, **Trimix 15/55** and **Trimix 10/70**. Any other mix you type is listed first, under its own name, and the menu shows a dash while the fields don't hold a valid mix.
@@ -39,7 +46,24 @@ Select a tank and tap the pencil button to edit it. The sheet has these sections
 - **Pressure** — the start and end pressures.
 - **Usage Time** — optional **Usage Start** and **Usage End** times, for more accurate RMV/SAC calculation.
 
-Each field shows the unit the dive was imported in, which can't be changed. Pressures accept decimals (for example "206.8" or "206,8"). A pressure, volume, service pressure, or usage time you don't touch keeps its stored value exactly when you save, even though the field shows it rounded.
+Each field shows the unit the dive was imported in, which can't be changed. Pressures accept decimals (for example "206.8" or "206,8"). A pressure, volume, service pressure, or usage time you don't touch keeps its stored value exactly when you save, even though the field shows it rounded, and a tank you don't change is not rewritten.
+
+**Save** stores the changes to every tank at once, including the tanks added and removed; **Cancel** discards them all. Save is disabled while any tank has an invalid gas mix. On iPhone and iPad, the sheet cannot be closed by swiping it down while it has unsaved changes: tap **Save** or **Cancel**.
+
+### Apply Tank Templates
+
+**Apply Tank Templates…** in Edit Gas opens a sheet with two sections:
+
+- **Existing Tanks** — each tank of the dive (not shown for a dive without tanks), with a switch to apply a template to it and, while the switch is on, a menu to choose the template (turning the switch on chooses the first template in the list, or the one you chose before). Templates whose gas mix is within the suggestion tolerances of the tank's mix, and that contradict none of the tank's size, working pressure, material or format, are already chosen: a tank gets a template this way only when exactly one template matches it, and only from the templates for every diver and for the dive's diver (the menu still offers every template). When the chosen template's gas mix differs from the tank's, a **Gas Mix** choice offers **Keep** the tank's mix or **Use** the template's (each named with its mix, for example "Keep Air" / "Use Nitrox 32%"). A template the sheet chose itself always starts on Keep; a template you pick starts as set in **Settings → Dive Profile → Use the template's gas mix**, and a new tank you have not filled in yet starts on Use. **On Mac and on a wide iPad:** a tank's name, template menu and switch sit on one line.
+- **Add Tanks** — a counter beside each template to add new tanks from it. New tanks are added after the others, in this order, each with its template's gas mix, or Air when it has none.
+
+Tap **Apply** to fill the tanks (nothing is saved until you tap **Save** in Edit Gas), or **Cancel** to leave them as they were. A template replaces a tank's size, working pressure, material and format (converted to the dive's units), also values from the dive computer. It never clears a value the template leaves empty, and leaves a value as stored when the tank already has the same one (the same text ignoring capitals, or the same number as Edit Gas shows it). The start and end pressures and usage times are never changed, and manufacturer and model are not copied. A note says when part of a template is not copied:
+
+- its size, when it has no working pressure to convert it to the dive's units;
+- its working pressure without its size, on a dive in cubic feet, since a tank's size in cubic feet depends on its working pressure;
+- its gas mix, when its percentages are outside the limits of Edit Gas (for example from an imported file).
+
+The suggestion tolerances are set in **Settings → Dive Profile**: **O₂ tolerance** (±2 points by default) and **He tolerance** (±5 points by default); 0 chooses a template only for the same mix.
 
 ## Tank and Gas Blend
 
@@ -81,7 +105,7 @@ The algorithm, gradient factors, dive type, deco stops, and the CNS and OTU are 
 
 ## Phantom tanks
 
-Some dive computer brands report every gas slot configured on the computer, not just the cylinders actually used on the dive. If unused tanks appear here after a sync, see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints). You can remove any extra cylinders using the red minus button in the Tanks card.
+Some dive computer brands report every gas slot configured on the computer, not just the cylinders actually used on the dive. If unused tanks appear here after a sync, see [Dive Computer Sync & Fingerprints](Dive-Computer-Sync-Fingerprints). You can remove any extra cylinders with **Remove Tank** in the Edit Gas sheet (see [The Edit Gas sheet](#the-edit-gas-sheet)).
 
 ## Related pages
 

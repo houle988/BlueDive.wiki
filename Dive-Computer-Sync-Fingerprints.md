@@ -21,7 +21,7 @@ If you've never completed a sync, the screen shows an empty state explaining tha
 Once you have synced at least one device, each registered computer appears as a row showing:
 
 - The device name, or **Unknown Device** if BlueDive couldn't identify it.
-- The device's serial number, or **No serial** if none is available.
+- The device's serial number, or **No serial** if none is available. This screen shows it in the form BlueDive stores and compares it (8 hexadecimal characters for a computer downloaded over Bluetooth), which can differ from the decimal number your computer shows; **Edit Dive Computer** and the Sync screen show it the way the computer does (see [Serial numbers](Supported-Dive-Computers#serial-numbers)).
 - The device family (for example, the general model group the computer belongs to), when BlueDive has recorded it.
 
 Tap a row to open the **Edit Dive Computer** sheet for that computer.
@@ -30,8 +30,8 @@ Tap a row to open the **Edit Dive Computer** sheet for that computer.
 
 The **Edit Dive Computer** sheet opens from this screen, or from the **Sync** screen by swiping right on a computer under **Known Dive Computers** (or choosing **Edit** in its context menu). It lets you correct how BlueDive knows a computer without deleting it and downloading all its dives again. It shows:
 
-- **Dive Computer** — the computer's name, **Serial** and **Last Synced** (the date and time of the most recent sync that found a new dive to download, or, for a backup dive computer, of its last sync). The name can't be typed: it follows the model.
-- **Model** — the model BlueDive uses to communicate with the computer. Tap it to choose another one from the searchable list of supported models; change it only if the detected model is wrong. When the model's family is known, a **Device Family** row below it shows it.
+- **Dive Computer** — the computer's name, **Serial** (shown the way the computer shows it) and **Last Synced** (the date and time of the most recent sync that found a new dive to download, or, for a backup dive computer, of its last sync). The name can't be typed: it follows the model.
+- **Model** — the model BlueDive uses to communicate with the computer. Tap it to choose another one from the searchable list of supported models; change it only if the detected model is wrong. When the model's family is known, a **Device Family** row below it shows it. Dives you download from this computer from then on are named after the model you choose: this is how to tell BlueDive you own a Shearwater **Tern TX** or a Scubapro **G2 Console**, which can't be told apart from the Tern and the G2 over Bluetooth (see [Models that share a model number](Supported-Dive-Computers#models-that-share-a-model-number)).
 - **Backup Dive Computer** — marks the computer as a backup, whose dives are never downloaded: a sync only sets its clock. See [Backup dive computers](Importing-Dives-Bluetooth-Sync#backup-dive-computers). A computer that reports no serial number can't be marked as a backup.
 - **Advanced** — tap it to show the sync fingerprint (see below).
 
@@ -92,7 +92,7 @@ Removing a device deletes its stored fingerprint, so the next time you sync that
 
 ## Filter unused (phantom) tanks
 
-In the same **Bluetooth Import** settings section, a **Filter unused tanks** toggle addresses a known quirk with several dive computer brands: **Aqualung, Apeks, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Crest, Genesis, Scorpena, Deepblu, Oceans, McLean, and Halcyon** report *all* configured gas slots on the computer, even if only one was actually used on a given dive.
+In the same **Bluetooth Import** settings section, a **Filter unused tanks** toggle addresses a known quirk with several dive computer brands: **Aqualung, Oceanic, Sherwood, HW OSTC, Cressi, DeepSix, Deepblu, Oceans, and McLean** (as the setting's caption lists them; the Apeks DSX and the Crest CR-4, Genesis Centauri and Scorpena Alpha, which share the Aqualung i330R's and the Deep Six Excursion's protocols, are filtered too) report *all* configured gas slots on the computer, even if only one was actually used on a given dive. Since BlueDive 2.4, the setting no longer applies to the Halcyon Symbios, which now reports only the gases enabled on it.
 
 - **Disabled** (the default): every gas slot the computer reports is imported as-is.
 - **Enabled**: phantom/unused tanks are filtered out, so only gas mixes actually used during the dive are imported.

@@ -53,7 +53,7 @@ Once you have accepted the notice, a five-page **Welcome Tour** introduces you t
    - **Dive Trips** — Group your dives into trips and relive your dive travel adventures.
 
 3. **Search & Organize** — Find any dive in seconds:
-   - **Search & Filters** — Search by site, buddy, country, or tag, and filter by year, depth, gas type, rating, and more.
+   - **Search & Filters** — Search by site, buddy, country, or tag, and filter by date, depth, gas type, rating, and more.
    - **Merge Dives** — Combine duplicate dive entries into a single, complete record.
    - **Marine Sightings** — Log fish and marine life spotted during each dive.
    - **Online Weather** — BlueDive can fill in the weather, air temperature and wind for a dive from its GPS coordinates, using Open-Meteo. You can change this anytime in Settings → Online Services.
@@ -94,13 +94,13 @@ Whichever button you use to finish, or if you choose **Skip** at any point, the 
 The guide has eleven steps:
 
 1. **Getting Started** — a short welcome.
-2. **Appearance & Language**
+2. **Appearance & Language** — language, theme, and how the Marine Life tab shows species (including **Group by Category**).
 3. **Units of Measure**
 4. **Online Services** — online weather and iNaturalist species lookups.
 5. **iCloud**
 6. **Notifications**
-7. **Dive Numbers & Trips**
-8. **Dive Profile & Notes**
+7. **Dive Numbers & Trips** — automatic dive numbering, trips, and which surface intervals Statistics counts.
+8. **Dive Profile & Notes** — includes the tank template options (the template's gas mix and the suggestion tolerances).
 9. **Bluetooth Import**
 10. **File Import**
 11. **More in Settings** — where to find the one-off actions (backups, recalculations, updates) and advanced options that are only in Settings.

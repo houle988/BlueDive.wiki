@@ -31,9 +31,11 @@ Each category has its own icon and colour so you can spot items at a glance in t
 1. Tap the **plus** button in the Equipment tab toolbar.
 2. Choose a category from the picker.
 3. Enter a name (at least two characters are required to save).
-4. Optionally add the diver's name, manufacturer, model, serial number, purchase details, associated weight, and personal notes.
+4. Optionally add the diver's name, manufacturer, model, serial number, purchase details, associated weight, and personal notes. The diver's name starts with the diver selected in the diver filter (empty for All Divers), so the new item stays in the filtered list; you can change or clear it.
 5. To be reminded about servicing, turn on **Set a maintenance reminder** and pick a planned service date (it starts one year from today). When set, BlueDive schedules a reminder notification 30 days before that date (or a catch-up reminder for the next 9:00 AM if the date is already closer than that), provided equipment reminders are enabled in Settings → Notifications.
 6. Tap **Add** to save the item.
+
+A dive computer can also be added from the results of a Bluetooth sync, with its serial number and the diver its dives are saved for (see [The Dive Computer card](Importing-Dives-Bluetooth-Sync#the-dive-computer-card)).
 
 As you type into the manufacturer, model, and store fields, BlueDive suggests values you have entered on previous items so you can reuse them with a single tap. The diver name field suggests from every diver known anywhere in the app — dives, gear, certifications, and insurance — not just names used on previous gear items. The manufacturer field also suggests a built-in list of known dive brands — including HOG and DIRZONE — alongside the values you've entered before.
 
@@ -75,6 +77,9 @@ Long-press an item (iPhone and iPad) or right-click it (Mac) to open its context
 - **View Details** — opens the item's service and details screen.
 - **Edit Equipment** — opens the edit screen directly.
 - **Delete** — asks you to confirm ("Delete equipment?") before deleting the item.
+
+## Save Time with Templates
+While you have equipment but not yet both a tank template and a gear group, a **Save Time with Templates** tip appears at the top of the list, above the service banner. Its **Tank Templates** and **Gear Groups** links open those lists, which are also in the **…** (More) menu (see [Tank Templates](Tank-Templates) and [Gear Groups](Gear-Groups)). Tap the tip's **X** to hide it for good on this device; it also goes away once you have at least one tank template and one gear group.
 
 ## Service reminders
 When any active item is due for service within the next 30 days or is already past due, a banner appears at the top of the list. There is a single banner at any time:

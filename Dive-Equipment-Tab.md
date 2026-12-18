@@ -33,6 +33,7 @@ Tap the **pencil** (edit) button to open the **Edit Equipment** sheet. It lists,
 1. **Quick Add** — ways to add several items at once (see below).
 2. **Equipment Used** — the gear currently on the dive. Tap a row (red minus) to remove the item from the dive.
 3. Your other gear, by category — every **active** item not on the dive yet. Tap a row (purple plus) to add it. Gear you have marked inactive is not offered here. When there is nothing left to add, the sheet shows **No Equipment Available**.
+4. **Create Gear Group…** — only while you have no gear group and have active gear: opens the new-group form (see [Gear Groups](Gear-Groups)). Once you have saved a group, Quick Add's **From a Gear Group** card appears.
 
 Your changes are kept in the sheet until you tap **Save**; **Cancel** closes the sheet without changing anything. Saving only applies the items you added or removed, so gear added to the same dive on another device in the meantime (through iCloud) is kept.
 

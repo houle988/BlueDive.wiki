@@ -14,7 +14,7 @@ A Gear Group is a named collection of existing gear items from your [Equipment l
 
 ## Viewing your groups
 
-To open the Gear Groups screen, tap the **…** (More) button in the Equipment tab toolbar and choose **Gear Groups**.
+To open the Gear Groups screen, tap the **…** (More) button in the Equipment tab toolbar and choose **Gear Groups**. While you have equipment but not yet both a tank template and a gear group, the **Save Time with Templates** tip at the top of the Equipment list also links to **Gear Groups**, until you hide it with its **X** (see [Equipment & Gear List](Equipment-Gear-List#save-time-with-templates)).
 
 The Gear Groups screen lists every group you have created, sorted by name. Each row shows:
 
@@ -55,6 +55,8 @@ Open a dive, go to its **Equipment** tab and tap the edit (pencil) button to ope
 1. Choose a group from the menu — each one is listed with its item count.
 2. Tap **Apply Gear Group** to add all of its gear to the dive at once.
 3. Tap **Save** to keep the changes, or **Cancel** to drop them.
+
+While you have no gear group and have active gear, **Edit Equipment** shows a **Create Gear Group…** row at the end of the sheet instead: it opens the new-group form, and once you have saved a group the **From a Gear Group** card appears.
 
 Items already on the dive are skipped, so nothing is added twice. Every item in the group is added, including any inactive (retired) gear it still contains. To copy the gear of another dive instead, use the **From Another Dive** card in the same section.
 

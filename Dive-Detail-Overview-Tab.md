@@ -61,22 +61,22 @@ The depth scale always reaches the deeper of the dive's recorded maximum depth a
 
 **On Mac and on a wide iPad:**
 
-- The metric buttons sit on one row and the legend on one line (its groups separated by "|") when the window is wide enough, falling back to two lines, then to the usual stacked layout. On iPad this applies in a wide window — full screen, or a wide Split View or Stage Manager window — below the accessibility text sizes.
+- The legend sits on one line (its groups separated by "|") when the window is wide enough, falling back to two lines, then to the usual stacked layout. On iPad this applies in a wide window — full screen, or a wide Split View or Stage Manager window — below the accessibility text sizes.
 - The chart grows with the window height: it takes about 45 % of the visible height, between 300 and 600 points, and follows rotation and resizing. On iPad this needs the dive page to be at least 900 points wide (the Mac window's minimum), so iPad mini or an 11-inch iPad in portrait, narrow windows and accessibility text sizes keep the standard 300-point chart.
 
-iPhone keeps the stacked buttons and the 300-point chart.
+iPhone keeps the stacked legend and the 300-point chart.
 
 ### Extra metric overlays
 
-Depth is always shown on the chart and has no button of its own: the note beneath the buttons, "Depth is always displayed on the chart", starts with a short cyan line matching the depth profile. The buttons above the chart are laid out in two rows — **Temperature**, **NDL** and **GF** on the first; **Pressure**, **PPO₂**, **Deco** and **Photos** on the second.
+Depth is always shown on the chart and has no button of its own: the note beneath the buttons, "Depth is always displayed on the chart", starts with a short cyan line matching the depth profile. The buttons above the chart, in this order — **Temperature**, **NDL**, **GF**, **Pressure**, **PPO₂**, **Deco**, **Heart Rate** (only on dives with a heart rate, see below) and **Photos** — show text only. On every device they flow over as few centred lines as the width allows, evened out (for example four and four rather than seven and one): usually one line in a wide Mac or iPad window, two on iPhone, more at large text sizes.
 
-**Temperature**, **Pressure**, **NDL**, **GF** and **PPO₂** each add **one** extra metric at a time as a second line sharing the same plot; turning one on turns the others off. The metric you choose is remembered and applies to every dive's chart. A button is dimmed when the dive has no data for it. On smaller screens or at larger text sizes, long button labels shorten automatically — **Temperature** becomes **Temp.** and **Pressure** becomes **Press.** — and, as a last resort on the smallest iPhones, the **GF** and **Photos** buttons show only their icons.
+**Temperature**, **Pressure**, **NDL**, **GF**, **PPO₂** and **Heart Rate** each add **one** extra metric at a time as a second line sharing the same plot; turning one on turns the others off. The metric you choose is remembered and applies to every dive's chart. A button is dimmed when the dive has no data for it. When a button's full label doesn't fit on a line, it shortens — **Temperature** becomes **Temp.**, **Pressure** becomes **Press.** and **Heart Rate** becomes **HR**.
 
 The extra metric is read against the **right-hand axis**. Its values sit on the same gridlines as the depth scale on the left: each depth gridline carries a round value of the metric (for example every 50 bar, every 2 °C, or every 10 minutes of NDL), marked by a small triangle in the metric's colour pointing at its line. BlueDive chooses the depth grid and the metric's scale together for each dive, so every gridline is labelled and the line fills the plot. Because of this, the depth labels on the left can change slightly when you switch to another metric.
 
 - **Pressure** starts no lower than 0, in round steps of at least 10 bar (100 psi). On a dive with several tanks, each tank has its own line.
 - **Temperature** is labelled in whole degrees.
-- **NDL** is labelled in whole minutes and never above 99: readings of 99 minutes or more are drawn on the top line, labelled "99min".
+- **NDL** is labelled in whole minutes and never above 99: readings of 99 minutes or more are drawn on the top line, labelled "99min". The line starts at the first reading above 0. A dive whose NDL is 0 on every sample (as some files write for a computer that records none) counts as having no NDL: the **NDL** button is dimmed. The stored zeros are unchanged and still shown in the Samples tab.
 - **GF** and **PPO₂** are described below.
 
 When the dive has no usable readings for the metric, a standard scale is used instead (for example 0–300 bar for pressure, or 0–100 min for NDL).
@@ -99,6 +99,14 @@ Selecting **PPO₂** overlays your oxygen partial pressure on the chart as a sec
 | Red | > 1.6 bar | High |
 
 For CCR dives with per-sensor O₂ data, the chart shows one coloured line per sensor cell (S1, S2, S3) instead of a single PPO₂ line — useful for spotting a cell that is drifting or reading low. The legend lists each sensor with the range it reported (for example "S1 PPO₂: 0.68-1.74 bar"), and the tooltip shows the voted PPO₂ alongside each individual sensor's value at the selected point. During an open-circuit bailout, where the cells recorded nothing, the bailout gas's calculated PPO₂ is drawn dotted and lighter, so it can't be mistaken for a cell reading. The cell lines break at each switch between the loop and open circuit instead of bridging the bailout. OC dives are unaffected.
+
+### Heart Rate
+
+When your dive computer recorded your heart rate (for example with a heart rate belt), a **Heart Rate** button appears above the chart. It draws the heart rate as a thin pink line, read in beats per minute on the right-hand axis, fitted to the dive's readings. The line shows the readings exactly as recorded, never smoothed or filled in: it breaks where the readings stop for more than a minute (or three sample intervals on dives that log less often), and a lone reading is drawn as a dot. The legend shows the lowest and highest heart rate of the dive (for example "Heart Rate: 90–127 bpm"), and the tooltip shows the reading the line shows at the cursor (for example "Heart rate 108 bpm"), with nothing in a gap.
+
+Because the selected metric applies to every dive's chart, the **Heart Rate** button stays visible, dimmed, on dives without a heart rate while it is selected, so you can see why no line is drawn.
+
+Heart rates come from Bluetooth downloads and from UDDF, Subsurface, Garmin FIT and BlueDive files (see [Importing Dives From a File](Importing-Dives-From-File#dive-time-setpoints-surface-pressure-tts-and-rbt)), and from the [MacDive migration script](Migrating-From-MacDive).
 
 ### CCR setpoints
 
@@ -144,11 +152,12 @@ Manually entered dives have no recorded profile, so the chart doesn't appear for
 Below the profile is a grid of quick-reference cards covering the key numbers for the dive:
 
 - **Computer** — the name of the dive computer used.
-- **Serial** — the computer's serial number.
+- **Serial** — the computer's serial number. For a dive downloaded over Bluetooth, it is shown the way the computer shows it, for example in decimal on Scubapro, Suunto EON Steel, Halcyon, Oceanic and Aqualung computers (see [Serial numbers](Supported-Dive-Computers#serial-numbers)); a dive imported from a file shows the serial number written in the file.
 - **Max** — maximum depth reached.
 - **Average** — average depth.
 - **Duration** — the dive time. When your dive computer or the imported file recorded it to the second, it is shown with its seconds (for example "1h 08m 34s"); otherwise in hours and minutes (for example "1h 09m").
 - **Profile Time** — the length of the recorded depth profile, shown only when the dive has one. It can be longer than the duration, because many dive computers keep logging for a while after you surface.
+- **Heart Rate** — shown only when the dive has a heart rate: the average of the readings your dive computer recorded, then the lowest and highest in parentheses (for example "108 bpm (90–127)"). The average is the plain mean of the readings.
 - **Repetitive** — whether this was a repetitive dive (Yes or No).
 - **RMV** — respiratory minute volume (your gas consumption rate).
 - **SAC** — surface air consumption rate.

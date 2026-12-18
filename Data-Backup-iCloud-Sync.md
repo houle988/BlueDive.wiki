@@ -52,7 +52,7 @@ A restore happens in two steps. First, BlueDive checks and prepares the backup w
 ### How to restore a backup
 1. Open **Settings → Data Management** and tap **Restore backup**.
 2. Choose the unzipped **BlueDive Backup** folder (**BlueDiveBackup-…** for a backup made with BlueDive 1.x).
-3. BlueDive reads and checks the backup (**Reading the backup…**, then **Checking the backup…**). It copies the backup and makes sure it opens with this version of BlueDive, which can take a while with many photos. The **Backup** section then shows its date, the BlueDive version that made it, and how many dives and photos it holds, and its size. Backups made with earlier versions don't record their date and version.
+3. BlueDive reads and checks the backup (**Reading the backup…**, then **Checking the backup…**). It copies the backup and makes sure it opens with this version of BlueDive, which can take a while with many photos. A progress line shows the step: the files copied so far (for example "Copying the backup: 120 of 450 files"); when a file takes longer than 10 seconds, that BlueDive is waiting for iCloud Drive or another storage service to provide it, with the time waited; then the database check, with the time spent. The **Backup** section then shows its date, the BlueDive version that made it, and how many dives and photos it holds, and its size. Backups made with earlier versions don't record their date and version.
 4. Under **Before You Start**, turn on **BlueDive and its data are deleted from my other devices.** and, with iCloud sync on, **I will delete BlueDive's data from iCloud before opening BlueDive again.**
 5. Tap **Prepare Restore**. BlueDive shows **Copying the backup…** (the sheet can't be closed meanwhile); when **The restore is ready.** appears, the sheet lists what to do next.
 6. Close BlueDive: on iPhone, swipe it away in the app switcher; on iPad, swipe it away in Exposé (swipe up from the bottom edge and hold), or, if BlueDive is open in a window, tap the window controls, then **Close Window**; on Mac, click **Quit BlueDive** in the sheet (or choose BlueDive → Quit BlueDive).
@@ -84,10 +84,12 @@ While a restore is prepared, the size and both buttons are hidden: the restore m
 BlueDive refuses a backup before you delete anything on your other devices or in iCloud, and your logbook is not changed:
 - **This folder is not a BlueDive backup.** — unzip the backup first, then choose the **BlueDive Backup** folder.
 - **This backup was made with a newer version of BlueDive.** — update BlueDive, then try again.
-- **The backup could not be read.** — the backup is damaged or can't be opened.
-- **Some of the backup's photos and files could not be read.** — if the backup is in iCloud Drive, make sure it is fully downloaded (in Files or Finder), then try again. BlueDive downloads the files it needs while it copies them, so you need to be online.
+- **The backup could not be read.** — the backup is damaged or can't be opened, or its manifest (the file describing the backup) can't be read.
+- **Some of the backup's photos and files could not be read.** — if the backup is in iCloud Drive, make sure it is fully downloaded (in Files or Finder), then try again. BlueDive downloads the files it needs while it copies them, so you need to be online. This message also appears when a file is not delivered in time by iCloud Drive or another storage service (about 2 minutes, plus more for a large file), so the check never waits forever.
 - **Not enough free space to restore this backup.** — the message says about how much is needed (around three times the size of the backup).
 - **The backup could not be copied.** — shown after you tap **Prepare Restore** if the backup can't be made ready; try again.
+
+While the backup is read and checked, and when it is refused for one of these reasons (except a folder that is not a backup or a newer version), the sheet has a **Details** section. Open it to see a report of the check: the BlueDive and system versions, where the backup is (in iCloud Drive or not) and its file counts, the current step and the time each step took, and the restore log lines since the sheet opened. **Copy Details** copies it so you can send it to the developer if the restore does not finish. The report contains no dive data and is in English, whatever the app's language.
 
 On the Restore Backup screen, a step can also stop:
 - **BlueDive's data is still in iCloud.** — delete it (see above), wait a moment, then tap **Try Again**.

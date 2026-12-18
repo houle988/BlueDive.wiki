@@ -38,7 +38,7 @@ Use the search field ("Search marine life…") to narrow the list. The search lo
 
 ### Filtering
 
-Tap the **filter** button in the toolbar (between **plus** and **…**) to open the **Filters** sheet. The button turns orange and shows a count while filters are on.
+Tap the **filter** button in the toolbar (between **plus** and **…**) to open the **Filters & Display** sheet. The button turns orange and shows a count while filters are on. The sheet holds the **Group by Category** switch (see [Grouping by category](#grouping-by-category)), then the filters:
 
 - **Not Linked to iNaturalist** — only species with no iNaturalist link (shown only when iNaturalist lookups are on).
 - **Former Scientific Name** — only species linked through a former scientific name (shown only when at least one species has one).
@@ -54,11 +54,19 @@ Setting a filter back to **All**, or clearing it, returns it to **Include**. Cha
 
 When any filter is on, a **Reset** button at the top of the sheet clears them all (for example "Reset 2 filters"), and **Clear filters** appears under "No matches" when no species is left. If there is nothing to filter by yet, the sheet shows "No filters available" — give species a category, or link them to iNaturalist, to filter them here.
 
-When a group filter is on, a green banner above the list names it, with the group's common name when iNaturalist provides one (for example "Family: Pomacentridae (Damselfishes)"), or "Not Family: …" while the group is excluded. The group menus in the Filters sheet are labelled the same way. Tap **View Dives** to switch to the **Dives** tab showing only the dives with a species of that group (not offered while the group is excluded), or the ✕ to clear the group filter.
+When a group filter is on, a green banner above the list names it, with the group's common name when iNaturalist provides one (for example "Family: Pomacentridae (Damselfishes)"), or "Not Family: …" while the group is excluded. The group menus in the **Filters & Display** sheet are labelled the same way. Tap **View Dives** to switch to the **Dives** tab showing only the dives with a species of that group (not offered while the group is excluded), or the ✕ to clear the group filter.
 
-Lists in the Filters sheet are taken when the sheet opens: groups or common names found by an iNaturalist lookup while it is open appear the next time you open it.
+Lists in the **Filters & Display** sheet are taken when the sheet opens: groups or common names found by an iNaturalist lookup while it is open appear the next time you open it.
 
 Filters stay on when you switch to another tab and back, but they are not saved: they are cleared when you quit BlueDive.
+
+### Grouping by category
+
+Turn on **Group by Category** in the **Filters & Display** sheet to show the species in one section per category, each headed by the category's name and its number of species. The built-in categories come first, in their usual order, then your own categories, then **Other**, and last **No Category** (species without a category, and sightings not in the catalogue). Within each section the species keep the list's order, and the search and filters work as usual. Each section can be collapsed and expanded; starting a search opens every collapsed section, so no match is hidden.
+
+Grouping is a display option, not a filter: it is not counted on the filter button, and **Reset** leaves it on. While the list is grouped and no filter is on, the filter button is orange without a number.
+
+How the list starts when you open the tab is set in **Settings → Appearance & Language → Group by Category**: **Off**, **On** or **Last Used** (the default), which keeps the choice you last made in the sheet, and starts off until you have turned it on once. See [Appearance & Language](Appearance-and-Language#group-by-category).
 
 ### Deleting a species
 
@@ -133,10 +141,12 @@ When iNaturalist lookups are on, the new-species form also offers **Look Up on i
 
 - sets the scientific name to the taxon's name,
 - fills in the common name when it is empty; when you typed one and **Use iNaturalist common names** is on, iNaturalist's common name replaces it and the name you typed moves to **Other Names** (you can still change this before saving),
-- fills in the category when none is chosen,
+- fills in the category suggested by the taxon's classification when none is chosen; picking another result replaces the category the previous pick filled in, unless you changed it meanwhile,
 - shows "Will be linked to …", and links the species when you save.
 
-Tap the ✕ beside it (**Don't Link**) to decline; BlueDive then does not link that species automatically, but you can still look it up from its page.
+Tap the ✕ beside it (**Don't Link**) to decline; BlueDive then does not link that species automatically, but you can still look it up from its page. Removing the pick (with **Don't Link**, or by typing another scientific name) also empties the category it filled in, unless you changed it meanwhile.
+
+**Look Up on iNaturalist** is unavailable (dimmed) while there is no name to search, or while the name you typed is already another species' name.
 
 Species can also be created from a dive's **Marine Life Seen** sheet, from **Add "…" to the catalogue** in a sighting's **Link to Species** or **Change Species** sheet, from a photo's **Species on This Photo** sheet, after a photo import, from **Add to Catalogue** on a **Not in the catalogue** row, or with **Build Catalogue from Sightings**.
 
@@ -148,12 +158,13 @@ A species linked to iNaturalist receives:
 
 - its **Classification** (kingdom to species), with the common names of each group,
 - its common names (other ones are listed as "Also known as: …"),
+- a category suggested from its classification, if the species has none,
 - a Wikipedia summary, with **View on iNaturalist** and **Wikipedia** links,
 - a photo, if the species has no image yet. Only openly licensed (Creative Commons or public-domain) photos are used, and each is shown with its author's credit and licence.
 
 ### Linking a species
 
-- **By hand:** on a species page, tap **Look Up on iNaturalist** (in the **…** menu, or on the **Not linked to iNaturalist** card). The search runs as soon as the sheet opens, starting from the scientific name, else the common name; you can change it and tap **Search**. Results show the photo that would be stored, the common name and the rank — a result found through a former scientific name shows "Formerly …". Tap the matching taxon to link it. You can also look up a species that is already linked, to refresh it or link it to another taxon; with **Use iNaturalist common names** on, iNaturalist's common name then becomes its name too (see [Online Services settings](#online-services-settings)).
+- **By hand:** on a species page, tap **Look Up on iNaturalist** (in the **…** menu, or on the **Not linked to iNaturalist** card). The search runs as soon as the sheet opens, starting from the scientific name, else the common name; you can change it and tap **Search**. Results show the photo that would be stored, the common name and the rank — a result found through a former scientific name shows "Formerly …". Tap the matching taxon to link it. You can also look up a species that is already linked, to refresh it or link it to another taxon; with **Use iNaturalist common names** on, iNaturalist's common name then becomes its name too (see [Online Services settings](#online-services-settings)). When you link it to another taxon, a category the previous taxon suggested is replaced by the new taxon's suggestion (or emptied when the new taxon suggests none); a category you chose yourself, or one of your own categories, is kept.
 - **Automatically:** when lookups are on, new species with a scientific name are looked up in the background (from the species form, a dive's marine life, a photo's species, photo keywords, **Build Catalogue from Sightings** or a catalogue import). Only an exact scientific-name match is used. A new species with only a common name is looked up automatically only when that name is written like a scientific name (for example "Octopus vulgaris"); its scientific name is then filled in from an exact match. Look up other species from their page.
 
 ### Former scientific names
