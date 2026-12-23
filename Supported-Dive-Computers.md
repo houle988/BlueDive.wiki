@@ -18,7 +18,7 @@ which read it from this wiki. When editing it:
 - Model is the name without the brand; Brand + " " + Model must match the app's model name;
 - Status is exactly one of: Verified, Same protocol, Untested;
 - "Same protocol as" (Same protocol rows only) is the full name of a Verified model;
-- Note is empty or one of: Bluelink Pro adapter, Works from 2.2, Works from 2.3 (the website translates these;
+- Note is empty or one of: Bluelink Pro adapter, Works from 2.2, Works from 2.3, Works from 2.4 (the website translates these;
   a new note needs a translation added to the website first);
 - never add a tester's name, a serial number or dive details.
 -->
