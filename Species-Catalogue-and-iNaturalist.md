@@ -70,9 +70,16 @@ How the list starts when you open the tab is set in **Settings → Appearance & 
 
 ### Deleting a species
 
-Swipe a catalogue species to the left and tap **Delete**, then confirm. The species is removed from the catalogue; its sightings stay on their dives with the names they were recorded with, and its photos stay on their dives. Rows marked **Not in the catalogue** have no catalogue entry and cannot be swiped.
+Swipe a catalogue species to the left and tap **Delete**, or open its page and choose **…** → **Delete Species**. The species is removed from the catalogue, and its photos stay on their dives.
 
-You can also delete a species from its page (**…** → **Delete Species**).
+- **A species without sightings** is deleted after a single **Delete**.
+- **A species with sightings** offers two choices. The message gives the number of sightings and dives; while a diver is selected with the diver filter, it adds how many of them are on other divers' dives ("Including … on other divers' dives.").
+  - **Delete Species and Sightings** also removes its sightings from their dives, on every diver's dives.
+  - **Delete Species Only** keeps the sightings on their dives, with the names they were recorded with.
+
+Rows marked **Not in the catalogue** can be swiped too (or use **Delete Sightings…** on their page, see [Sightings not in the catalogue](#sightings-not-in-the-catalogue)): this deletes the sightings recorded under that name on the selected diver's dives, or every diver's under **All Divers**. Other divers' sightings recorded under that name are kept.
+
+**Deleting sightings cannot be undone.** If you are not sure, back up your logbook first (**Settings → Data Management → Backup database**).
 
 ### The … menu
 
@@ -108,7 +115,7 @@ The Overview figures, Encounters, Photos and Distribution follow the diver selec
 
 When the page is opened from the Marine Life tab and the species has at least one encounter, **View Dives with This Critter** closes it and switches to the **Dives** tab showing only the dives where you saw the species.
 
-The toolbar has the **pencil** button (**Edit Species**) and a **…** menu with **Look Up on iNaturalist** (when lookups are on), **Merge Into Another Species…** and **Delete Species**.
+The toolbar has the **pencil** button (**Edit Species**) and a **…** menu with **Look Up on iNaturalist** (when lookups are on), **Merge Into Another Species…** and **Delete Species** (see [Deleting a species](#deleting-a-species)).
 
 ### Merging species
 
@@ -190,7 +197,7 @@ Requests are sent one per second. You can stop a run at any time; it also stops 
 Sightings imported from another app, or recorded before the catalogue existed, keep the name they were recorded with. While some exist in the dives shown, a banner at the top of the Marine Life tab says how many names are not in the catalogue, with **Add to Catalogue…**.
 
 - **Add to Catalogue…** (or **…** → **Build Catalogue from Sightings**) tells you how many sightings will be linked and how many species will be created, then does it with **Build**. Only the selected diver's names are converted, and each name is linked on all dives. Sighting names are not changed.
-- Tap a **Not in the catalogue** row to see the dives with that name, and choose **Add to Catalogue** to create a species from it, or **Link to an Existing Species…** to attach the sightings to a species you already have (the species keeps the name as another name).
+- Tap a **Not in the catalogue** row to see the dives with that name, and choose **Add to Catalogue** to create a species from it, or **Link to an Existing Species…** to attach the sightings to a species you already have (the species keeps the name as another name). **Delete Sightings…** removes the sightings recorded under that name from the dives listed (see [Deleting a species](#deleting-a-species)).
 
 You can also link sightings one name at a time from a dive — see [Marine Life Log](Marine-Life-Log#sightings-not-in-the-catalogue).
 

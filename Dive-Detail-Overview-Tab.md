@@ -125,7 +125,7 @@ Selecting **GF** (magenta) draws two values that BlueDive calculates along the p
 - **GF99** (solid line) — how close your leading tissue was to its M-value at your current depth, as a percentage.
 - **Surface GF** (dashed line) — what that percentage would have been had you surfaced at that moment.
 
-They are read on a percentage scale on the right-hand axis, with a dotted line at 100 % (the raw Bühlmann limit), which is always on the plot. Values at or below 0 % — when your tissues were not supersaturated — are drawn on the 0 % line and shown as "≤ 0 %" in the tooltip. The tooltip shows both values at the cursor, and the legend shows the highest GF99 and Surface GF of the dive, with the note "Calculated by BlueDive (Bühlmann ZHL-16C)".
+They are read on a percentage scale on the right-hand axis, which always reaches at least 100 % (the raw Bühlmann limit). A dotted line marks the GF High your dive computer recorded for the dive, read from its algorithm (for example "Bühlmann GF 40/85" draws it at 85 %), with a **GF High** entry in the legend. Dives without a recorded GF High (RGBM, DSAT, no algorithm, or "GF 0/0") have no dotted line. Values at or below 0 % — when your tissues were not supersaturated — are drawn on the 0 % line and shown as "≤ 0 %" in the tooltip. The tooltip shows both values at the cursor, and the legend shows the highest GF99 and Surface GF of the dive, with the note "Calculated by BlueDive (Bühlmann ZHL-16C)".
 
 **Repetitive dives:** the nitrogen loading from the same diver's earlier dives is carried over. Dives are chained back as long as each one ended less than 48 hours before the next one started, with the surface intervals breathed on air; the legend then shows "Earlier dives included:" with the number of dives. If an earlier dive in that series can't be calculated (no profile or unknown gas), the dive starts with clean tissues and the legend says so.
 
@@ -171,7 +171,7 @@ Depths, pressures, temperatures, and weights all follow the units you set in you
 
 For dives downloaded over Bluetooth, **Max** and **Average** are the values your dive computer recorded itself whenever it provides them. A computer tracks its maximum depth continuously, so it can be slightly deeper than the deepest logged profile sample. Dives downloaded with an earlier version of BlueDive keep their values until you download them again.
 
-RMV and SAC need enough data to calculate. For dives with multiple tanks, a short message appears on these cards when a value can't be computed — either because the dive lacks dive-computer profile data, or because usage times for the tanks are missing.
+RMV and SAC need enough data to calculate. When a value can't be computed, the card shows a dash with the reason in brackets on the same line, so it keeps the height of the other cards: **— (CCR)** when the dive's only tanks with a size and start and end pressures are a rebreather's oxygen or diluent cylinders (a bailout tank with those values still gives an RMV and SAC), **— (drysuit)** when they are only drysuit bottles, **— (computer data)** when a dive with several tanks lacks dive-computer profile data, or **— (usage time)** when a dive with several tanks is missing their usage times. Otherwise (for example a single tank without its pressures) the card shows a plain dash. The full explanation is read by VoiceOver and, on a Mac, shown when you hold the pointer over the card.
 
 ## Dive Information
 

@@ -62,14 +62,14 @@ Once you have accepted the notice, a five-page **Welcome Tour** introduces you t
 4. **Track Your Gear** — Equipment, tanks, and certifications:
    - **Equipment** — Track your gear with service dates and get automatic maintenance reminders.
    - **Gear Groups** — Organize equipment into groups, such as a tropical kit or a cold water setup.
-   - **Tank Templates** — Save your favourite tank configurations for quick reuse.
+   - **Tank Templates** — Save your tank setups with their gas mix, apply them to a dive's tanks, and fill the tanks of new Bluetooth dives (see [Tank Templates](Tank-Templates)).
    - **Certifications** — Store diving certifications and get expiry alerts.
    - **Diving Insurance** — Store your dive insurance policies and keep renewal dates at hand.
 
 5. **Your Data, Your Way** — Sync, export, and personalize:
    - **iCloud Sync** — Your dives sync automatically across all your Apple devices.
    - **Export Anytime** — Export your logbook to XML, UDDF, or PDF format whenever you need.
-   - **Widgets** — Add BlueDive widgets to see your dive count and diver stats at a glance, and to start adding a dive with one tap (see [Home Screen Widget](Home-Screen-Widget)).
+   - **Widgets** — Add BlueDive widgets to your Home Screen or desktop to start a new dive in one tap and see your dive count, days since your last dive and diver stats (see [Home Screen Widget](Home-Screen-Widget)).
    - **Diver Profile** — Keep your diver info, emergency contacts, and insurance details handy.
    - **Settings** — Choose your units (metric or imperial), appearance, language, and notification preferences.
    - **Documentation** — Guides, tips, and reference material (this wiki) to help you get the most out of BlueDive.
